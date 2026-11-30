@@ -89,7 +89,7 @@
       t.title = 'Load the live model: drag to turn, scroll to zoom';
       const fr = D.el('div', 'md-pic', t);
       const im = D.el('img', '', fr); im.src = m.src; im.alt = ''; im.draggable = false;
-      D.el('div', 'md-go', fr, 'turn it yourself');
+      D.el('div', 'md-go', fr, 'manipulate');
       D.el('div', 'md-name', t, D.fmt(m.name || ''));
       D.el('div', 'md-cap', t, D.fmt(m.cap));
       t.addEventListener('click', () => {
