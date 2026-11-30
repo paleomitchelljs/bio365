@@ -158,7 +158,7 @@ Gnathostomata
     K.plate('teeth', 'Teeth', {
       min: 1.5,
       head: { name: 'Teeth' },
-      panels: [M('03d6ce75b67042d9bcdb37716135da5d', '"Mammals displaying various types of teeth" · UQ School of the Environment · Sketchfab', { label: 'heterodont teeth across mammals', short: 'Mammal teeth', aspect: 16 / 10 })],
+      panels: [I('sf_mammal-teeth.jpg', '"Mammals displaying various types of teeth" · UQ School of the Environment · Sketchfab', { label: 'heterodont teeth across mammals' })],
       foot: [{ text: 'heterodont: tooth types' }, { text: 'diphyodont: 2 sets' }, { text: 'tribosphenic molars', at: 1 }, { text: 'upper cusp grinds in a lower basin', at: 1 }],
       notes: ['One replacement. The protocone grinds in the talonid basin.', '⚠ The 440 notes wrote "trigonospheric". The term is *tribosphenic*.']
     }),

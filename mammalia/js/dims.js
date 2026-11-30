@@ -1,6 +1,5 @@
 /* Written by tools/assets.py: [width, height] of each picture in img/. */
 window.DIMS = {
-  "3d_03d6ce75b67042d9bcdb37716135da5d.gif": [560, 350],
   "3d_07cbea79fd4c4b1d84b068ae6b44a3cb.gif": [560, 420],
   "3d_21c78923560f487db9eebe483bddbb14.gif": [560, 420],
   "3d_2edecaaa1c7f4b27aed5647e351f1fa7.gif": [560, 420],
@@ -47,5 +46,6 @@ window.DIMS = {
   "ph_Smutsia.jpg": [1800, 1215],
   "ph_Tachyglossus.jpg": [1800, 1408],
   "ph_Trichechus.jpg": [1800, 1350],
-  "ph_Vombatus.jpg": [1800, 1350]
+  "ph_Vombatus.jpg": [1800, 1350],
+  "sf_mammal-teeth.jpg": [1070, 630]
 };

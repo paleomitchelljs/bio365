@@ -21,7 +21,8 @@ notes window drive the deck, so it can sit on the laptop screen while the deck p
 
 Other keys: → / space next, ← back, `[` `]` previous/next slide, **L** level
 (1 condensed, 2 adds the outlines' optional and ⏩ blocks), **T** whiteboard/chalkboard,
-**B** blank, **C** clock. The clock's plan is scaled to each outline's own timing
+**B** blank, **C** clock, **F** full screen (also the corner-arrows button in the bar;
+Esc leaves). The clock's plan is scaled to each outline's own timing
 (`minutes` in `content.js`).
 
 ## How it is built

@@ -62,12 +62,12 @@ Gnathostomata
       min: 2.5,
       head: { name: '_Homo diluvii testis_', facts: 'Scheuchzer 1726' },
       panels: [
-        SF('2b84320f2a2b4493a9a2a8f8ffe5626b', 'The holotype, Teylers Museum · "Andrias scheuchzeri Holotype" by Olof Moleman · Sketchfab', { short: '_Homo diluvii testis_ slab', aspect: 16 / 10 }),
+        I('ph_Andrias-holotype.jpg', 'The holotype, Teylers Museum · Ghedoghedo · Wikimedia Commons · CC BY-SA 4.0'),
         I('ph_Andrias.jpg', '_Andrias japonicus_ · Lada Malek · iNaturalist · CC BY-NC', { label: '_Andrias_ today', at: 2 })
       ],
       foot: [{ text: '1726: "a man drowned in the Flood"', at: 0 }, { text: 'c. 1811: Cuvier says giant salamander', at: 1 }, { text: '_Andrias_, still alive', at: 2 }],
       notes: [
-        '1726: Scheuchzer describes a skeleton from Öhningen as a man drowned in Noah\'s flood. The turning model is that slab: find the skull, the spine, the forelimbs. (Live on the 3D models slide at the end.)',
+        '1726: Scheuchzer describes a skeleton from Öhningen as a man drowned in Noah\'s flood. The photo is that slab: find the skull, the spine, the forelimbs.',
         'Cuvier (c. 1811) shows it is a giant salamander. Comparative anatomy beat the story in ~85 years.',
         'Same genus alive today in China and Japan. The fossil is Miocene European: the family once spanned Laurasia (comes back with the disjunct distribution).',
         'The living _Andrias_ in the photo is the Japanese giant salamander, to ~1.4 m.'
@@ -90,7 +90,7 @@ Gnathostomata
       head: { name: 'Epaxials and hypaxials', facts: 'three lissamphibians' },
       panels: [
         I('OReilly2000_Fig1_epaxial-muscles-3-lissamphibians.jpg', "O'Reilly, Summers & Ritter 2000", { label: 'salamander · caecilian · frog', m: 'epax' }),
-        SF('1484d32a04374e3d9cd718c0625d622f', '"Muscles of an adult Ambystoma mexicanum" · GigaScience · Sketchfab · CC BY', { label: 'axolotl: every muscle segmented', short: 'Axolotl muscles', at: 1 })
+        SF('1484d32a04374e3d9cd718c0625d622f', '"Muscles of an adult Ambystoma mexicanum" · GigaScience · Sketchfab · CC BY', { label: 'axolotl: head muscles', short: 'Axolotl head muscles', at: 1 })
       ],
       foot: [
         { text: 'above the septum · dorsal rami', m: 'epax' },
@@ -101,7 +101,7 @@ Gnathostomata
         'Body plan = the generalized tetrapod run in reverse: sprawling limbs, lateral undulation, cold wet habitats, skin as a respiratory organ.',
         'Epaxials on dorsal rami; hypaxials on ventral rami. Same two blocks as every vertebrate so far.',
         'Names in the figure, for reference only (students file them by block, not by name): epaxial block = dorsalis trunci, interspinalis, intertransversarii; hypaxial block = subvertebralis + the three layers, external oblique (often two sheets), internal oblique, transversus.',
-        'The 3D axolotl is segmented muscle by muscle from microCT: watch the myomeres above and below the horizontal septum as it turns.',
+        'The 3D axolotl shows the head (craniofacial) muscles only, segmented from microCT (GigaScience dataset, Tesarova et al. 2022): not the whole body, and not the trunk myomeres.',
         'New land job for the hypaxials: resisting long-axis *torsion* of the trunk.'
       ]
     }),
@@ -534,7 +534,6 @@ Gnathostomata
         I('fig_Pleurodeles-ribs-b.jpg', 'Heiss et al. 2010', { label: 'rib tips through the skin', at: 1 }),
         I('fig_Pleurodeles-ribs-CT.jpg', 'Heiss et al. 2010', { label: 'ribs rotate ~65°', at: 1 })
       ],
-      foot: [{ text: 'poison by a self-made wound: venom?', at: 2 }],
       notes: [
         '⚠ The ribs are *not broken*. They rotate forward up to ~65° on flexible costovertebral joints and push through weak points in the skin at the poison glands. The skin heals; the defense is repeatable (Heiss et al. 2010, J. Zool. 280:156).',
         'Poison delivered by a wound the animal makes: is that venom? The exam-worthy distinction.',

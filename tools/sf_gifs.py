@@ -48,6 +48,10 @@ client.init('%(uid)s', {
     api.addEventListener('viewerready', () => {
       api.setBackground({color: %(bg)s}, () => {});
       api.setPostProcessing({vignetteEnable: false, grainEnable: false, chromaticAberrationEnable: false}, () => {});
+      /* no ground shadow: as the model turns, a shadow on the (invisible) floor swings about
+       * the frame. Off in the environment, and on each of the scene's three lights. */
+      api.setEnvironment({shadowEnabled: false}, () => {});
+      [0, 1, 2].forEach((i) => api.getLight(i, (e, l) => { if (!e && l && l.shadowEnabled) api.setLight(i, {shadowEnabled: false}, () => {}); }));
       api.getCameraLookAt((e, cam) => {
         /* pull the camera back along its own line so the model stays in frame as it turns */
         const c = cam.target, p = cam.position.map((x, i) => c[i] + (x - c[i]) * %(far)f);
@@ -134,8 +138,16 @@ def capture(pw, uid, aspect, out):
                 page.screenshot(path=os.path.join(tmp, f'f{k:04d}.png'))
                 k += 1
         browser.close()
+        # Some models ignore setBackground and keep a flat background of their own (grey, say).
+        # Read it from the top right corner of the first frame and key it out onto the slide's colour.
+        px = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', os.path.join(tmp, 'f0000.png'), '-vf', f'crop=1:1:{w - 2}:2',
+                             '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], check=True, capture_output=True).stdout
+        board = '%02x%02x%02x' % tuple(round(c * 255) for c in BG)
+        key = ''
+        if max(abs(a - round(b * 255)) for a, b in zip(px, BG)) > 6:
+            key = f'[0]colorkey=0x{px.hex()}:0.03:0.02[k];color=c=0x{board}:s={w}x{h}[bd];[bd][k]overlay=shortest=1,'
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-framerate', str(FPS), '-i', os.path.join(tmp, 'f%04d.png'),
-                        '-vf', 'split[a][b];[a]palettegen=max_colors=96:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle',
+                        '-filter_complex', key + 'split[a][b];[a]palettegen=max_colors=96:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle',
                         '-loop', '0', out], check=True)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

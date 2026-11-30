@@ -2,7 +2,6 @@
 window.DIMS = {
   "3d_1484d32a04374e3d9cd718c0625d622f.gif": [560, 420],
   "3d_1a668bb1f4bf49cc9cf93ae6c13c0e83.gif": [560, 350],
-  "3d_2b84320f2a2b4493a9a2a8f8ffe5626b.gif": [560, 350],
   "3d_31cd72d784ae4190b1b05f2cf0a72613.gif": [560, 350],
   "3d_879fc03673e84b00a788290ca835ae4e.gif": [560, 350],
   "3d_95e31f7b5cc14c8fbcc71cecd6e18ac8.gif": [560, 350],
@@ -41,6 +40,7 @@ window.DIMS = {
   "ph_Ambystoma-opacum.jpg": [1800, 1346],
   "ph_Ambystoma-tigrinum.jpg": [1800, 1350],
   "ph_Amphiuma-limb.jpg": [1350, 1800],
+  "ph_Andrias-holotype.jpg": [977, 1800],
   "ph_Andrias.jpg": [1800, 1201],
   "ph_Bolitoglossa.jpg": [1800, 1199],
   "ph_Cryptobranchus-hand.jpg": [1800, 1350],
