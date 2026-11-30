@@ -134,7 +134,7 @@ Gnathostomata
       ]
     }),
 
-    K.part('p-tour', 'Families'),
+    K.part('p-tour', 'Clades'),
 
     K.plate('crypto', 'Cryptobranchidae', {
       min: 2.5, mini: at('Cryptobranchidae'),

@@ -74,9 +74,9 @@
   K.cover = (title, def) => seg('title', title, Object.assign({ min: 1 }, def), [{}],
     [{ kind: 'cover', box: [0, 0, 1600, 900], title, pic: def.pic, sub: def.sub, cap: def.cap }]);
 
-  /* A section card: the section's name, numbered. */
+  /* A section card: the section's name. */
   K.part = (id, text, def) => seg(id, text, Object.assign({ min: 0.3 }, def || {}), [{}],
-    [{ kind: 'title', box: [100, 200, 1400, 500], n: true, text }]);
+    [{ kind: 'title', box: [100, 200, 1400, 500], text }]);
 
   /* Pictures with a header (head.name, head.facts) and chips (foot). Anything with at: n comes in at build n. */
   K.plate = function (id, title, def) {
