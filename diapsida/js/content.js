@@ -128,15 +128,15 @@ Diapsida
       min: 5, mini: turtle('Testudines'),
       head: { name: 'A ribcage turned inside out' },
       panels: [
-        M('0b0d55197757487f80176ff8a312d537', SF('Esqueleto Trachemys scripta elegans', 'Museo [UV] Historia Natural'), { label: '_Trachemys_ skeleton', aspect: 16 / 10 }),
-        M('064bb3110a5d4eae83419eeb7a3a311d', '_Chelydra serpentina_ MSB:Herp:73436 · Biodiversity · Sketchfab', { label: '_Chelydra_: bones colored', at: 2, aspect: 16 / 10 })
+        M('0b0d55197757487f80176ff8a312d537', SF('Esqueleto Trachemys scripta elegans', 'Museo [UV] Historia Natural'), { label: '_Trachemys_ skeleton', short: '_Trachemys_ skeleton', aspect: 16 / 10 }),
+        M('064bb3110a5d4eae83419eeb7a3a311d', '_Chelydra serpentina_ MSB:Herp:73436 · Biodiversity · Sketchfab', { label: '_Chelydra_: bones colored', short: '_Chelydra_ skeleton', at: 2, aspect: 16 / 10 })
       ],
       foot: [
         { text: 'carapace: dorsal ribs + neural plates' },
-        { text: 'scutes ≠ sutures', at: 1 },
+        { text: 'scute seams ≠ bone sutures', at: 1 },
         { text: 'plastron: gastralia + clavicles + interclavicle', at: 2 },
-        { text: 'girdle inside the ribs', at: 3 },
-        { text: 'no intercostals', at: 4 }
+        { text: 'shoulder girdle inside the ribs', at: 3 },
+        { text: 'no intercostals: ribs can\'t move', m: 'hypax', at: 4 }
       ],
       notes: [
         'Carapace: broadened dorsal ribs + neural plates fused to the vertebrae + peripheral dermal bones, under keratin scutes whose seams do *not* line up with the sutures.',
@@ -154,7 +154,7 @@ Diapsida
         I('ph_Chelydra.jpg', '_Chelydra serpentina_ · Joey Santore · iNaturalist · CC BY', { label: 'snapper on land' }),
         I('Zhu2011_Fig1_Chelydra-vs-Trachemys-plastron.jpg', '_Chelydra_ vs. _Trachemys_ · Zhu 2011')
       ],
-      foot: [{ text: 'cruciform plastron' }, { text: 'bigger ventral girdle muscles', at: 1 }, { text: 'pectoralis splits', at: 2 }, { text: 'more parasagittal', at: 2 }],
+      foot: [{ text: 'cross-shaped plastron' }, { text: 'room for bigger ventral limb muscles', m: 'limb', at: 1 }, { text: 'pectoralis gains a job', m: 'limb', at: 2 }, { text: 'more upright stance', at: 2 }],
       notes: [
         'Shell reduction is reversible. The snapper\'s cruciform plastron frees room for adductors, ambiens, pubotibialis, puboischiofemoralis, and a more parasagittal stance.',
         'The pectoralis splits and gains an abduction role.',
@@ -176,14 +176,16 @@ Diapsida
         I('turtle-breathing-rest.svg', 'Schematic after Lyson et al. 2014', { swap: [{ src: 'turtle-breathing-out.svg', at: 1 }, { src: 'turtle-breathing-in.svg', at: 2 }, { src: 'turtle-breathing-pulm.svg', at: 3 }] })
       ],
       foot: [
-        { text: 'out: transversus thoracis + abdominis', at: 1 },
-        { text: 'in: obliquus abdominis + serratus', at: 2 },
-        { text: 'pulmonalis', at: 3 }
+        { text: 'out: transversus squeezes', m: 'hypax', at: 1 },
+        { text: 'in: oblique pulls the flank out', m: 'hypax', at: 2 },
+        { text: 'in: serratus swings the girdle', m: 'limb', at: 2 },
+        { text: '+ a sheet on the lung, job unknown', at: 3 }
       ],
       notes: [
         'Ribs are fused into the carapace, so the ribs cannot pump. The only walls that move are the soft limb pockets, and the shoulder girdle inside the shell.',
         'Exhale (build 1): transversus thoracis + transversus abdominis, a sling pressing the viscera up against the lungs. Inhale (build 2): obliquus abdominis pulls the flank skin out and serratus swings the shoulder girdle forward, a cup that lets the viscera drop.',
-        'Plus the pulmonalis (build 3), a sheet around the lung of uncertain function.',
+        'Plus the pulmonalis (build 3), a sheet around the lung of uncertain function. Name not needed.',
+        'Colour = block: the breathing muscles are the hypaxial layers (transversus, oblique) plus a limb muscle (serratus). Full names, for reference: transversus thoracis + transversus abdominis; obliquus abdominis.',
         'The schematic is drawn for this deck (tools/draw_turtle_breathing.py). Red = muscle working.',
         'Your own file `turtleMuscles.png` at the course root fits here (not copied: it was still syncing).'
       ]
@@ -193,7 +195,7 @@ Diapsida
       min: 2,
       head: { name: 'Turtle and _Sphenodon_ hypaxials', facts: 'Lyson et al. 2014' },
       panels: [I('Lyson2014_Fig2_turtle-vs-Sphenodon-hypaxials.jpg', 'Lyson et al. 2014')],
-      foot: [{ text: 'turtle "diaphragmaticus" = transversus thoracis' }],
+      foot: [{ text: '"diaphragmaticus" = transversus, not a diaphragm', m: 'hypax' }],
       notes: ['The turtle "diaphragmaticus" is not a diaphragm: it is the transversus thoracis of other amniotes.', 'Same muscles in _Sphenodon_ side by side: the bridge to Part C.']
     }),
 
@@ -201,7 +203,7 @@ Diapsida
       min: 2.5,
       head: { name: '_Eunotosaurus_', facts: 'Middle Permian, ~260 Ma' },
       panels: [I('Lyson2014_Fig3_Eunotosaurus-T-ribs.jpg', 'Lyson et al. 2014')],
-      foot: [{ text: '9 T-shaped ribs' }, { text: 'no intercostals', at: 1 }, { text: 'transversus sling', at: 2 }, { text: 'breathing before the shell', at: 3 }],
+      foot: [{ text: '9 T-shaped ribs' }, { text: 'no intercostals', m: 'hypax', at: 1 }, { text: 'transversus sling already', m: 'hypax', at: 2 }, { text: 'breathing before the shell', at: 3 }],
       side: true,
       notes: [
         'Nine broad, overlapping, stiff ribs. No intercostals: no Sharpey\'s fibers on the cranial rib edges.',
@@ -214,9 +216,9 @@ Diapsida
       head: { name: 'Breathing and peeing, oddly' },
       panels: [
         I('ph_Apalone.jpg', '_Apalone spinifera_ · salamanderdance · iNaturalist · CC BY-NC', { label: 'snorkel nose' }),
-        M('da950fecaa77479984c0bb2e37aa9a7d', '_Apalone spinifera_ · Michigan Herpetology (UMMZ) · Sketchfab', { label: 'soft shell, bony disc', aspect: 16 / 10 })
+        M('da950fecaa77479984c0bb2e37aa9a7d', '_Apalone spinifera_ · Michigan Herpetology (UMMZ) · Sketchfab', { label: 'soft shell, bony disc', short: '_Apalone_ skeleton', aspect: 16 / 10 })
       ],
-      foot: [{ text: 'cloacal bursae' }, { text: '_Rheodytes_', at: 1 }, { text: 'urea out the mouth', at: 2 }],
+      foot: [{ text: 'cloacal bursae: breathe by the rear' }, { text: '_Rheodytes_: much of its O₂', at: 1 }, { text: 'urea out the mouth', at: 2 }],
       notes: [
         'Aquatic turtles exchange gas across vascular cloacal bursae. _Rheodytes_ (Fitzroy River turtle) gets a large share of its O₂ this way.',
         '⚠ Not "nearly entirely dependent". Say "a large fraction while resting".',
@@ -233,8 +235,8 @@ Diapsida
         I('ph_Chelodina.jpg', '_Chelodina_ · Dominic Williams · iNaturalist · CC BY', { label: 'pleurodire: neck to the side', at: 2 })
       ],
       foot: [
-        { text: 'wall: epipterygoid (cryptodires) · parietal flange (pleurodires)', at: 2 },
-        { text: 'trochlea: otic · pterygoid', at: 3 }
+        { text: 'stiff skull, braced two ways', at: 2 },
+        { text: 'jaw-muscle pulley: two different bones', m: 'a1', at: 3 }
       ],
       notes: [
         'Pleurodires fold the neck sideways under the shell rim; cryptodires pull it straight back in a vertical S.',
@@ -252,7 +254,7 @@ Diapsida
         I('D03_matamata_suction.gif', 'Schematic after Lemell et al. 2002'),
         I('Lemell2002_Fig5_matamata-strike-sequence.jpg', 'Lemell et al. 2002', { at: 1 })
       ],
-      foot: [{ text: 'max gape: 20 ms', at: 1 }, { text: 'ram, ram, ram, suction', at: 2 }, { text: 'vestigial tongue', at: 3 }],
+      foot: [{ text: 'mouth open in 20 ms', at: 1 }, { text: 'lunge, then suction', at: 2 }, { text: 'vestigial tongue', at: 3 }],
       notes: [
         'Slow stalk (~0.36 cm/s), then a head thrust at ~178 cm/s, maximum gape in 20 ms, a full gape cycle in 83 ms.',
         'The suction is confined to the last ~10 ms.',
@@ -265,7 +267,7 @@ Diapsida
       head: { name: '_Chelus_ hyoid and neck', facts: 'Lemell et al. 2002' },
       panels: [
         I('Lemell2002_Fig2_matamata-skull-hyoid-CT.jpg', 'Lemell et al. 2002', { label: 'hyoid = mouth floor' }),
-        I('Lemell2002_Fig4_matamata-neck-S-curve.jpg', 'Lemell et al. 2002', { label: 'C3–C7 S-curve', at: 1 })
+        I('Lemell2002_Fig4_matamata-neck-S-curve.jpg', 'Lemell et al. 2002', { label: 'neck folded like a spring', at: 1 })
       ],
       notes: ['The hyoid covers the whole floor of the mouth; the tongue is vestigial so it takes up no buccal volume.', 'Neck folded C3–C7 like a spring.', 'Callback to L1: a huge hyoid was the salamander ID cue. The matamata is the exception you warned about.']
     }),
@@ -288,9 +290,9 @@ Diapsida
       head: { name: 'Leatherback', facts: '_Dermochelys_' },
       panels: [
         I('ph_Dermochelys.jpg', '_Dermochelys coriacea_ · azure27014 · iNaturalist · CC BY-NC'),
-        M('4974c93644a24da280fde68cba74a12d', SF('Model 95A - Adult Leatherback Sea Turtle', 'DigitalLife3D', 'CC BY-NC 4.0'), { aspect: 16 / 10 })
+        M('4974c93644a24da280fde68cba74a12d', SF('Model 95A - Adult Leatherback Sea Turtle', 'DigitalLife3D', 'CC BY-NC 4.0'), { short: 'Leatherback', aspect: 16 / 10 })
       ],
-      foot: [{ text: 'gigantothermy' }, { text: 'countercurrent retia' }, { text: 'insulating fat' }, { text: 'carapace of ossicles' }],
+      foot: [{ text: 'warm by bulk' }, { text: 'countercurrent flippers' }, { text: 'insulating fat' }, { text: 'carapace of ossicles' }],
       notes: ['Countercurrent retia in the flippers; a carapace reduced to a mosaic of ossicles in leathery skin.']
     }),
 
@@ -310,8 +312,8 @@ Diapsida
       min: 1,
       head: { name: 'Snouts' },
       panels: [
-        M('47e21ba8ab594048a5e6174938a46665', SF('Alligator Skull', 'RISD Nature Lab'), { label: '_Alligator_', aspect: 16 / 10 }),
-        M('607ff43ac31a44a1b3d474965631f7d9', SF('Gharial Skull (NHMW-ZOO-HS-40.835)', 'Natural History Museum Vienna', 'CC BY-NC 4.0'), { label: '_Gavialis_', at: 1, aspect: 16 / 10 })
+        M('47e21ba8ab594048a5e6174938a46665', SF('Alligator Skull', 'RISD Nature Lab'), { label: '_Alligator_', short: '_Alligator_ skull', aspect: 16 / 10 }),
+        M('607ff43ac31a44a1b3d474965631f7d9', SF('Gharial Skull (NHMW-ZOO-HS-40.835)', 'Natural History Museum Vienna', 'CC BY-NC 4.0'), { label: '_Gavialis_', short: 'Gharial skull', at: 1, aspect: 16 / 10 })
       ],
       foot: [{ text: 'broad snout' }, { text: 'narrow snout → more fish', at: 1 }],
       notes: ['Narrower snouts eat more fish. The gharial is the extreme; _Tomistoma_ is close behind.']
@@ -359,7 +361,7 @@ Diapsida
       head: { name: 'Breathing', facts: 'crocodylians' },
       panels: [
         I('D04_croc_hepatic_piston.gif', 'Schematic after Farmer & Carrier 2000', { label: 'diaphragmaticus' }),
-        M('3c393dba840b4c03b7ce1da205a08df3', SF('Alligator Skull', 'Eric Bauer'), { label: 'secondary palate: turn it over', at: 2, aspect: 16 / 10 })
+        M('3c393dba840b4c03b7ce1da205a08df3', SF('Alligator Skull', 'Eric Bauer'), { label: 'secondary palate: see the underside', short: '_Alligator_ skull, palate', at: 2, aspect: 16 / 10 })
       ],
       foot: [{ text: 'pubis + gastralia → liver', at: 1 }, { text: 'gular valve', at: 2 }, { text: 'one-way airflow', at: 3 }],
       legend: SHORTEN,
@@ -391,10 +393,10 @@ Diapsida
       head: { name: 'Jaw', facts: 'the retroarticular lever' },
       panels: [
         I('J5_alligator_jaw.gif', '_Alligator mississippiensis_ · OUVC 10389 · Witmer Lab · MorphoSource 000542268'),
-        M('3d87992f50434bfb8d762bd2a3d41994', SF('3D Jaw muscles of Crocodylus moreletii', 'Holliday Lab'), { label: 'adductors', at: 1 })
+        M('3d87992f50434bfb8d762bd2a3d41994', SF('3D Jaw muscles of Crocodylus moreletii', 'Holliday Lab'), { label: 'adductors: close the jaw', m: 'a1', short: 'Crocodile jaw muscles', at: 1 })
       ],
       legend: SHORTEN,
-      notes: ['Depressor mandibulae pulls up on the retroarticular process behind the joint; the adductors close.']
+      notes: ['Depressor mandibulae (arch 2, VII) pulls up on the retroarticular process behind the joint; the adductors (arch 1, V) close. Same rule as salamanders.']
     }),
 
     K.plate('forelimb', 'Forelimb', {
@@ -402,7 +404,7 @@ Diapsida
       head: { name: 'Forelimb', facts: 'Meers 2003' },
       panels: [
         I('F3_alligator_forelimb.gif', '_Alligator mississippiensis_ · UF Herp 21461 · oVert · MorphoSource 000600642'),
-        I('Meers2003_Fig2_alligator-brachial-plexus.jpg', 'Meers 2003', { label: 'spinal nerves VII–XI', at: 1 })
+        I('Meers2003_Fig2_alligator-brachial-plexus.jpg', 'Meers 2003', { label: 'brachial plexus: spinal nerves 7–11', at: 1 })
       ],
       legend: SHORTEN,
       notes: ['Forelimb muscles are conservative across all crocodylians. Brachial plexus from spinal nerves VII–XI (lizards ~6–10, L3).']
@@ -412,9 +414,10 @@ Diapsida
       min: 2.5,
       head: { name: 'Crocodylids vs. alligatorids', facts: 'Allen et al. 2014' },
       panels: [I('Allen2014_Fig1_croc-limb-muscles.jpg', 'Allen et al. 2014')],
-      foot: [{ text: 'crocodylids: long fascicles · gallop' }, { text: 'alligatorids: big PCSA · force', at: 1 }, { text: 'caudofemoralis longus', at: 2 }],
+      foot: [{ text: 'crocodylids: long fibers → gallop', m: 'limb' }, { text: 'alligatorids: thick muscles → force', m: 'limb', at: 1 }, { text: 'caudofemoralis: tail pulls the femur', m: 'limb', at: 2 }],
       side: true,
       notes: [
+        'Long fibers = long fascicles (speed, displacement); thick = big PCSA (force).',
         'Crocodylids: longer forelimb fascicles and heavier forelimbs (2.7% vs. 2.2% of body mass), built for displacement. Crocodylids gallop; alligatorids rarely do.',
         'Caudofemoralis longus, tail to femur: the largest locomotor muscle, and the one you reconstruct in theropods.',
         'For students who like hips: Wiseman et al. 2021 models Nile crocodile hindlimb leverage across postures.'
@@ -428,15 +431,15 @@ Diapsida
         I('Klinkhamer2017_Fig5_croc-forelimb-3D.jpg', 'Klinkhamer et al. 2017'),
         I('Klinkhamer2017_Fig12_croc-hindlimb-3D.jpg', 'Klinkhamer et al. 2017', { at: 1 })
       ],
-      foot: [{ text: 'flexor tibialis internus: 4 parts', at: 1 }, { text: 'one-headed ambiens', at: 1 }],
-      notes: ['Digital dissection. The hindlimb carries most of the variation among crocodylians. Single-headed ambiens, possibly an age effect.']
+      foot: [{ text: 'hindlimb varies most', m: 'limb', at: 1 }],
+      notes: ['Digital dissection. The hindlimb carries most of the variation among crocodylians.', 'Details, not for the slide: flexor tibialis internus in 4 parts; a single-headed ambiens, possibly an age effect.']
     }),
 
     K.plate('iso', 'ISOs', {
       tier: 2, min: 1,
       head: { name: 'Integumentary sensory organs' },
       panels: [I('ph_Crocodylus-acutus.jpg', '_Crocodylus acutus_ · jimdaniels · iNaturalist · CC BY-NC', { label: 'ISOs: the dots on the jaws' })],
-      foot: [{ text: 'dome pressure receptors' }, { text: 'V' }, { text: 'gentler than a fingertip', at: 1 }],
+      foot: [{ text: 'dome pressure receptors' }, { text: 'nerve V' }, { text: 'more sensitive than a fingertip', at: 1 }],
       notes: ['On the jaws (all over the body in crocodylids), innervated by V. More sensitive than a fingertip, which is how a croc carries hatchlings in its mouth (Leitch & Catania 2012).']
     }),
 
@@ -448,7 +451,7 @@ Diapsida
       head: { name: '_Sphenodon punctatus_', facts: 'tuatara' },
       panels: [
         I('ph_Sphenodon-body.jpg', '_Sphenodon punctatus_ · Emma Rowell · iNaturalist · CC BY-NC'),
-        M('13e036e489d34dae94a08ea16d7b6fe8', SF('Tuatara (NHMW-ZOO-HS-32311)', 'Natural History Museum Vienna', 'CC BY-NC 4.0'), { at: 1, aspect: 16 / 10 })
+        M('13e036e489d34dae94a08ea16d7b6fe8', SF('Tuatara (NHMW-ZOO-HS-32311)', 'Natural History Museum Vienna', 'CC BY-NC 4.0'), { short: 'Tuatara', at: 1, aspect: 16 / 10 })
       ],
       foot: [{ text: '1 species' }, { text: 'Rhynchocephalia', at: 1 }, { text: 'New Zealand islands', at: 1 }, { text: 'active at 5–12 °C', at: 2 }],
       notes: [
@@ -462,7 +465,7 @@ Diapsida
       min: 3,
       head: { name: 'The "perfect diapsid"' },
       panels: [
-        M('2d4a344ba82546b0973a8e51894c172a', '"Tuatara Skull Anatomy" · Blackburn Lab · Sketchfab', { label: 'bones colored', aspect: 16 / 10 }),
+        M('2d4a344ba82546b0973a8e51894c172a', '"Tuatara Skull Anatomy" · Blackburn Lab · Sketchfab', { label: 'bones colored', short: 'Tuatara skull', aspect: 16 / 10 }),
         I('WerneburgPreuschoft2024_Fig1_Sphenodon-Chelydra-temporal-terms.jpg', 'Werneburg & Preuschoft 2024', { at: 1 })
       ],
       foot: [{ text: 'lower temporal bar: re-evolved', at: 1 }, { text: 'parietal eye', at: 2 }, { text: 'no tympanum', at: 2 }],
@@ -512,7 +515,7 @@ Diapsida
     K.plate('sph-repro', 'No hemipenes', {
       min: 1,
       head: { name: '_Sphenodon_ trunk' },
-      panels: [M('d4c51970dac94f39bceb47916b73c717', '_Sphenodon punctatus_ UF 14110 · Blackburn Lab · Sketchfab', { label: 'ribs, uncinates, gastralia', aspect: 16 / 9 })],
+      panels: [M('d4c51970dac94f39bceb47916b73c717', '_Sphenodon punctatus_ UF 14110 · Blackburn Lab · Sketchfab', { label: 'ribs, uncinates, gastralia', short: '_Sphenodon_ skeleton', aspect: 16 / 9 })],
       foot: [{ text: 'uncinate processes' }, { text: 'no hemipenes', at: 1 }, { text: 'hemipenes: a squamate novelty', at: 2 }],
       notes: ['Lyson Fig 2: the _Sphenodon_ hypaxials are the comparison set for the turtle breathing muscles.']
     }),
@@ -532,7 +535,7 @@ Diapsida
 
     K.plate('practice', 'Practice tree', {
       min: 1,
-      head: { name: 'Build the tree' },
+      head: { name: 'Practice tree', facts: '11 tips · 10 nodes' },
       panels: [],
       foot: ['box turtle', 'sea turtle', 'softshell', 'matamata', 'snapping turtle', 'alligator', 'gharial', 'Nile crocodile', 'tuatara', 'iguana', 'pigeon'].map((text) => ({ text })),
       notes: ['2018 exam 2 asked "river turtle, sea turtle"; 2020 exam 2 had "salamander & turtle", "lizard & turtle".']
@@ -542,7 +545,11 @@ Diapsida
       min: 3, src: PRACTICE,
       steps: [{}, { hi: ['Testudines'] }, { hi: ['Archosauria'] }, { hi: ['Lepidosauria'] }],
       notes: ['Turtles + lepidosaurs was also accepted on past tests.']
-    })
+    }),
+
+    K.models('models', '3D models', { notes: ['Every model from the deck. Click one to turn and zoom it live (needs the network). For students afterwards; skip in class.'] }),
+
+    K.practiceTips({ lines: ['Turtles: sister to archosaurs'] })
   ];
 
   window.DECK = { title: 'Diapsida', session: 80, minutes: 55, segments };

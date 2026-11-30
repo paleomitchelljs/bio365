@@ -19,6 +19,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DECKS = ['caudata', 'diapsida', 'squamata', 'aves', 'mammalia']
 REF = re.compile(r"""['"](?:img/)?([A-Za-z0-9][A-Za-z0-9_.\-]*\.(?:jpg|gif|svg))['"]""")
+# a Sketchfab model (K.sf, named SF or M in content.js) shows as 3d_<uid>.gif, made by tools/sf_gifs.py
+SFREF = re.compile(r"\b(?:SF|M|K\.sf)\('([0-9a-f]{32})'")
 
 
 def sh(*a):
@@ -107,7 +109,8 @@ def main(argv):
         content = os.path.join(ROOT, deck, 'js', 'content.js')
         if not os.path.exists(content):
             continue
-        names = sorted(set(REF.findall(open(content, encoding='utf-8').read())))
+        text = open(content, encoding='utf-8').read()
+        names = sorted(set(REF.findall(text)) | {f'3d_{u}.gif' for u in SFREF.findall(text)})
         img = os.path.join(ROOT, deck, 'img')
         os.makedirs(img, exist_ok=True)
         table = {}
@@ -119,7 +122,7 @@ def main(argv):
                 if os.path.exists(out):
                     table[name] = dims(out)  # already copied; the source moved
                 else:
-                    missing.append(f'{deck}: {name}')
+                    missing.append(f'{deck}: {name}' + ('  (run tools/sf_gifs.py)' if name.startswith('3d_') else ''))
                 continue
             if not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(s):
                 if ext == '.gif':

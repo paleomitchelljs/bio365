@@ -1,5 +1,16 @@
 /* Written by tools/assets.py: [width, height] of each picture in img/. */
 window.DIMS = {
+  "3d_064bb3110a5d4eae83419eeb7a3a311d.gif": [560, 350],
+  "3d_0b0d55197757487f80176ff8a312d537.gif": [560, 350],
+  "3d_13e036e489d34dae94a08ea16d7b6fe8.gif": [560, 350],
+  "3d_2d4a344ba82546b0973a8e51894c172a.gif": [560, 350],
+  "3d_3c393dba840b4c03b7ce1da205a08df3.gif": [560, 350],
+  "3d_3d87992f50434bfb8d762bd2a3d41994.gif": [560, 420],
+  "3d_47e21ba8ab594048a5e6174938a46665.gif": [560, 350],
+  "3d_4974c93644a24da280fde68cba74a12d.gif": [560, 350],
+  "3d_607ff43ac31a44a1b3d474965631f7d9.gif": [560, 350],
+  "3d_d4c51970dac94f39bceb47916b73c717.gif": [560, 316],
+  "3d_da950fecaa77479984c0bb2e37aa9a7d.gif": [560, 350],
   "Allen2014_Fig1_croc-limb-muscles.jpg": [1334, 979],
   "Chang2009_Fig1_reptile-scale-types.jpg": [1423, 1115],
   "Cook2017_Fig10_foramen-of-Panizza.jpg": [647, 653],

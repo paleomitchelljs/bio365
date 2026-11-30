@@ -16,6 +16,10 @@
  * A picture can carry crop: [left, top, right, bottom] as fractions of the file;
  * the crop is what is shown, edge to edge, so a zoom can never miss its target.
  * A picture can carry swap: [{src, at}]: same-size pictures that replace it at those builds.
+ *
+ * A chip or a picture label can carry m: the muscle's block in the course's scheme, drawn as
+ * a coloured tag before the text (D.MBLOCK). The chip then names only what is new on the
+ * slide; the block says where it sits, so a student files it rather than memorizing it.
  */
 (function () {
   'use strict';
@@ -23,7 +27,11 @@
   const ROLE = (r) => (r && D.icons[r]) || '';
   let LAB = 60;
   const CAPH = 28, GAP = 30, MIDGAP = 300;
-  const labRaw = (p) => String(p.label).replace(/[_*=]/g, '').length * 13.5 + 80;
+  /* muscle blocks: tag text; colours are --m-<key> in deck.css */
+  D.MBLOCK = { epax: 'epaxial', hypax: 'hypaxial', limb: 'limb', a1: 'arch 1 · V', a2: 'arch 2 · VII', a3: 'arch 3 · IX', hb: 'hypobranchial' };
+  const MTAG = (m) => (m && D.MBLOCK[m]) ? `<i class="mtag">${D.MBLOCK[m]}</i>` : '';
+  const MCLS = (m) => (m && D.MBLOCK[m]) ? ' mg mg-' + m : '';
+  const labRaw = (p) => (String(p.label).replace(/[_*=]/g, '').length + (p.m && D.MBLOCK[p.m] ? D.MBLOCK[p.m].length * 0.8 + 2 : 0)) * 13.5 + 80;
   const labW = (p) => Math.min(380, Math.max(200, labRaw(p)));
 
   /* opts.gap widens the space between pictures; opts.lab fixes the label's height. */
@@ -93,7 +101,7 @@
       }
       let top = sh + 6;
       if (p.label) {
-        const l = D.el('div', 'pl2-lab' + (p.role ? ' r-' + p.role : ''), e, ROLE(p.role) + `<span>${D.fmt(p.label)}</span>`);
+        const l = D.el('div', 'pl2-lab' + (p.role ? ' r-' + p.role : '') + MCLS(p.m), e, ROLE(p.role) + MTAG(p.m) + `<span>${D.fmt(p.label)}</span>`);
         l.style.cssText = `top:${Math.round(top)}px;`;
         top += LAB - 4;
       }
@@ -125,11 +133,11 @@
     if (def.foot && def.foot.length) {
       const f = foot = D.el('div', 'pl2-foot', root);
       def.foot.forEach((c) => {
-        const e = D.el('div', 'pl2-lab big pl2-x' + (c.role ? ' r-' + c.role : ''), f, ROLE(c.role) + `<span>${D.fmt(c.text)}</span>`);
+        const e = D.el('div', 'pl2-lab big pl2-x' + (c.role ? ' r-' + c.role : '') + MCLS(c.m), f, ROLE(c.role) + MTAG(c.m) + `<span>${D.fmt(c.text)}</span>`);
         timed.push({ e, at: c.at || 0 });
       });
       /* chips wrap: guess how many rows of them there are from their length */
-      chipW = def.foot.reduce((t, c) => t + String(c.text).replace(/[_*]/g, '').length * 14 + 70, 0);
+      chipW = def.foot.reduce((t, c) => t + (String(c.text).replace(/[_*]/g, '').length + (c.m && D.MBLOCK[c.m] ? D.MBLOCK[c.m].length * 0.8 + 2 : 0)) * 14 + 70, 0);
       if (def.side) { f.classList.add('side'); right = 1070; } else bottom = H - 84 * Math.ceil(chipW / 1480);
     }
     if (def.key) {

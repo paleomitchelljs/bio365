@@ -1,7 +1,8 @@
 # BIO 365 lectures
 
 Five lecture decks for the end of BIO 365, one per outline in
-`comparative/lectures/outlines/`. Static pages, no build step: open `index.html`.
+`comparative/lectures/outlines/`. Static pages, no build step: open `index.html`, which lists
+the lectures and links to the phylogeny practice site (jonsmitchell.com/phylo).
 
 | Folder | Lecture |
 |---|---|
@@ -45,10 +46,21 @@ Other keys: → / space next, ← back, `[` `]` previous/next slide, **L** level
   and where it came from (the iNaturalist observation, or the deck and slide), and
   `python3 tools/photos.py` fetches them into `img/` (`ph_*.jpg`, `fig_*.jpg`). Run it
   before `assets.py`.
-- 3D models are live Sketchfab viewers (`K.sf(uid, caption)` in `content.js`): drag to turn,
-  scroll to zoom. A viewer loads when its slide comes up and is dropped when the slide
-  goes, and needs the network. Clicking a model gives it the keyboard; moving the pointer
-  back onto the slide hands the keys back to the deck.
+- 3D models (`K.sf(uid, caption, {short})` in `content.js`) show on their slide as a GIF of the
+  model turning slowly: a full turn in yaw, then pitch, then roll (`img/3d_<uid>.gif`). So
+  nobody has to stand at the computer to turn them, and nothing waits on the network. Each
+  deck's **3D models** slide, near the end, gathers them all for students: click a tile and the
+  live Sketchfab viewer loads there, to drag and zoom. Make the GIFs with
+  `python3 tools/sf_gifs.py` (needs Playwright, ffmpeg and the network; see its header) before
+  `assets.py`; it skips GIFs that already exist (`--force` to remake, `--only <uid>` for one).
+- Muscle chips are filed by block, in colour: a chip or picture label with `m: 'epax' | 'hypax' |
+  'limb' | 'a1' | 'a2' | 'a3' | 'hb'` gets a coloured tag (epaxial, hypaxial, limb, arch 1 · V,
+  arch 2 · VII, arch 3+ · IX–XI, hypobranchial). The chip then says only what is new
+  ("interhyoideus → quadratopectoralis", "transversus squeezes"); individual names that students
+  need not learn go to the notes. Colours are `--m-*` in `deck.css`, tag words `D.MBLOCK` in
+  `plate.js`.
+- Each deck ends: clues, practice tree, its answer, 3D models, **Practice tips** (`K.practiceTips`:
+  the same four tips in every deck, one deck-specific line, and the link to jonsmitchell.com/phylo).
 - Plates lay their pictures out themselves: one row, two rows, or a 3D model full height
   with photos stacked beside it, whichever shows the most. `rows: 1` forces one row;
   `rows: [2, 2]` forces that split (two rows of two).
@@ -64,10 +76,12 @@ Other keys: → / space next, ← back, `[` `]` previous/next slide, **L** level
   newt, regeneration) were found by web image search and their sources were never
   recorded. Each slide's notes mark these with ⚑; caption them when the source turns up.
   `tools/photos.tsv` says where each came from.
-- **3D models need the network.** If the room's connection is bad, the panel stays dark;
-  the photos on the same slide still carry it.
-- **The remaining static 3D renders are small** (450–750 px wide), so slides never enlarge
-  a picture past 1.6×. Caudata uses live models instead; the other decks are next.
+- **3D models in class are GIFs**, so they work offline. Only the 3D models slide at the end
+  needs the network. GIFs of models without a CC licence (Blackburn Lab, Florida Museum, and
+  others whose caption names no licence) are screen captures of the public embed, credited
+  in the caption; check that is acceptable before posting publicly.
+- **The model GIFs are 560 px wide** and the remaining static 3D renders 450–750 px, so slides
+  never enlarge a picture past 1.6×.
 - **Trees are fully resolved.** Where students need not know the order inside a clade
   (Salamandroidea, Neoaves, Afroaves, Afrotheria) it is still drawn, from a current
   phylogenomic tree named in the notes (Hime et al. 2021 for salamanders, Stiller et al.

@@ -17,6 +17,8 @@
   --hide-far: #b8c6be;
   --outline: #17211d;
   --critical: #d03b3b;
+  /* muscle blocks (D.MBLOCK in plate.js): one colour per block in the course's scheme */
+  --m-epax: #2f6db3; --m-hypax: #13897a; --m-limb: #5a8a1c; --m-a1: #b06a00; --m-a2: #b0407a; --m-a3: #6a4fc0; --m-hb: #7b6450; --m-text: #ffffff;
   --font-ui: "Source Sans 3", "Source Sans Pro", "Segoe UI", system-ui, sans-serif;
   color-scheme: light;
 }
@@ -26,6 +28,7 @@
     --ink: #edece3; --ink-2: #c4c9c0; --muted: #919d97; --rule: #34463e;
     --accent: #f5d76e; --accent-ink: #f5d76e; --accent-soft: rgba(245, 215, 110, 0.10);
     --hide: #34463f; --hide-far: #2a3934; --outline: #edeade; --critical: #ff8b7e;
+    --m-epax: #79a8ec; --m-hypax: #4cc4ad; --m-limb: #9cc95a; --m-a1: #f0a640; --m-a2: #ee86b8; --m-a3: #a993f2; --m-hb: #c4a98d; --m-text: #14201b;
     color-scheme: dark;
   }
 }
@@ -34,6 +37,7 @@
   --ink: #edece3; --ink-2: #c4c9c0; --muted: #919d97; --rule: #34463e;
   --accent: #f5d76e; --accent-ink: #f5d76e; --accent-soft: rgba(245, 215, 110, 0.10);
   --hide: #34463f; --hide-far: #2a3934; --outline: #edeade; --critical: #ff8b7e;
+  --m-epax: #79a8ec; --m-hypax: #4cc4ad; --m-limb: #9cc95a; --m-a1: #f0a640; --m-a2: #ee86b8; --m-a3: #a993f2; --m-hb: #c4a98d; --m-text: #14201b;
   color-scheme: dark;
 }
 
@@ -315,3 +319,33 @@ i { font-style: italic; }
 .tr-nodebg { fill: var(--board); }
 .gd td:empty { background: none; border: 2px dashed var(--rule); min-width: 80px; }
 .gd th { white-space: nowrap; }
+
+/* muscle chips: the block as a coloured tag, the chip's border in the same colour */
+.mg { --mc: var(--ink-2); border-color: var(--mc); padding-left: 8px; }
+.mg-epax { --mc: var(--m-epax); } .mg-hypax { --mc: var(--m-hypax); } .mg-limb { --mc: var(--m-limb); }
+.mg-a1 { --mc: var(--m-a1); } .mg-a2 { --mc: var(--m-a2); } .mg-a3 { --mc: var(--m-a3); } .mg-hb { --mc: var(--m-hb); }
+.mtag { flex: none; font: normal 700 0.72em/1 var(--font-ui); letter-spacing: 0.04em; text-transform: uppercase; color: var(--m-text); background: var(--mc); padding: 7px 12px; border-radius: 999px; }
+.pl2-lab.big.mg { padding-left: 10px; }
+
+/* models: every 3D model in the deck, click a tile for the live viewer */
+.md { position: absolute; inset: 0 40px 10px; display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); gap: 16px 20px; }
+.md-tile { all: unset; box-sizing: border-box; min-width: 0; display: flex; flex-direction: column; min-height: 0; cursor: pointer; border-radius: 14px; padding: 6px; background: var(--card); border: 2px solid var(--rule); transition: border-color 0.2s; }
+.md-tile:hover, .md-tile:focus-visible { border-color: var(--accent-ink); }
+.md-pic { position: relative; flex: 1 1 auto; min-height: 0; border-radius: 10px; overflow: hidden; background: #f9fbfa; }
+.md-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.md-pic iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #1c1c1f; }
+.md-go { position: absolute; right: 8px; bottom: 8px; padding: 2px 12px; border-radius: 14px; font: 600 19px/1.3 var(--font-ui); color: #fff; background: rgba(23, 33, 29, 0.62); pointer-events: none; }
+.md-tile.live .md-go { display: none; }
+.md-name { flex: none; margin: 6px 4px 0; font: 600 21px/1.15 var(--font-ui); color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.md-cap { flex: none; margin: 2px 4px 0; font: 400 19px/1.15 var(--font-ui); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.md-name:empty { display: none; }
+
+/* tips: practice advice and a link */
+.tp { position: absolute; inset: 0 120px; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
+.tp-list { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 22px; font: 600 34px/1.2 var(--font-ui); color: var(--ink); }
+.tp-list li { transition: opacity 0.35s; }
+.tp-list li::marker { color: var(--accent-ink); font-weight: 700; }
+.tp-list li.tp-off { opacity: 0; }
+.tp-list em { font-style: normal; color: var(--accent-ink); }
+.tp-link { align-self: flex-start; display: flex; align-items: baseline; gap: 18px; padding: 14px 30px; border-radius: 36px; text-decoration: none; font: 600 30px var(--font-ui); color: var(--ink); background: var(--accent-soft); border: 3px solid var(--accent-ink); }
+.tp-link b { color: var(--accent-ink); }

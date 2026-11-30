@@ -26,14 +26,44 @@
     return p;
   };
 
-  /* A Sketchfab model, live: drag to turn it, scroll to zoom. uid is the 32-character id at
-   * the end of the model's URL. It loads only while its slide is on screen and needs the
-   * network. extra.aspect (default 4/3) shapes the frame. */
+  /* A Sketchfab model. On its slide it is a GIF of the model turning slowly in yaw, pitch and
+   * roll (img/3d_<uid>.gif, made by tools/sf_gifs.py), so nobody has to stand at the computer
+   * to turn it and nothing waits on the network. uid is the 32-character id at the end of the
+   * model's URL. Every model a deck uses is also kept, live, for K.models (the "3D models"
+   * slide), where students can turn each one themselves. extra.aspect is the frame's shape
+   * (default 4/3), which sf_gifs.py reads from this call. extra.short names it on that slide. */
   K.sf = function (uid, cap, extra) {
-    const a = (extra && extra.aspect) || 4 / 3;
-    const q = 'autostart=1&preload=1&transparent=1&ui_theme=dark&ui_infos=0&ui_controls=0&ui_stop=0&ui_inspector=0&ui_settings=0&ui_help=0&ui_vr=0&ui_ar=0&ui_annotations=0&ui_hint=2&dnt=1';
-    return Object.assign({ embed: `https://sketchfab.com/models/${uid}/embed?${q}`, w: 1200, h: Math.round(1200 / a), up: 1, cap: cap || '' }, extra || {});
+    const x = Object.assign({}, extra || {});
+    const short = x.short; delete x.short; delete x.aspect;
+    const p = K.img('3d_' + uid + '.gif', cap, x);
+    p.sf = uid;
+    if (!K.sf.all.some((m) => m.uid === uid)) K.sf.all.push({ uid, cap: cap || '', name: short || x.label || '', src: p.src, w: p.w, h: p.h });
+    return p;
   };
+  K.sf.all = [];
+
+  /* Every 3D model in the deck, live, one tile each: the turning GIF until a tile is clicked,
+   * then the Sketchfab viewer in its place. For students looking on their own. */
+  K.models = (id, title, def) => seg(id, title, Object.assign({ heading: title, min: 0.5 }, def || {}), [{}],
+    [{ kind: 'models', box: BODY, list: K.sf.all.slice() }]);
+
+  /* The closing "Practice tips" slide: the same advice in every deck, then the deck's own
+   * lines (def.lines, e.g. what is shown but not tested), and the link to the practice trees. */
+  K.PHYLO = 'https://jonsmitchell.com/phylo';
+  K.practiceTips = (def) => K.tips('tips', 'Practice tips', Object.assign({}, def, {
+    lines: [
+      '*n* tips → *n − 1* nodes: each node is a point',
+      'Place the outgroups first, then split what is left',
+      'Group by shared derived traits, not by looks',
+      'Left-to-right order of tips means nothing'
+    ].concat(def.lines || []),
+    link: { href: K.PHYLO, text: 'Practice trees:' },
+    notes: ['The grading rule from lec16: a tree with X tips has X − 1 nodes, graded node by node.', 'jonsmitchell.com/phylo: the course tree and practice trees, for students on their own.'].concat(def.notes || [])
+  }));
+
+  /* Short lines, one per build if def.reveal, and an optional link card (def.link {href, text}). */
+  K.tips = (id, title, def) => seg(id, title, Object.assign({ heading: title, min: 1 }, def), range(def.reveal ? def.lines.length : 1),
+    [{ kind: 'tips', box: BODY, lines: def.lines, link: def.link, reveal: def.reveal }]);
 
   const seg = (id, title, def, builds, items) => ({
     id, title: plain(title), min: def.min || 1.5, tier: def.tier || 1, notes: def.notes || [],

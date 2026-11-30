@@ -6,6 +6,11 @@
  *   grid    A small table of key terms. reveal: 'col' or 'row' brings in one column or
  *           row per build after the first (the header row and first column stay up).
  *
+ *   models  Every 3D model in the deck, a tile each, showing its turning GIF. Click a tile and
+ *           the live Sketchfab viewer replaces the GIF there, to turn and zoom; leaving the
+ *           slide drops the viewers. For students going through the deck on their own.
+ *   tips    Short lines (one per build if reveal) and an optional link card.
+ *
  * Plates (plate.js) also take def.mini, a wordless tree in the header with one clade lit,
  * and def.legend, a short key under the pictures. GIF panels restart when their slide
  * comes up, so the animation starts from the beginning each time.
@@ -69,6 +74,49 @@
           e.classList.toggle('gd-off', !on);
         });
       }
+    };
+  };
+
+  D.parts.models = function (def, host) {
+    const root = D.el('div', 'md', host);
+    const n = def.list.length;
+    const cols = n <= 2 ? n : n <= 4 ? 2 : n <= 9 ? 3 : 4;
+    root.style.setProperty('--cols', cols);
+    const q = 'autostart=1&preload=1&ui_theme=dark&ui_infos=0&ui_controls=1&ui_stop=0&ui_inspector=0&ui_settings=0&ui_help=0&ui_vr=0&ui_ar=0&ui_annotations=0&ui_hint=2&dnt=1';
+    const tiles = def.list.map((m) => {
+      const t = D.el('button', 'md-tile', root);
+      t.type = 'button';
+      t.title = 'Load the live model: drag to turn, scroll to zoom';
+      const fr = D.el('div', 'md-pic', t);
+      const im = D.el('img', '', fr); im.src = m.src; im.alt = ''; im.draggable = false;
+      D.el('div', 'md-go', fr, 'turn it yourself');
+      D.el('div', 'md-name', t, D.fmt(m.name || ''));
+      D.el('div', 'md-cap', t, D.fmt(m.cap));
+      t.addEventListener('click', () => {
+        if (fr.querySelector('iframe')) return;
+        const f = D.el('iframe', '', fr);
+        f.title = '3D model'; f.allow = 'autoplay; fullscreen; xr-spatial-tracking';
+        f.setAttribute('allowfullscreen', ''); f.src = `https://sketchfab.com/models/${m.uid}/embed?${q}`;
+        t.classList.add('live');
+      });
+      return t;
+    });
+    return {
+      show() {},
+      hide() { tiles.forEach((t) => { const f = t.querySelector('iframe'); if (f) f.remove(); t.classList.remove('live'); }); }
+    };
+  };
+
+  D.parts.tips = function (def, host) {
+    const root = D.el('div', 'tp', host);
+    const ol = D.el('ol', 'tp-list', root);
+    const lines = def.lines.map((l) => D.el('li', '', ol, D.fmt(l)));
+    if (def.link) {
+      const a = D.el('a', 'tp-link', root, `<span>${D.fmt(def.link.text)}</span><b>${D.esc(def.link.href.replace(/^https?:\/\//, ''))}</b>`);
+      a.href = def.link.href; a.target = '_blank'; a.rel = 'noopener';
+    }
+    return {
+      show(b) { lines.forEach((e, i) => e.classList.toggle('tp-off', !!def.reveal && b < i)); }
     };
   };
 
