@@ -184,47 +184,26 @@ Gnathostomata
       ]
     }),
 
-    K.plate('proteid', 'Proteidae', {
-      min: 2, mini: at('Proteidae'),
-      head: { name: 'Proteidae', facts: '_Necturus_ · _Proteus_' },
+    K.plate('newt', 'Salamandridae', {
+      min: 2.5, mini: at('Salamandridae'),
+      head: { name: 'Salamandridae', facts: 'newts · true salamanders' },
       panels: [
-        I('ph_Necturus.jpg', '_Necturus maculosus_ · Matt Keevil · iNaturalist · CC BY-NC', { label: 'mudpuppy' }),
-        I('ph_Proteus.jpg', '_Proteus anguinus_', { label: 'olm' }),
-        SF('c04e618ff93b4af18b0113f159503ed7', '"Necturus Skull (Labeled)" by jdb56 · Sketchfab · CC BY', { short: '_Necturus_ skull', at: 1, aspect: 1 }),
-        I('Bauer1997_Fig3_Necturus-depressors.jpg', 'Bauer 1997', { label: 'ceratomandibularis: a jaw opener', m: 'a2', at: 2 })
+        I('ph_eft.jpg', 'Red eft · Judy Gallagher · CC BY 2.0', { label: 'keratinized skin' }),
+        I('ph_Notophthalmus.jpg', '_Notophthalmus viridescens_', { label: 'aquatic adult' }),
+        I('Wu2012_Fig5_Pachytriton-skull-frontosquamosal-arch.jpg', 'Wu, Wang & Hanken 2012', { label: 'frontosquamosal arch', at: 1 }),
+        I('ph_newt-larva.jpg', 'eastern newt larva · Brian Gratwicke · iNaturalist · CC BY', { label: 'larva', at: 2 })
       ],
-      foot: [{ text: '2 pairs of gill slits' }, { text: '3 ceratobranchials' }],
+      foot: [{ text: 'larva → eft → adult', at: 2 }],
       notes: [
-        'Opisthotic stays separate from the exoccipital: a larval condition (Iordansky 2001).',
-        '_Necturus_ has a uniquely complex ceratomandibularis: the proteid autapomorphy (Bauer 1997).',
-        'Olm: depigmented cave form, eyes under the skin, predicted lifespan >100 years (Voituron et al. 2011).',
-        '⚑ Olm photo from the 2022 slides (web image search); source not recorded.'
+        'Rough, dry, keratinized skin: the eft can wander far from water for years. Compare the slick plethodontid skin.',
+        'Frontosquamosal arch: a bony bridge over the orbit, thought to protect the retracted eye (Wu, Wang & Hanken 2012).',
+        '⚠ The 440 notes call it a convergent "temporal fenestra". Call it the frontosquamosal arch. Newts still lack a jugal.',
+        'Three-stage life cycle: larva → terrestrial eft → aquatic adult.',
+        '⚑ Aquatic-adult photo from the 2022 slides (web image search); source not recorded.'
       ]
     }),
 
-    K.plate('amphiuma', 'Amphiumidae', {
-      min: 2, mini: at('Amphiumidae'),
-      head: { name: 'Amphiumidae', facts: '_Amphiuma_' },
-      panels: [
-        I('ph_Amphiuma-limb.jpg', '_Amphiuma means_ · Clint Gibson · iNaturalist · CC BY-NC', { label: '_A. means_: 2 toes' }),
-        SF('95e31f7b5cc14c8fbcc71cecd6e18ac8', '"Two-Toed Amphiuma, Amphiumidae" · Florida Museum · Sketchfab', { short: '_Amphiuma_', aspect: 16 / 10 }),
-        I('Iordansky2001_Fig1_Amphiuma-skull.jpg', 'Iordansky 2001', { label: 'temporal crest', at: 1 })
-      ],
-      foot: [{ text: 'species by toe count: 1, 2 or 3' }, { text: 'larval ceratomandibularis kept', m: 'a2', at: 2 }],
-      notes: [
-        'Three species, told apart by toe count. One pair of gill slits. Females coil around their eggs.',
-        'Adult-type skull: firm temporal crest, pinnate adductors working over a parietal "pulley" (Iordansky 2001).',
-        'Keep the larval ceratomandibularis into adulthood (Bauer 1997).',
-      ]
-    }),
-
-    K.plate('rhyaco', 'Rhyacotritonidae', {
-      tier: 2, min: 0.5, mini: at('Rhyacotritonidae'),
-      head: { name: 'Rhyacotritonidae', facts: 'Pacific Northwest' },
-      panels: [I('ph_Rhyacotriton.jpg', '_R. kezeri_ · corndog · iNaturalist · CC BY-NC'), I('ph_Rhyacotriton-b.jpg', '_R. variegatus_ · spencer_riffle · iNaturalist · CC BY-NC')],
-      foot: [{ text: '4 species' }, { text: 'no paedomorphs' }],
-      notes: ['Four species, Pacific Northwest, no paedomorphic members. Cold seeps and splash zones.']
-    }),
+    /* ------------------------------------------------------------ skull */
 
     K.plate('ambystoma', 'Ambystomatidae', {
       min: 2, mini: at('Ambystomatidae'),
@@ -251,6 +230,48 @@ Gnathostomata
       notes: ['Some species are facultatively paedomorphic. Adults to ~35 cm; they bark.']
     }),
 
+    K.plate('proteid', 'Proteidae', {
+      min: 2, mini: at('Proteidae'),
+      head: { name: 'Proteidae', facts: '_Necturus_ · _Proteus_' },
+      panels: [
+        I('ph_Necturus.jpg', '_Necturus maculosus_ · Matt Keevil · iNaturalist · CC BY-NC', { label: 'mudpuppy' }),
+        I('ph_Proteus.jpg', '_Proteus anguinus_', { label: 'olm' }),
+        SF('c04e618ff93b4af18b0113f159503ed7', '"Necturus Skull (Labeled)" by jdb56 · Sketchfab · CC BY', { short: '_Necturus_ skull', at: 1, aspect: 1 }),
+        I('Bauer1997_Fig3_Necturus-depressors.jpg', 'Bauer 1997', { label: 'ceratomandibularis: a jaw opener', m: 'a2', at: 2 })
+      ],
+      foot: [{ text: '2 pairs of gill slits' }, { text: '3 ceratobranchials' }],
+      notes: [
+        'Opisthotic stays separate from the exoccipital: a larval condition (Iordansky 2001).',
+        '_Necturus_ has a uniquely complex ceratomandibularis: the proteid autapomorphy (Bauer 1997).',
+        'Olm: depigmented cave form, eyes under the skin, predicted lifespan >100 years (Voituron et al. 2011).',
+        '⚑ Olm photo from the 2022 slides (web image search); source not recorded.'
+      ]
+    }),
+
+    K.plate('rhyaco', 'Rhyacotritonidae', {
+      tier: 2, min: 0.5, mini: at('Rhyacotritonidae'),
+      head: { name: 'Rhyacotritonidae', facts: 'Pacific Northwest' },
+      panels: [I('ph_Rhyacotriton.jpg', '_R. kezeri_ · corndog · iNaturalist · CC BY-NC'), I('ph_Rhyacotriton-b.jpg', '_R. variegatus_ · spencer_riffle · iNaturalist · CC BY-NC')],
+      foot: [{ text: '4 species' }, { text: 'no paedomorphs' }],
+      notes: ['Four species, Pacific Northwest, no paedomorphic members. Cold seeps and splash zones.']
+    }),
+
+    K.plate('amphiuma', 'Amphiumidae', {
+      min: 2, mini: at('Amphiumidae'),
+      head: { name: 'Amphiumidae', facts: '_Amphiuma_' },
+      panels: [
+        I('ph_Amphiuma-limb.jpg', '_Amphiuma means_ · Clint Gibson · iNaturalist · CC BY-NC', { label: '_A. means_: 2 toes' }),
+        SF('95e31f7b5cc14c8fbcc71cecd6e18ac8', '"Two-Toed Amphiuma, Amphiumidae" · Florida Museum · Sketchfab', { short: '_Amphiuma_', aspect: 16 / 10 }),
+        I('Iordansky2001_Fig1_Amphiuma-skull.jpg', 'Iordansky 2001', { label: 'temporal crest', at: 1 })
+      ],
+      foot: [{ text: 'species by toe count: 1, 2 or 3' }, { text: 'larval ceratomandibularis kept', m: 'a2', at: 2 }],
+      notes: [
+        'Three species, told apart by toe count. One pair of gill slits. Females coil around their eggs.',
+        'Adult-type skull: firm temporal crest, pinnate adductors working over a parietal "pulley" (Iordansky 2001).',
+        'Keep the larval ceratomandibularis into adulthood (Bauer 1997).',
+      ]
+    }),
+
     K.plate('pletho', 'Plethodontidae', {
       min: 3, mini: at('Plethodontidae'),
       head: { name: 'Plethodontidae', facts: 'lungless salamanders' },
@@ -269,26 +290,6 @@ Gnathostomata
       ]
     }),
 
-    K.plate('newt', 'Salamandridae', {
-      min: 2.5, mini: at('Salamandridae'),
-      head: { name: 'Salamandridae', facts: 'newts · true salamanders' },
-      panels: [
-        I('ph_eft.jpg', 'Red eft · Judy Gallagher · CC BY 2.0', { label: 'keratinized skin' }),
-        I('ph_Notophthalmus.jpg', '_Notophthalmus viridescens_', { label: 'aquatic adult' }),
-        I('Wu2012_Fig5_Pachytriton-skull-frontosquamosal-arch.jpg', 'Wu, Wang & Hanken 2012', { label: 'frontosquamosal arch', at: 1 }),
-        I('ph_newt-larva.jpg', 'eastern newt larva · Brian Gratwicke · iNaturalist · CC BY', { label: 'larva', at: 2 })
-      ],
-      foot: [{ text: 'larva → eft → adult', at: 2 }],
-      notes: [
-        'Rough, dry, keratinized skin: the eft can wander far from water for years. Compare the slick plethodontid skin.',
-        'Frontosquamosal arch: a bony bridge over the orbit, thought to protect the retracted eye (Wu, Wang & Hanken 2012).',
-        '⚠ The 440 notes call it a convergent "temporal fenestra". Call it the frontosquamosal arch. Newts still lack a jugal.',
-        'Three-stage life cycle: larva → terrestrial eft → aquatic adult.',
-        '⚑ Aquatic-adult photo from the 2022 slides (web image search); source not recorded.'
-      ]
-    }),
-
-    /* ------------------------------------------------------------ skull */
     K.part('p-skull', 'Skull'),
 
     K.plate('schoch', 'Fewer bones', {
