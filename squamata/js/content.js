@@ -106,13 +106,13 @@ Squamata
       min: 2,
       head: { name: 'Salamander or lizard?' },
       panels: [I('q11_lizsal.jpg', '')],
-      foot: [{ text: 'scales or bare, moist skin', at: 1 }, { text: 'claws or none', at: 2 }, { text: 'ear opening', at: 3 }, { text: 'four fingers or five', at: 3 }],
+      foot: [{ text: 'scales, or bare wet skin?', at: 1 }, { text: 'claws?', at: 2 }, { text: 'ear hole?', at: 3 }, { text: 'four fingers or five?', at: 3 }],
       side: true,
       notes: [
-        'Ask the room first: which are salamanders? Colour and body shape are what fool people (the red-headed agamas and the red newts).',
-        'Answers, by my reading of the photos (check against your key): salamanders A, C, D, F, G, I; lizards B, E, H, J. A a bumpy dark newt; C green salamander (_Aneides_); D red-bellied newt (_Taricha_); F red eft; G a large stream salamander; I a plethodontid. B a girdled lizard (cordylid); E, H agamas; J an iguanian.',
-        'The cues are amniote traits from lecture 2: keratinized scales, claws; plus the lizard ear opening. Salamanders have four fingers, lizards five.',
-        '⚑ Photo sources not recorded (your exam-question composite; one panel carries a Gary Nafis credit, one Pierson Hill).'
+        'Ask the room first: which ones are salamanders? The colors are what get people. Look at the red-headed agamas and the red newts.',
+        'My read of the photos (check against your key): salamanders A, C, D, F, G, I; lizards B, E, H, J. A, a bumpy dark newt; C, green salamander (_Aneides_); D, red-bellied newt (_Taricha_); F, a red eft; G, a big stream salamander; I, a plethodontid. B, a girdled lizard; E and H, agamas; J, an iguanian.',
+        'This goes back to last lecture: scales and claws are keratin, and keratin in the skin is an amniote thing. Lizards also have an ear hole. Salamanders have four fingers; lizards have five.',
+        '⚑ Photo sources not recorded (your exam-question composite; one panel has a Gary Nafis credit, one Pierson Hill).'
       ]
     }),
 

@@ -18,10 +18,10 @@ YOLK, YOLK_EDGE, EMB, EMB_EDGE = '#f6d36b', '#a8861f', '#e9b9a4', '#9a5a44'
 AMN, ALL, CHOR = '#cfe3f5', '#f6d9b8', 'none'
 
 ORDER = ['yolk', 'amnion', 'allantois', 'chorion']
-TITLES = {'yolk': 'Embryo and yolk sac: shared by all vertebrate eggs',
-          'amnion': 'Amnion: a fluid-filled sac around the embryo',
-          'allantois': 'Allantois: waste storage and gas exchange',
-          'chorion': 'Chorion: the outermost membrane, under the shell'}
+TITLES = {'yolk': 'Every egg: an embryo and its yolk',
+          'amnion': 'Amnion: a sac around just the embryo',
+          'allantois': 'Allantois: basically a waste sack',
+          'chorion': 'Chorion: goes around the whole thing'}
 
 
 def label(x, y, tx, ty, name, job, state, anchor='start'):
@@ -68,13 +68,13 @@ def draw(k):
     # labels
     o.append(label(cx + 220, cy + 160, 960, 610, 'shell', '', 'old', 'start'))
     o.append(label(cx + 30, cy - 20, 270, 330, 'embryo', '', 'old', 'end'))
-    o.append(label(cx - 100, cy + 140, 270, 560, 'yolk sac', 'food', 'new' if k == 'yolk' else 'old', 'end'))
+    o.append(label(cx - 100, cy + 140, 270, 560, 'yolk sac', 'from mom', 'new' if k == 'yolk' else 'old', 'end'))
     if st('amnion'):
-        o.append(label(cx + 110, cy - 130, 960, 150, 'amnion', 'fluid around the embryo', st('amnion'), 'start'))
+        o.append(label(cx + 110, cy - 130, 960, 150, 'amnion', 'just the embryo', st('amnion'), 'start'))
     if st('allantois'):
-        o.append(label(cx + 230, cy + 80, 960, 470, 'allantois', 'waste · gas exchange', st('allantois'), 'start'))
+        o.append(label(cx + 230, cy + 80, 960, 470, 'allantois', 'stores the waste', st('allantois'), 'start'))
     if st('chorion'):
-        o.append(label(cx - 230, cy - 110, 270, 150, 'chorion', 'gas exchange', st('chorion'), 'end'))
+        o.append(label(cx - 230, cy - 110, 270, 150, 'chorion', 'around everything', st('chorion'), 'end'))
     o.append('</svg>')
     return ''.join(o)
 

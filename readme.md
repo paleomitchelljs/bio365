@@ -25,6 +25,20 @@ Other keys: → / space next, ← back, `[` `]` previous/next slide, **L** level
 Esc leaves). The clock's plan is scaled to each outline's own timing
 (`minutes` in `content.js`).
 
+## Voice
+
+Words on slides and in the notes are written the way the lectures are actually given (the 440 and 365
+transcripts, and the old PowerPoints), not as textbook prose:
+
+- **Plain words first, the term after:** "bones in the skin (osteoderms)", "belly ribs", "socket teeth
+  (thecodont)", "teeth on top of the jaw", "one hole … two holes", "three sacs around the embryo".
+- **Chips are short fragments**, the way the old slides were: "Ribs used to breathe", "Scapula sits deep
+  to ribs", "Keratin in skin (+ claws)". Titles can be playful ("Breathing in a box").
+- **Notes read like the lecture:** "So…", "The weird thing is…", "That's not the weird thing", "The trick
+  is…", "not a big deal", "Nobody's really sure", "This goes back to…", "If I tell you on a test…".
+  Etymology in passing ("osteo, bone; derm, skin"; "acro like acrobat").
+- **No paper citations in slide headers**; figure captions keep their credits. No subtitles.
+
 ## How it is built
 
 - `shared/`: the deck engine from the fs110 decks (`deck.js`, `parts/plate.js`,
