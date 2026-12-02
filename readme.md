@@ -40,8 +40,10 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
   worry about", "if I give you", "which means", "really, really", "humongous", and anatomy told in
   the future tense ("they're going to have…"). Rare, so use sparingly: "the weird thing is" and
   "this goes back to" (0.1 each).
-- **Terms:** the plain description with the term ("bones in the skin, osteoderms"; "socket teeth,
-  thecodont"), and the root in passing ("osteo is bone, derm is skin"; "acro, like acrobat").
+- **Terms:** always the anatomical term, with the plain gloss alongside, never in place of it, the way
+  the lectures do it ("bend side to side… with lateral flexion", "it moves dorsoventrally";
+  "osteoderms, bones in the skin"; "thecodont, socket teeth"). The root goes in passing ("osteo is
+  bone, derm is skin"; "acro, like acrobat").
 - **No paper citations in slide headers**; figure captions keep their credits. No subtitles.
 - **No test framing.** Nothing says "on a test", "exam", or "not tested"; say what the fact is useful for
   (telling a skull, a fossil or a roadkill apart; comparing how two animals solve the same problem).

@@ -77,7 +77,7 @@ P_IN = [P_BASE, (860, 282), (838, 300), (848, 325), (880, 336), (896, 352), (876
 
 def cryptodire(retracted):
     o = [f'<text x="40" y="110" font-size="30" font-weight="700" fill="{INK}">Cryptodira</text>',
-         f'<text x="40" y="142" font-size="24" fill="{MUTED}">side view · neck pulls straight back</text>']
+         f'<text x="40" y="142" font-size="24" fill="{MUTED}">side view · dorsoventral flexion</text>']
     # legs and tail, then the neck (under the shell edge), then the shell over it
     o.append(f'<path d="M250,405 l-26,62 l38,0 z" fill="{SKIN}" stroke="{SKIN_EDGE}" stroke-width="2"/>')
     o.append(f'<path d="M500,405 l18,60 l36,-6 z" fill="{SKIN}" stroke="{SKIN_EDGE}" stroke-width="2"/>')
@@ -87,25 +87,25 @@ def cryptodire(retracted):
     o.append(f'<rect x="230" y="402" width="344" height="18" rx="4" fill="{SHELL}" stroke="{SHELL_EDGE}" stroke-width="2.5"/>')
     if retracted:
         o.append(f'<text x="400" y="230" text-anchor="middle" font-size="22" fill="{SHELL_EDGE}">shell see-through</text>')
-        o.append(f'<text x="420" y="520" text-anchor="middle" font-size="26" font-weight="700" fill="{RED}">a vertical S; head still faces forward</text>')
+        o.append(f'<text x="420" y="520" text-anchor="middle" font-size="26" font-weight="700" fill="{RED}">S-bend in the vertical plane</text>')
     return ''.join(o)
 
 
 def pleurodire(retracted):
     o = [f'<text x="650" y="110" font-size="30" font-weight="700" fill="{INK}">Pleurodira</text>',
-         f'<text x="650" y="142" font-size="24" fill="{MUTED}">from above · neck bends sideways</text>']
+         f'<text x="650" y="142" font-size="24" fill="{MUTED}">from above · lateral flexion</text>']
     for (x, y, dx, dy) in [(860, 205, -30, -40), (860, 395, -30, 40), (1065, 210, 30, -38), (1065, 390, 30, 38)]:
         o.append(f'<ellipse cx="{x + dx / 2}" cy="{y + dy / 2}" rx="26" ry="16" transform="rotate({math.degrees(math.atan2(dy, dx)):.0f} {x + dx / 2} {y + dy / 2})" fill="{SKIN}" stroke="{SKIN_EDGE}" stroke-width="2"/>')
     o.append(f'<path d="M1140,300 l40,0" stroke="{SKIN_EDGE}" stroke-width="12" stroke-linecap="round"/>')
     o.append(neck(P_IN if retracted else P_OUT))
     o.append(f'<ellipse cx="965" cy="300" rx="180" ry="128" fill="{SHELL}" fill-opacity="{0.55 if retracted else 1}" stroke="{SHELL_EDGE}" stroke-width="3"/>')
     if retracted:
-        o.append(f'<text x="965" y="520" text-anchor="middle" font-size="26" font-weight="700" fill="{RED}">head tucked under the front edge</text>')
+        o.append(f'<text x="965" y="520" text-anchor="middle" font-size="26" font-weight="700" fill="{RED}">S-bend under the carapace rim</text>')
     return ''.join(o)
 
 
 STATES = {'out': (False, False), 'crypto': (True, False), 'both': (True, True)}
-TITLES = {'out': 'Necks out', 'crypto': 'Cryptodira: pull it straight back', 'both': 'Pleurodira: bend it to the side'}
+TITLES = {'out': 'Neck retraction', 'crypto': 'Cryptodira: dorsoventral flexion', 'both': 'Pleurodira: lateral flexion'}
 
 
 def draw(k):
