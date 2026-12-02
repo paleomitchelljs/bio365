@@ -351,6 +351,36 @@ Diapsida
       ]
     }),
 
+    K.plate('turtle-div', 'Turtle diversity', {
+      min: 1.5,
+      head: { name: 'Testudines', facts: '~360 species' },
+      panels: [
+        I('ph_Chelodina.jpg', '_Chelodina_ · Dominic Williams · iNaturalist · CC BY', { label: 'Chelidae: snake-necked turtle' }),
+        I('ph_Podocnemis.jpg', '_Podocnemis unifilis_ · kattenkwaad · iNaturalist · CC BY-NC', { label: 'Podocnemididae: river turtle' }),
+        I('ph_Apalone.jpg', '_Apalone spinifera_ · salamanderdance · iNaturalist · CC BY-NC', { label: 'Trionychidae: softshell', at: 1 }),
+        I('ph_Terrapene.jpg', '_Terrapene carolina_ · richard864 · iNaturalist · CC BY-NC', { label: 'Emydidae: box turtle', at: 2 }),
+        I('ph_Aldabrachelys.jpg', '_Aldabrachelys gigantea_ · Rafi Amar · iNaturalist · CC BY-NC', { label: 'Testudinidae: tortoise', at: 2 }),
+        I('ph_Chelonia.jpg', '_Chelonia mydas_ · mtsct · iNaturalist · CC BY-NC', { label: 'Cheloniidae: sea turtle', at: 3 })
+      ],
+      foot: [
+        { text: 'Pleurodira: ~95 sp' },
+        { text: 'Trionychia: ~35 sp', at: 1 },
+        { text: 'Testudinoidea: ~190 sp', at: 2 },
+        { text: 'Americhelydia: ~45 sp', at: 3 }
+      ],
+      notes: [
+        "~360 species (Turtle Taxonomy Working Group checklist)",
+        "Pleurodira ~95: Chelidae ~60 (S America, Australia), Pelomedusidae ~27 (Africa), Podocnemididae 8",
+        "Cryptodira ~265",
+        [
+          "Trionychia ~35: Trionychidae (softshells) + _Carettochelys_ (pig-nosed turtle)",
+          "Testudinoidea ~190: Geoemydidae ~70, Testudinidae (tortoises) ~65, Emydidae (pond and box turtles) ~55, _Platysternon_ 1",
+          "Americhelydia ~45: Kinosternidae (mud, musk) ~30, Chelydridae (snappers) 5, sea turtles 7 (6 cheloniids + _Dermochelys_), _Dermatemys_ 1"
+        ],
+        "Size range: _Dermochelys_ >500 kg; speckled padloper (_Chersobius signatus_) ~10 cm"
+      ]
+    }),
+
     K.plate('shell', 'The shell', {
       min: 2.5, mini: turtle('Testudines'),
       head: { name: 'Shell!', facts: 'ribs + vertebrae + osteoderms' },
@@ -699,6 +729,31 @@ Diapsida
           "440 notes: _Tomistoma_ \"convergently narrow\"; outdated"
         ],
         "Snout width and diet: narrower = more fish; wider = more turtles; all mainly fish"
+      ]
+    }),
+
+    K.plate('croc-div', 'Crocodylian diversity', {
+      min: 1.5,
+      head: { name: 'Crocodylia', facts: '~27 species' },
+      panels: [
+        I('ph_Alligator.jpg', '_Alligator mississippiensis_ · Josiah Smith · iNaturalist · CC BY-NC', { label: '_Alligator_' }),
+        I('ph_Caiman.jpg', '_Caiman crocodilus_ · mirella_cosimato · iNaturalist · CC BY-NC', { label: 'caiman' }),
+        I('ph_Crocodylus-niloticus.jpg', '_Crocodylus niloticus_ · Josef Stulz · iNaturalist · CC BY-NC', { label: '_Crocodylus_', at: 1 }),
+        I('ph_Osteolaemus.jpg', '_Osteolaemus tetraspis_ · beavisnail · iNaturalist · CC BY-NC', { label: 'dwarf crocodile', at: 1 }),
+        I('ph_Gavialis.jpg', '_Gavialis gangeticus_ · juergenschneider · iNaturalist · CC BY-NC', { label: 'gharial: _Gavialis_', at: 2 }),
+        I('ph_Tomistoma.jpg', '_Tomistoma schlegelii_ · jimsteamer · iNaturalist · CC BY-NC', { label: 'false gharial: _Tomistoma_', at: 2 })
+      ],
+      foot: [
+        { text: 'Alligatoridae: 8 sp' },
+        { text: 'Crocodylidae: ~17 sp', at: 1 },
+        { text: 'Gavialidae: 2 sp', at: 2 }
+      ],
+      notes: [
+        "~27–28 species; counts shift with splits (e.g. _Osteolaemus_, _Mecistops_, _Crocodylus niloticus_ / _C. suchus_)",
+        "Alligatoridae 8: _Alligator_ 2 (_A. mississippiensis_, _A. sinensis_); caimans 6 (_Caiman_ 3, _Melanosuchus_ 1, _Paleosuchus_ 2)",
+        "Crocodylidae ~17: _Crocodylus_ ~14, _Mecistops_ 2, _Osteolaemus_ 1 (dwarf crocodile, W–C Africa, ~1.5 m)",
+        "Gavialidae 2: _Gavialis gangeticus_ (India, Nepal; males: narial boss, the \"ghara\"), _Tomistoma schlegelii_ (SE Asia)",
+        "Size range: _Paleosuchus palpebrosus_ ~1.5 m; _Crocodylus porosus_ >6 m"
       ]
     }),
 
