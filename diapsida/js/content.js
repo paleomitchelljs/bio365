@@ -163,10 +163,10 @@ Diapsida
       head: { name: 'Amniote Egg', facts: 'Chorion · Amnion · Allantois' },
       panels: [I('fig_amniote-egg.jpg', 'Chicken egg, day 9 · KDS4444 · Wikimedia Commons · CC BY-SA 4.0')],
       foot: [
-        { text: 'Amnion: just the embryo', at: 1 },
-        { text: 'Allantois: the waste sack', at: 2 },
-        { text: 'Chorion: around everything', at: 3 },
-        { text: 'Internal fertilization', at: 4 }
+        { text: 'Internal fertilization + Embryo derived membranes' },
+        { text: 'Amnion: surrounds the embryo', at: 1 },
+        { text: 'Allantois: fills with waste', at: 2 },
+        { text: 'Chorion: Surrounds everything', at: 3 }
       ],
       side: true,
       notes: [
