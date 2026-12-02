@@ -980,7 +980,7 @@ Diapsida
       head: { name: 'Lepidosaurs: Tuatara', facts: '_Sphenodon punctatus_' },
       panels: [
         I('ph_Sphenodon-body.jpg', '_Sphenodon punctatus_ · Emma Rowell · iNaturalist · CC BY-NC'),
-        M('13e036e489d34dae94a08ea16d7b6fe8', SF('Tuatara (NHMW-ZOO-HS-32311)', 'Natural History Museum Vienna', 'CC BY-NC 4.0'), { short: 'Tuatara', at: 1, aspect: 16 / 10 })
+        M('2d4a344ba82546b0973a8e51894c172a', '"Tuatara Skull Anatomy" · Blackburn Lab · Sketchfab', { label: 'bones colored', short: 'Tuatara skull', at: 1, aspect: 16 / 10 })
       ],
       foot: [{ text: '1 species' }, { text: 'New Zealand', at: 1 }, { text: 'Active at 5–12 °C', at: 1 }],
       notes: [
@@ -1147,9 +1147,7 @@ Diapsida
 
     K.models('models', '3D models', { notes: [
                                     "All 3D models in the deck, live (Sketchfab; needs the network)"
-                                  ] }),
-
-    K.practiceTips({ lines: ['Turtles: sister to archosaurs'] })
+                                  ] })
   ];
 
   window.DECK = { title: 'Diapsida', session: 50, minutes: 50, segments };
