@@ -1,11 +1,15 @@
 # BIO 365 lectures
 
-Five lecture decks for the end of BIO 365, one per outline in
-`comparative/lectures/outlines/`. Static pages, no build step: open `index.html`, which lists
+Lecture decks for BIO 365: the five tetrapod decks, one per outline in
+`comparative/lectures/outlines/`, and the fish decks, built backwards from the 2026 lectures
+(the 2026 BIOL 440 PowerPoints, the 365 transcripts, and figures from the paper bank, clipped into
+`outlines/images/F*_…/`). Static pages, no build step: open `index.html`, which lists
 the lectures and links to the phylogeny practice site (jonsmitchell.com/phylo).
 
 | Folder | Lecture |
 |---|---|
+| [`actinistia/`](actinistia/) | Sarcopterygii and coelacanths (first part of one class with Dipnoi) |
+| [`dipnoi/`](dipnoi/) | Lungfish (second part of that class) |
 | [`caudata/`](caudata/) | 1. Salamanders |
 | [`diapsida/`](diapsida/) (was `reptiles/`, which now redirects) | 2. Diapsida: Testudines, Crocodylia, *Sphenodon* (birds and squamates have their own) |
 | [`squamata/`](squamata/) | 3. Lizards and snakes |
