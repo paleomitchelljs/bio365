@@ -17,7 +17,7 @@ import glob, json, os, re, struct, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-DECKS = ['actinopterygii', 'actinistia', 'dipnoi', 'caudata', 'diapsida', 'squamata', 'aves', 'mammalia']
+DECKS = ['chondrichthyes', 'actinopterygii', 'actinistia', 'dipnoi', 'caudata', 'diapsida', 'squamata', 'aves', 'mammalia']
 REF = re.compile(r"""['"](?:img/)?([A-Za-z0-9][A-Za-z0-9_.\-]*\.(?:jpg|gif|svg))['"]""")
 # a Sketchfab model (K.sf, named SF or M in content.js) shows as 3d_<uid>.gif, made by tools/sf_gifs.py
 SFREF = re.compile(r"\b(?:SF|M|K\.sf)\('([0-9a-f]{32})'")

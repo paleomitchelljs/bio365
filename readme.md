@@ -8,6 +8,7 @@ the lectures and links to the phylogeny practice site (jonsmitchell.com/phylo).
 
 | Folder | Lecture |
 |---|---|
+| [`chondrichthyes/`](chondrichthyes/) | Chimaeras, sharks and rays (parts of six classes in 2026, condensed to one) |
 | [`actinopterygii/`](actinopterygii/) | Ray-finned fish (four classes in 2026, condensed to one) |
 | [`actinistia/`](actinistia/) | Sarcopterygii and coelacanths (first part of one class with Dipnoi) |
 | [`dipnoi/`](dipnoi/) | Lungfish (second part of that class) |
