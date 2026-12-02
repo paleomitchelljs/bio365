@@ -20,7 +20,7 @@ import json, math, os, re, shutil, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-DECKS = ['actinistia', 'dipnoi', 'caudata', 'diapsida', 'squamata', 'aves', 'mammalia']
+DECKS = ['actinopterygii', 'actinistia', 'dipnoi', 'caudata', 'diapsida', 'squamata', 'aves', 'mammalia']
 CALL = re.compile(r"\b(?:SF|M|K\.sf)\('([0-9a-f]{32})'(.*)")
 W = 560            # GIF width, px
 FPS = 10
