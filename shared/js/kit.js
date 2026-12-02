@@ -3,7 +3,8 @@
  * Every builder takes (id, title, def) where def may carry:
  *   tier    1 condensed (default), 2 expanded, 3 full; L switches level
  *   min     minutes the clock counts for the slide
- *   notes   lines for the speaker window (S). The slide itself stays words-light:
+ *   notes   outline bullets of facts for the speaker window (S); a nested array = sub-bullets of the
+ *           bullet before it. No advice or stage directions. The slide itself stays words-light:
  *           names of clades and parts, and the odd number. Everything else is said.
  *
  * K.img(name, cap, extra) is a picture in img/, sized from js/dims.js, which
@@ -58,7 +59,7 @@
       'Left-to-right order of tips means nothing'
     ].concat(def.lines || []),
     link: { href: K.PHYLO, text: 'Practice trees:' },
-    notes: ['A tree with X tips has X − 1 nodes, and each node is its own claim about who is related to whom, so check them one at a time.', 'jonsmitchell.com/phylo: the course tree and practice trees, for students on their own.'].concat(def.notes || [])
+    notes: ['A fully resolved tree with X tips has X − 1 nodes', 'Each node: one hypothesis of relationship', 'jonsmitchell.com/phylo: the course tree and practice trees'].concat(def.notes || [])
   }));
 
   /* Short lines, one per build if def.reveal, and an optional link card (def.link {href, text}). */

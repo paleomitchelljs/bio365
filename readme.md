@@ -34,12 +34,9 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
   sits deep to ribs", "Keratin in skin (+ claws)"), "!" on the diagnostic feature ("Foramen of
   Panizza!", "Osteoderms!", "Hard palate!"), and titles as "Clade: Subclade (~N sp)" or a plain
   phrase ("Breathing in a box", "Amniotes: Temporal Opening").
-- **Notes read like the lectures.** What is actually said most (per 10,000 words in 365 lec01–25):
-  "basically" (18), "kind of" (15), "weird" as an adjective (15), "a bunch of" (10), "fun" (10),
-  "remember" (5), "for the most part" (3), "the big thing" (2), "I want you to know", "you don't have to
-  worry about", "if I give you", "which means", "really, really", "humongous", and anatomy told in
-  the future tense ("they're going to have…"). Rare, so use sparingly: "the weird thing is" and
-  "this goes back to" (0.1 each).
+- **Speaker notes are outline bullets of facts**: terms, numbers, who has what, sources, and
+  corrections stated as facts. No advice, no stage directions, no scripted speech. A nested array in
+  `notes` is shown as sub-bullets of the bullet before it.
 - **Terms:** always the anatomical term, with the plain gloss alongside, never in place of it, the way
   the lectures do it ("bend side to side… with lateral flexion", "it moves dorsoventrally";
   "osteoderms, bones in the skin"; "thecodont, socket teeth"). The root goes in passing ("osteo is

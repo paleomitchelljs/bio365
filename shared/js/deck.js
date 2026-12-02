@@ -216,7 +216,10 @@
   function notes() {
     if (!notesWin || notesWin.closed) return;
     const { s, b } = S.pos, seg = segs[s], d = notesWin.document;
-    const list = (seg.notes || []).map((n) => `<li>${Deck.md(n)}</li>`).join('');
+    /* Outline: a string is a bullet; an array right after it holds that bullet's sub-bullets. */
+    const outline = (items) => items.reduce((h, n) => Array.isArray(n)
+      ? h.replace(/<\/li>$/, `<ul>${outline(n)}</ul></li>`) : h + `<li>${Deck.md(n)}</li>`, '');
+    const list = outline(seg.notes || []);
     const n = (seg.builds || []).filter((x, k) => allowed(s, k)), at = n.indexOf(seg.builds[b]) + 1;
     d.body.innerHTML = `<header><b>${Deck.esc(seg.title.replace(/_/g, ''))}</b><span>${at} / ${n.length}${sched[s] ? ' · ' + Math.round(sched[s].a) + '–' + Math.round(sched[s].b) + ' min' : ''}</span></header>` +
       (list ? `<ul>${list}</ul>` : '<p class="none">No notes.</p>') +
@@ -231,7 +234,7 @@
       const st = d.createElement('style'); st.id = 'nstyle';
       st.textContent = 'body{margin:0;padding:22px 28px;font:22px/1.4 "Source Sans 3",system-ui,sans-serif;background:#1b2823;color:#edece3}' +
         'header{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-bottom:1px solid #34463e;padding-bottom:10px}' +
-        'header b{font-size:30px}header span{color:#919d97;font-size:18px;white-space:nowrap}ul{padding-left:1.1em}li{margin:0 0 .55em}' +
+        'header b{font-size:30px}header span{color:#919d97;font-size:18px;white-space:nowrap}ul{padding-left:1.1em}li{margin:0 0 .55em}li ul{margin:.3em 0 0;font-size:.9em}li li{margin:0 0 .25em}' +
         'em{font-style:normal;color:#f5d76e}footer{margin-top:18px;color:#919d97;font-size:18px}.none{color:#919d97}';
       d.head.appendChild(st);
     }

@@ -80,10 +80,17 @@ Diapsida
       sub: 'amniotes · turtles · crocodylians · tuatara',
       pic: 'img/ph_Sphenodon.jpg', cap: '_Sphenodon punctatus_, the tuatara · wild_wind · iNaturalist · CC BY',
       notes: [
-        'One class. Level 1 is ~50 min; level 2 (L) adds extras, and then the clock spills into a second day.',
-        'Rough plan: amniotes ~13 min, turtles ~15, crocodylians ~11, _Sphenodon_ ~6, pairs/clues/tree ~6.',
-        'Caudata ran out at the tongues. If we\'re behind at the croc heart, say the liver piston in a sentence and go to _Sphenodon_. Don\'t skip the give-aways and the tree at the end; that\'s where it all comes together.',
-        'Three groups, each basically the last of a big Mesozoic radiation, and each one does something weird with one system: turtles the trunk, crocodylians the heart and lungs, _Sphenodon_ the skull and teeth.'
+        "Sections: Amniota · Testudines · Crocodylia · _Sphenodon_",
+        "Level 1 ≈ 50 min",
+        [
+          "Amniota ~13 · Testudines ~15 · Crocodylia ~11 · _Sphenodon_ ~6 · review ~6"
+        ],
+        "Each living group: the remnant of a large Mesozoic radiation",
+        [
+          "Testudines: trunk (shell, ventilation)",
+          "Crocodylia: heart and lungs",
+          "_Sphenodon_: skull and teeth"
+        ]
       ]
     }),
 
@@ -94,17 +101,24 @@ Diapsida
       foot: [{ text: 'Two temporal fenestrae' }, { text: 'No temporal fenestrae', at: 1 }, { text: 'Both diapsids?', at: 2 }],
       side: true,
       notes: [
-        'Same bones on both skulls. The tuatara has the classic diapsid skull: two holes, two bars. The snapping turtle has no holes at all.',
-        'So how is a turtle a diapsid with no holes in its head? We\'ll get there.',
-        'Remember the newts: a hole in the top of the skull, and I said amniotes do this a couple of different ways. Today is that.',
-        'These are the bones you\'ll name on the turtle skulls in lab, and they\'re all on this figure: premaxilla, maxilla, jugal, quadratojugal, squamosal, postorbital, parietal, frontal, prefrontal, quadrate.'
+        "Werneburg & Preuschoft 2024, Fig. 1: same temporal-region bones labeled on both skulls",
+        [
+          "premaxilla, maxilla, jugal, quadratojugal, squamosal, postorbital, parietal, frontal, prefrontal, quadrate"
+        ],
+        "_Sphenodon_: upper + lower temporal fenestrae; both bars complete",
+        "_Chelydra_: no temporal fenestrae; skull roof emarginated from behind",
+        "Both are diapsids: turtle fenestrae closed secondarily",
+        "Temporal openings outside amniotes: salamandrids (frontosquamosal arch, Caudata)"
       ]
     }),
 
     K.path('where', 'Where we are', {
       min: 0.5, root: 'Vertebrata', to: 'Diapsida',
       steps: [{}, { hi: ['Amniota'] }, { hi: ['Diapsida'] }],
-      notes: ['Here\'s the branch we skipped when we did frogs and salamanders: Amniota. Diapsida = Sauria, for the living ones; you can use either.']
+      notes: [
+        "Amniota: sister to Lissamphibia within Tetrapoda",
+        "Diapsida = Sauria (living taxa)"
+      ]
     }),
 
     /* ============================================================ amniotes */
@@ -119,10 +133,28 @@ Diapsida
         { on: 'Diapsida', text: 'Two temporal fenestrae', at: 2 }
       ],
       notes: [
-        'Two groups of amniotes make it to today. Synapsida: that\'s mammals, us, plus a bunch of fossil things like _Dimetrodon_. _Dimetrodon_ is not a dinosaur; it\'s closer to you than to any dinosaur. Diapsida: basically everything else, birds included. Mammals get their own day.',
-        'Build 3: today we\'re going to do three of them, kind of one from each part of the tree. Squamates and birds get their own lectures.',
-        'Turtles sister to archosaurs: that\'s got the most evidence. A bunch of people still put them with the lepidosaurs, and the data aren\'t totally settled, so either is defensible. I don\'t care which one you use.',
-        'Smallest clade is how you say how related two animals are. Kangaroo + crocodile: Amniota. Crocodile + _Dimetrodon_: Amniota. _Sphenodon_ + eagle: Diapsida. Frog + turtle: Tetrapoda.'
+        "Living amniotes: two clades",
+        [
+          "Synapsida: mammals + fossil stem (_Dimetrodon_, a Permian \"pelycosaur\"; not a dinosaur)",
+          "Diapsida: lepidosaurs, turtles, crocodylians, birds"
+        ],
+        "Diapsida",
+        [
+          "Lepidosauria = _Sphenodon_ + Squamata",
+          "Archelosauria = Testudines + Archosauria (Crocodylia + Aves)"
+        ],
+        "Turtle position",
+        [
+          "Sister to Archosauria: best supported (molecular data)",
+          "Sister to Lepidosauria: older alternative, still defended by some"
+        ],
+        "Smallest clades",
+        [
+          "kangaroo + crocodile = Amniota",
+          "crocodile + _Dimetrodon_ = Amniota",
+          "_Sphenodon_ + eagle = Diapsida",
+          "frog + turtle = Tetrapoda"
+        ]
       ]
     }),
 
@@ -138,14 +170,26 @@ Diapsida
       ],
       side: true,
       notes: [
-        'Every vertebrate egg has an embryo and a yolk ("vitellus" on the figure; same thing). A fish egg or a frog egg basically stops there, and it trades water and waste with whatever\'s around it, which means it has to be somewhere wet.',
-        'The big thing: the yolk comes from mom, but these three sacs come from the embryo itself. When a chicken lays an egg there\'s no chorion in it, no amnion, no allantois. The embryo divides, gastrulates, and then makes the sacs for itself.',
-        'Amnion (build 1): goes around just the embryo, full of fluid. It names the group.',
-        'Allantois (build 2): kind of the opposite of the yolk. The yolk gives you food; the allantois stores the waste. Uric acid, for most reptiles and birds. It also helps with gas exchange.',
-        'Chorion (build 3): goes around pretty much the whole thing, yolk included, right under the shell. Helps it not dry out, and does gas exchange. In placental mammals, chorion + allantois make the placenta.',
-        'I want you to know all three, and which one is which. Amnion vs. chorion is the one people mix up: amnion is just the embryo, chorion is everything.',
-        'Build 4, the trade-off: the shell goes on before the egg is laid, so the sperm have to get there first. All amniotes have internal fertilization.',
-        'It\'s not how we got onto land; tetrapods were already on land, and plethodontids lay eggs on land with no amnion. What it buys you is decoupling your eggs from the water: lay them wherever you want.'
+        "All vertebrate eggs: embryo + yolk (vitellus) in a yolk sac",
+        "Amniote eggs add three extraembryonic membranes",
+        [
+          "Made by the embryo after gastrulation; absent from the egg when laid"
+        ],
+        "Amnion: fluid-filled sac around the embryo only; names Amniota",
+        "Allantois: outgrowth of the hindgut",
+        [
+          "Stores nitrogenous waste (uric acid in most reptiles and birds)",
+          "Vascularized; fuses with chorion as the chorioallantois (gas exchange)"
+        ],
+        "Chorion: outermost membrane; encloses embryo, yolk sac, allantois; lies under the shell",
+        [
+          "Gas exchange; limits water loss",
+          "Therians: chorion + allantois contribute to the placenta"
+        ],
+        "Shell and albumen added in the oviduct before laying → internal fertilization in all amniotes",
+        "Egg develops on land; no aquatic larva",
+        "Terrestrial eggs without these membranes: plethodontid salamanders, some frogs",
+        "Figure: chicken egg, day 9 · KDS4444 · Wikimedia Commons · CC BY-SA 4.0"
       ]
     }),
 
@@ -158,13 +202,21 @@ Diapsida
         ['Skin', 'Keratin in skin', 'Thin: cutaneous respiration'],
         ['Digits', 'Claws', 'No claws'],
         ['Breathing', 'Ribs used to breathe (costal)', 'Buccal pump'],
-        ['Kidneys', 'Metanephric', 'Mesonephric']
+        ['Kidneys', 'Metanephric', 'Opisthonephric']
       ],
       notes: [
-        'Remember newts: they thicken up the keratin, but they don\'t have the proteins that glue it into our kind of skin. And salamandroids fertilize internally with a spermatophore. They each get part of the way there; amniotes have the whole set.',
-        'Claws: keratin wrapped around the last bone of the finger. Look at a salamander or a frog: no claws. You have them; they\'re your fingernails.',
-        'Ribs used to breathe: muscles swing the ribs out and that pulls air in. Frogs and salamanders push air in with the floor of the mouth. Turtles are about to break this rule, and crocs add a liver piston on top.',
-        'Kidneys: a new kidney farther back (metanephros) does the work in adults. You don\'t have to worry about the details here.'
+        "Keratinized (cornified) epidermis: keratin + keratin-associated proteins; reduces water loss",
+        [
+          "Salamandrids: thickened keratin layer, not fully cornified"
+        ],
+        "Claws: keratin sheath on the terminal phalanx",
+        "Costal aspiration: trunk muscles expand the rib cage; air drawn in",
+        [
+          "Lissamphibians: buccal pump (floor of the mouth)"
+        ],
+        "Metanephric kidney + ureter in adults; lissamphibians: opisthonephros",
+        "Internal fertilization: all amniotes; also caecilians, most salamanders (spermatophore), a few frogs",
+        "No larval stage"
       ]
     }),
 
@@ -180,11 +232,22 @@ Diapsida
       ],
       side: true,
       notes: [
-        'What are they for? The jaw closer, the adductor mandibulae (arch 1, V), bulges through the hole and anchors around the edge. Bigger muscle, stronger bite.',
-        'Why there? Bone stays where the bite puts stress on it. A strong bite at the front, you keep a bar on the bottom. A strong bite at the back, you keep an arch on top. In between, nothing\'s really carrying any load, so you lose the bone and get a window. Which means the homology is in the bones around the hole, not the hole.',
-        'Figure, top to bottom: closed skulls in early tetrapods. Synapsids open one low hole (d, e). Reptiles try a bunch of different things (f–l) and end up with the two-hole diapsid skull at the bottom (l). Turtles (i, k) close them back up and carve the skull away from behind instead, shaped by pulling the head into the shell.',
-        'So the three questions to ask about any skull: what are the holes for (bigger jaw closers); who opened them on their own (synapsids, diapsids, and newts, from salamanders; the horned frog one I haven\'t verified); who closed them back up (turtles).',
-        'Level 2 has front bite vs. back bite, if somebody asks.'
+        "Function: space and attachment for the jaw adductors",
+        [
+          "Adductor mandibulae: arch 1, CN V3"
+        ],
+        "Werneburg & Preuschoft 2024: bone persists along bite stress paths; unloaded areas open",
+        [
+          "Strong anterior bite → lower (infratemporal) bar",
+          "Strong posterior bite → upper (supratemporal) arcade",
+          "Both → two fenestrae"
+        ],
+        "Homology is in the bounding bones, not the openings",
+        "Synapsida: one lower opening; mammalian zygomatic arch = its lower border",
+        "Diapsida: upper fenestra (postorbital–squamosal bar) + lower fenestra (jugal–quadratojugal bar)",
+        "Turtles: fenestrae closed; skull roof emarginated from behind; linked to neck retraction (Fig. 18 i, k)",
+        "Independent origins: synapsids, diapsids, salamandrids; horned frogs (ceratophryids) reported, unverified",
+        "Fig. 18 (top to bottom): early tetrapods closed (a–c); synapsids (d, e); reptiles (f–l) to the two-opening skull (l)"
       ]
     }),
 
@@ -197,7 +260,11 @@ Diapsida
       ],
       foot: [{ text: 'Front bite → lower bar' }, { text: 'Back bite → upper arch', at: 1 }, { text: 'Both → two holes', at: 2 }],
       side: true,
-      notes: ['Bone goes where the stress runs and goes away where it doesn\'t. That\'s how turtles can close the holes back up, and how _Sphenodon_ gets its lower bar back.']
+      notes: [
+        "Fig. 5: anterior vs. posterior bite and the bars each produces",
+        "Fig. 14: summary of force inputs on the temporal region",
+        "Accounts for secondary closure in turtles and the re-formed lower bar in _Sphenodon_"
+      ]
     }),
 
     /* ============================================================ turtles */
@@ -208,9 +275,21 @@ Diapsida
       steps: [{}, { hi: ['Pleurodira'] }, { hi: ['Cryptodira'] }],
       marks: [{ on: 'Pleurodira', text: 'Neck: lateral flexion', at: 1 }, { on: 'Cryptodira', text: 'Neck: dorsoventral flexion', at: 2 }],
       notes: [
-        'There aren\'t very many turtles: under 400 species, fewer than sharks. Two big centers of diversity, the southeastern US and Southeast Asia, and pretty much nothing anywhere that freezes.',
-        'Side-necked turtles are southern hemisphere for the most part: South America, Africa, Australia. Chelids (that\'s the matamata), podocnemidids, pelomedusids.',
-        'Hidden-necked turtles are basically everywhere. Softshells + the pig-nosed turtle are sister to all the others; then the tortoises, box and river turtles; then snappers, mud and musk turtles, and sea turtles.'
+        "~360 living species (<400)",
+        "Diversity centers: southeastern US; Southeast Asia (Indochina)",
+        [
+          "Low diversity where it freezes"
+        ],
+        "Pleurodira (side-necked): South America, Africa, Australia",
+        [
+          "Chelidae (_Chelus_, _Chelodina_), Podocnemididae, Pelomedusidae"
+        ],
+        "Cryptodira (hidden-necked): worldwide",
+        [
+          "Trionychia: Trionychidae (softshells) + Carettochelyidae (pig-nosed turtle); sister to other cryptodires",
+          "Testudinoidea: tortoises, box, pond and river turtles",
+          "Americhelydia: Chelydridae (snappers), Kinosternidae (mud, musk), Chelonioidea (sea turtles, incl. _Dermochelys_)"
+        ]
       ]
     }),
 
@@ -229,12 +308,23 @@ Diapsida
         { text: 'No intercostals: ribs can\'t move', m: 'hypax', at: 4 }
       ],
       notes: [
-        'Osteoderms: osteo is bone, derm is skin, so bones in the skin. That\'s not the weird part. We\'ve been building bone in our skin forever, and osteoderms evolve over and over: crocs, armadillos, ankylosaurs. The weird part is what turtles do with them.',
-        'They fuse the ribs to the vertebrae (frogs do that, not that weird). The ribs broaden out until each one touches the next, and they fuse rib to rib. Then they fuse the skin bone onto the ribs. That\'s the carapace.',
-        '⚠ The 440 notes say "fused to the spinal cord". It\'s fused to the vertebrae.',
-        'Plastron, the bottom: the belly ribs, the gastralia, fused together and to the carapace, plus the clavicles and the interclavicle. So the bottom of the shell has part of the shoulder girdle in it. A diapsid shoulder is clavicle, interclavicle, scapula, coracoid; a turtle has two of those in its belly.',
-        'Scapula sits deep to the ribs: in the embryo the ribs grow out and over the shoulder blade. Same parts, folded differently, about as far as it goes.',
-        'Remember the standing wave from salamanders: a turtle can\'t bend its trunk at all. All the walking is in the legs.'
+        "Osteoderms: dermal bone in the skin; evolved many times (crocodylians, armadillos, ankylosaurs, some lizards)",
+        "Carapace",
+        [
+          "Broadened dorsal ribs fused to each other",
+          "Ribs fused to the vertebrae via neural plates (not to the spinal cord, as the 440 notes say)",
+          "Peripheral dermal plates around the margin",
+          "Trunk vertebrae elongate"
+        ],
+        "Scutes: keratin; scute seams offset from bone sutures",
+        "Plastron",
+        [
+          "Gastralia, fused to each other and to the carapace",
+          "Clavicles → epiplastra; interclavicle → entoplastron"
+        ],
+        "Diapsid pectoral girdle: clavicle, interclavicle, scapula, coracoid",
+        "Scapula inside the rib cage: embryonic ribs grow laterally into the carapacial ridge, over the scapula (Nagashima et al. 2009)",
+        "No intercostal muscles; ribs immobile; trunk cannot flex"
       ]
     }),
 
@@ -250,11 +340,24 @@ Diapsida
       ],
       side: true,
       notes: [
-        'Left to right, the trunk gets stiffer. A basal amniote. _Eunotosaurus_: nine broad, overlapping, T-shaped ribs, fewer vertebrae. _Odontochelys_: a plastron but not a full carapace, and it still has teeth. _Proganochelys_: the whole shell, no teeth. Then a snapping turtle.',
-        'Right side: in a regular amniote the ribs and the belly muscles do two jobs, hold the trunk stiff and breathe. Turtles split the jobs: the shell holds you stiff, and a sling of belly muscle does the breathing.',
-        '_Eunotosaurus_ has already lost its intercostals (no scars on the edges of the ribs where they\'d attach), but it already has the breathing sling. Which means belly breathing shows up something like 50 million years before the shell. Big claws, a big forelimb: it was probably digging, so the stiff trunk probably started as a digging brace, not armor.',
-        'This is how you\'d recognize a stem turtle in the rocks: ~250 Ma, large wide claws, a big olecranon, broad flat overlapping ribs, bony plates in the skin, small teeth not in sockets, a diapsid skull but no temporal fenestrae. Every piece of that fits an early turtle that digs.',
-        'Level 2 has the _Eunotosaurus_ ribs themselves.'
+        "Lyson et al. 2014, Fig. 7: increasing trunk rigidity along the turtle stem",
+        "Basal amniote: ~18 dorsal vertebrae and ribs; costal ventilation",
+        "_Eunotosaurus africanus_: ~260 Ma, Middle Permian, South Africa",
+        [
+          "9 dorsal ribs, broad, T-shaped, overlapping",
+          "No intercostals: no Sharpey's fibers on cranial rib margins",
+          "Transversus abdominis sling present",
+          "Large claws, robust forelimb, large olecranon: fossorial"
+        ],
+        "_Odontochelys semitestacea_: ~220 Ma, China; complete plastron, no complete carapace, marginal teeth",
+        "_Proganochelys quenstedti_: ~210 Ma, Germany; complete shell, toothless",
+        "Abdominal ventilation and a rigid trunk precede the shell by ~50 Myr",
+        "Division of function",
+        [
+          "Basal amniote: ribs + hypaxials = torsional control + ventilation",
+          "Turtles: shell = torsional control; hypaxial sling = ventilation"
+        ],
+        "Stem-turtle character set: ~250 Ma, broad overlapping ribs, wide claws, olecranon, dermal plates, teeth not in sockets, diapsid skull features, no temporal fenestrae"
       ]
     }),
 
@@ -264,7 +367,11 @@ Diapsida
       panels: [I('Lyson2014_Fig3_Eunotosaurus-T-ribs.jpg', 'Lyson et al. 2014')],
       foot: [{ text: '9 T-shaped ribs' }, { text: 'No intercostals', m: 'hypax', at: 1 }],
       side: true,
-      notes: ['Nine broad, overlapping, stiff ribs. No scars on the front edges of the ribs where intercostals would pull, so no intercostals.']
+      notes: [
+        "Lyson et al. 2014, Fig. 3: _Eunotosaurus_ trunk",
+        "9 broad T-shaped dorsal ribs",
+        "No Sharpey's fibers on cranial rib edges → no intercostals"
+      ]
     }),
 
     K.plate('breathe', 'Breathing in a box', {
@@ -280,13 +387,22 @@ Diapsida
         { text: '+ Pulmonalis (job unclear)', at: 3 }
       ],
       notes: [
-        'Remember "ribs used to breathe"? The ribs are fused into the shell. They can\'t move. So how do you breathe in a box? The only parts that move are the soft skin in the leg pockets and the shoulder girdle inside the shell.',
-        'Out (build 1): the transversus is a sling under the guts. It squeezes them up into the lungs.',
-        'In (build 2): the oblique pulls the flank skin out, and the serratus swings the shoulder girdle forward. The body cavity gets bigger, the guts drop, air comes in.',
-        'Build 3: a sheet of muscle around the lung, the pulmonalis. Nobody\'s really sure what it does. You don\'t have to worry about the name.',
-        'Water turtles can also breathe through the cloaca (level 2, softshells).',
-        'Worth keeping a turtle and a croc side by side: both have the amniote rib setup, and each one breathes some other way on top. For each, you can name a muscle, a structure and a nerve.',
-        'Cartoon drawn for this deck (tools/draw_turtle_breathing.py). Red = working.'
+        "Ribs fused into the carapace: no costal aspiration",
+        "Mobile body wall: limb-pocket soft tissue; pectoral girdle inside the shell",
+        "Expiration: transversus abdominis + transversus thoracis",
+        [
+          "Sling compresses the viscera against the lungs"
+        ],
+        "Inspiration: obliquus abdominis + serratus",
+        [
+          "Obliquus pulls the posterior flank outward",
+          "Serratus rotates the pectoral girdle anteriorly",
+          "Viscera drop; lung volume increases"
+        ],
+        "Pulmonalis: sheet around the lung; function unresolved",
+        "Hypaxials: spinal nerves",
+        "Aquatic turtles: cloacal bursae for gas exchange",
+        "Schematic drawn for this deck after Lyson et al. 2014 (tools/draw_turtle_breathing.py); red = active muscle"
       ]
     }),
 
@@ -294,7 +410,10 @@ Diapsida
       tier: 2, min: 1,
       head: { name: 'Turtle Lungs' },
       panels: [I('Lyson2014_Fig1_turtle-ventilation-muscles-CT.jpg', 'Lyson et al. 2014')],
-      notes: ['Stained CT: lungs in blue, the belly muscles in pink.']
+      notes: [
+        "Lyson et al. 2014, Fig. 1: contrast-stained CT",
+        "Lungs blue; abdominal muscles pink"
+      ]
     }),
 
     K.plate('diaphragmaticus', '"Diaphragmaticus"', {
@@ -302,7 +421,11 @@ Diapsida
       head: { name: 'Turtle & _Sphenodon_ hypaxials' },
       panels: [I('Lyson2014_Fig2_turtle-vs-Sphenodon-hypaxials.jpg', 'Lyson et al. 2014')],
       foot: [{ text: '"Diaphragmaticus" = transversus', m: 'hypax' }],
-      notes: ['The turtle "diaphragmaticus" isn\'t a diaphragm. It\'s the transversus everybody else has. The croc diaphragmaticus is a different muscle again. Same name, not homologous.']
+      notes: [
+        "Turtle \"diaphragmaticus\" = transversus thoracis",
+        "Not homologous with the mammalian diaphragm or the crocodylian diaphragmaticus",
+        "Lyson et al. 2014, Fig. 2: turtle vs. _Sphenodon_ deep hypaxials"
+      ]
     }),
 
     K.plate('zhu', 'Shell reduction', {
@@ -314,8 +437,12 @@ Diapsida
       ],
       foot: [{ text: 'Cross-shaped plastron' }, { text: 'Room for bigger limb muscles', m: 'limb', at: 1 }, { text: 'More erect stance', at: 2 }],
       notes: [
-        'You can shrink the shell back down. The snapper\'s little cross-shaped plastron leaves room for bigger thigh muscles, and it stands up straighter. The pectoralis picks up a new job.',
-        'Payoff: female snappers walk over a kilometer overland to nest. Downside: a soft exposed belly, which is a big part of why snappers bite at everything.'
+        "_Chelydra_: cruciform, reduced plastron (Zhu 2011)",
+        "Space for hindlimb adductors, ambiens, pubotibialis, puboischiofemoralis",
+        "More parasagittal (erect) stance",
+        "Pectoralis subdivided; gains an abduction role",
+        "Females travel >1 km overland to nest; high gene flow across land barriers",
+        "Reduced plastron leaves the ventral body exposed"
       ]
     }),
 
@@ -328,10 +455,16 @@ Diapsida
       ],
       foot: [{ text: 'Cloacal breathing!' }, { text: 'Urea excreted through the mouth', at: 1 }],
       notes: [
-        'Water turtles pump water over a pair of blood-filled sacs off the cloaca and get oxygen that way. The Fitzroy River turtle, _Rheodytes_, gets a big chunk of its oxygen like this when it\'s resting.',
-        '⚠ Not "almost entirely". Say "a big chunk, at rest".',
-        'The Chinese softshell gets rid of urea out its mouth, rinsing it out underwater (Ip et al. 2012; check this one).',
-        'Pig noses: the one group that reliably eats adult turtles is crocodylians, and you\'re most vulnerable when you come up for air. So stick just the tip of the nose out, take a breath, swim back down.'
+        "Cloacal bursae: paired vascular sacs off the cloaca; aquatic gas exchange",
+        [
+          "_Rheodytes leukops_ (Fitzroy River turtle): large fraction of O₂ uptake at rest (not \"nearly entirely\")"
+        ],
+        "_Pelodiscus sinensis_: urea excreted through the mouth (Ip et al. 2012; unverified)",
+        "Snorkel snout: breathing with only the nostrils exposed",
+        [
+          "_Carettochelys_ (pig-nosed turtle): flippers; freshwater; New Guinea and northern Australia"
+        ],
+        "Crocodylians: main predators of adult turtles"
       ]
     }),
 
@@ -346,12 +479,25 @@ Diapsida
         { text: 'Jaw-muscle pulley on different bones', m: 'a1', at: 3 }
       ],
       notes: [
-        'Build 1, hidden-necked turtles (Cryptodira): dorsoventral flexion. They pull the neck straight back into an S in the vertical plane. The base of the neck bends down, the middle folds back, and the head comes back in facing forward. That gives the spine a truly atrocious angle. Bend most spines like that and you\'re paralyzed. How do they not? Nobody\'s really sure.',
-        'Build 2, side-necked turtles (Pleurodira): lateral flexion. The neck bends sideways into kind of a flat S and the head tucks in along the front edge of the shell, beside the arm.',
-        'And think about where the head ends up: inside the rib cage, down by the heart.',
-        'Build 3: both lock the skull stiff (akinetic), but they build it two ways: hidden-necks brace the braincase with the epipterygoid, side-necks with a flange of the parietal. The pulley the jaw muscle wraps over is on a different bone too. Same job, different bone: not homologous.',
-        'Neither one is primitive. Stem turtles bent the neck sideways, but a lot less.',
-        'Drawn for this deck (tools/draw_turtle_necks.py): eight neck vertebrae on one curve, so the neck keeps its length.'
+        "Cryptodira: dorsoventral flexion",
+        [
+          "Neck retracts straight back as an S in the vertical (sagittal) plane",
+          "Head withdrawn facing forward",
+          "Mechanism of spinal-cord protection unknown"
+        ],
+        "Pleurodira: lateral flexion",
+        [
+          "Neck folds sideways as an S in the horizontal plane",
+          "Head tucked under the anterior carapace margin"
+        ],
+        "Stem turtles: lateral flexion, less extreme; neither crown condition is primitive",
+        "Akinetic skull in both, braced differently",
+        [
+          "Cryptodira: epipterygoid (= mammalian alisphenoid) braces the braincase wall",
+          "Pleurodira: descending flange of the parietal"
+        ],
+        "Jaw-adductor trochlea (pulley): otic region in cryptodires, pterygoid in pleurodires; not homologous",
+        "Drawn for this deck (tools/draw_turtle_necks.py): 8 cervical vertebrae along one curve"
       ]
     }),
 
@@ -362,7 +508,13 @@ Diapsida
         I('ph_Chelodina.jpg', '_Chelodina_ · Dominic Williams · iNaturalist · CC BY', { label: 'side-neck: tucks it sideways' }),
         I('WerneburgMaier2019_Fig2_akinesis-on-turtle-tree.jpg', 'Werneburg & Maier 2019', { at: 1 })
       ],
-      notes: ['A snake-necked turtle, _Chelodina_, with the neck folded to the side. Then the tree: the arrow is bigger quadrate and a more mobile neck, less movement in the skull.']
+      notes: [
+        "_Chelodina_ (snake-necked turtle, Chelidae): neck folded laterally",
+        "Werneburg & Maier 2019, Fig. 2: akinesis mapped on the turtle tree",
+        [
+          "Arrow: larger quadrate and greater neck mobility, decreasing cranial kinesis"
+        ]
+      ]
     }),
 
     K.plate('matamata', 'Matamata', {
@@ -374,10 +526,16 @@ Diapsida
       ],
       foot: [{ text: 'Mouth open in 20 ms', at: 1 }, { text: 'Suction feeding!', at: 1 }, { text: 'Huge hyoid, vestigial tongue', at: 2 }],
       notes: [
-        'I promised this one back at salamanders. The matamata is South America\'s version of a snapping turtle, but it does sort of the opposite. It sits on the bottom looking like a pile of leaves, something swims by, and it throws its mouth open and sucks it in. Max gape in about 20 ms.',
-        'A snapping turtle snaps down on its food, like a gar. The matamata has re-evolved the better way to eat in the water.',
-        'How: a humongous hyoid, the whole floor of the mouth, with the geniohyoid split in two; and the tongue is basically gone, so it doesn\'t take up room. Remember, a big hyoid was the salamander clue. The matamata is the exception.',
-        'Alligator snapping turtle, for contrast: snaps, with a pink worm-shaped lure on its tongue.'
+        "_Chelus fimbriata_: Amazon and Orinoco basins; ambush predator; leaf-like skin flaps",
+        "Suction feeding (Lemell et al. 2002)",
+        [
+          "Stalk ~0.36 cm/s; head thrust ~178 cm/s",
+          "Maximum gape ~20 ms; suction in the last ~10 ms",
+          "Full gape cycle ~83 ms"
+        ],
+        "Hyoid apparatus forms the floor of the mouth; geniohyoid divided in two",
+        "Tongue vestigial",
+        "Contrast: _Macrochelys_ (alligator snapping turtle): jaw snap; lingual lure"
       ]
     }),
 
@@ -388,7 +546,11 @@ Diapsida
         I('Lemell2002_Fig2_matamata-skull-hyoid-CT.jpg', 'Lemell et al. 2002', { label: 'hyoid = floor of the mouth' }),
         I('Lemell2002_Fig5_matamata-strike-sequence.jpg', 'Lemell et al. 2002', { at: 1 })
       ],
-      notes: ['The head shoots out at ~178 cm/s; the whole gape cycle is ~83 ms. The neck folds up like a spring, C3–C7.']
+      notes: [
+        "Lemell et al. 2002, Fig. 2: skull and hyoid (CT)",
+        "Lemell et al. 2002, Fig. 5: strike sequence",
+        "Neck folded C3–C7"
+      ]
     }),
 
     K.plate('life', 'Life history', {
@@ -397,10 +559,16 @@ Diapsida
       panels: [I('ph_Aldabrachelys.jpg', '_Aldabrachelys gigantea_ · Rafi Amar · iNaturalist · CC BY-NC', { label: 'giant tortoise' })],
       foot: [{ text: 'One big phallus' }, { text: 'Temperature-dependent sex determination', at: 1 }, { text: 'Negligible senescence', at: 2 }],
       notes: [
-        'One phallus, a really, really big one, stored in the cloaca. The shells keep the two cloacae apart, so it has to reach. Compare _Sphenodon_ (none) and squamates (two hemipenes), coming up.',
-        'Nest temperature sets the sex in a lot of turtles, all crocodylians, and the tuatara. That\'s kind of a thread through today.',
-        'A lot of turtles barely age: the death rate doesn\'t climb with age the way it does in us (da Silva et al. 2022; Reinke et al. 2022). Jonathan, the giant tortoise on St Helena, is 190-something.',
-        '⚠ Skip the Civil War musket-ball snapper story (I couldn\'t find a source) and "functionally immortal".'
+        "Single phallus, stored in the cloaca",
+        [
+          "_Sphenodon_: none (cloacal apposition)",
+          "Squamates: paired hemipenes"
+        ],
+        "Temperature-dependent sex determination: many turtles, all crocodylians, _Sphenodon_",
+        "Negligible senescence in many turtles (da Silva et al. 2022; Reinke et al. 2022)",
+        "Jonathan, _Aldabrachelys gigantea_, St Helena: ~190 years",
+        "Civil War musket-ball snapping turtle: no source found",
+        "\"Functionally immortal\": overstated"
       ]
     }),
 
@@ -412,7 +580,14 @@ Diapsida
         M('4974c93644a24da280fde68cba74a12d', SF('Model 95A - Adult Leatherback Sea Turtle', 'DigitalLife3D', 'CC BY-NC 4.0'), { short: 'Leatherback', aspect: 16 / 10 })
       ],
       foot: [{ text: 'Gigantothermy' }, { text: 'Countercurrent flippers' }, { text: 'Insulating fat' }, { text: 'Carapace reduced to ossicles' }],
-      notes: ['Countercurrent exchangers in the flippers, the same trick as tunas and lamnid sharks. The shell is down to a mosaic of little bones in leathery skin. It gets into cold water no other turtle can.']
+      notes: [
+        "_Dermochelys coriacea_: largest living turtle (>500 kg)",
+        "Gigantothermy: large mass, low surface-to-volume ratio",
+        "Countercurrent retia in the flippers",
+        "Insulating fat",
+        "Carapace: small ossicles in leathery skin",
+        "Ranges into cold high-latitude water"
+      ]
     }),
 
     /* ============================================================ crocodylians */
@@ -422,11 +597,17 @@ Diapsida
       min: 1.5, src: CROCODYLIA,
       steps: [{}, { hi: ['Alligatoridae'] }, { hi: ['Gavialidae'] }],
       notes: [
-        'This is all that\'s left of the crocodile side of the archosaurs. Birds are the other side, lecture 4.',
-        '_Alligator_: one in North America, one in China, and nowhere else. Same pattern as the hellbenders and the paddlefish: Asia and North America were connected in the Cretaceous.',
-        'Alligatorids include the caimans in South America. Most of the species are on the crocodile side, and that side gets huge: saltwater crocs can get over 20 feet, several tons.',
-        '⚠ The 440 notes call _Tomistoma_ "convergently narrow". DNA puts _Tomistoma_ with the gharial, so the skinny snout is probably shared.',
-        'Wider jaw, more turtles; skinnier jaw, more fish. But even alligators mostly eat fish. It\'s one turtle in ten vs. one in a thousand. (Level 2: snouts.)'
+        "~27–28 species: the surviving crocodile-line archosaurs (Pseudosuchia)",
+        "Alligatoridae: _Alligator mississippiensis_ (SE US), _A. sinensis_ (E China); caimans (Central and South America)",
+        [
+          "N America–E Asia disjunction: also paddlefish, cryptobranchids"
+        ],
+        "Crocodylidae: most species; _Crocodylus porosus_ >6 m",
+        "Gavialidae: _Gavialis_ + _Tomistoma_ (molecular data)",
+        [
+          "440 notes: _Tomistoma_ \"convergently narrow\"; outdated"
+        ],
+        "Snout width and diet: narrower = more fish; wider = more turtles; all mainly fish"
       ]
     }),
 
@@ -444,12 +625,16 @@ Diapsida
         { text: 'Osteoderms!', at: 4 }
       ],
       notes: [
-        'Living diapsids that keep the classic diapsid skull, both bars: only _Sphenodon_ and crocodylians.',
-        'If you pick up a skull with a mandibular fenestra, a hole in the lower jaw, it\'s an archosaur. Same with the antorbital fenestra, the hole in front of the eye (closed over in crocs).',
-        'Thecodont: socket teeth. The tooth has a root and the jaw wraps around it. Archosaurs and mammals. Crocs replace them their whole life.',
-        'Hard palate: the nose runs back over a shelf of bone and opens way at the back, with a flap that closes off the throat. So they can sit with the mouth open underwater and still breathe.',
-        'Osteoderms: bones in the skin, under the scutes on the back. Not fused to the skeleton, which is the difference from a turtle. Birds don\'t have them.',
-        'Say a friend finds roadkill in the US and tells you: two temporal fenestrae, a mandibular fenestra, and osteoderms. Two holes, diapsid; mandibular fenestra, archosaur; bones in the skin, not a bird. American alligator (or the American crocodile, way down in south Florida).'
+        "Classic diapsid skull: upper + lower temporal fenestrae, both bars complete",
+        [
+          "Among living diapsids: crocodylians and _Sphenodon_ only"
+        ],
+        "Antorbital fenestra: archosaur character; closed or reduced in crocodylians",
+        "Mandibular fenestra: archosaur character",
+        "Thecodont teeth: roots in sockets; continuous replacement",
+        "Secondary (hard) palate: choanae far posterior; palatal (gular) valve",
+        "Osteoderms: dorsal dermal bone under the scutes; not fused to the skeleton; absent in birds",
+        "Character set: two temporal fenestrae + mandibular fenestra + osteoderms, North America = _Alligator mississippiensis_ (or _Crocodylus acutus_, south Florida)"
       ]
     }),
 
@@ -461,7 +646,10 @@ Diapsida
         I('ph_Crocodylus-niloticus.jpg', '_Crocodylus niloticus_ · Josef Stulz · iNaturalist · CC BY-NC', { label: '_Crocodylus_: 4th tooth sticks up', at: 1 })
       ],
       foot: [{ text: '4th lower tooth', at: 1 }],
-      notes: ['When an alligator closes its mouth you don\'t see the lower teeth; the wide upper jaw covers them. When a crocodile closes its mouth you see teeth going both directions, and that 4th lower tooth sticks up in a notch on the side of the snout. Crocs have the pointier head.']
+      notes: [
+        "_Alligator_: broad snout; upper jaw overlaps lower teeth when closed",
+        "_Crocodylus_: narrower, pointed snout; 4th dentary tooth exposed in a notch when closed"
+      ]
     }),
 
     K.plate('croc-id', 'Snouts', {
@@ -472,7 +660,10 @@ Diapsida
         M('607ff43ac31a44a1b3d474965631f7d9', SF('Gharial Skull (NHMW-ZOO-HS-40.835)', 'Natural History Museum Vienna', 'CC BY-NC 4.0'), { label: '_Gavialis_', short: 'Gharial skull', at: 1, aspect: 16 / 10 })
       ],
       foot: [{ text: 'Wide snout: more turtles' }, { text: 'Skinny snout: more fish', at: 1 }],
-      notes: ['The gharial is the extreme: India, eats mostly fish. _Tomistoma_, the false gharial, is close behind.']
+      notes: [
+        "_Gavialis gangeticus_: India; extremely narrow snout; piscivorous",
+        "_Tomistoma schlegelii_ (false gharial): SE Asia; narrow snout"
+      ]
     }),
 
     K.plate('heart', 'Heart', {
@@ -484,11 +675,24 @@ Diapsida
       ],
       foot: [{ text: 'Right & left aortic arches' }, { text: 'Foramen of Panizza!', at: 1 }, { text: 'Cog-teeth: right-to-left shunt', at: 2 }],
       notes: [
-        'Turtles, _Sphenodon_ and all the squamates have three chambers, same as a frog. Archosaurs have four. But crocs are weird.',
-        'They keep both aortic arches (birds keep only the right). And the left aorta comes off the *right* ventricle, the right aorta off the left. There\'s a little window between them at the base: the foramen of Panizza. No other vertebrate has it.',
-        'Then little toothed knobs of tissue in the pulmonary outflow, the cog-teeth, can partly close it off. Now right-ventricle blood goes out the left aorta and skips the lungs. Useful on a dive, maybe while digesting. (The stomach-acid idea is argued about.)',
-        'So: a four-chambered heart that can act like a three-chambered one. The foramen of Panizza is only in crocodylians.',
-        'Your `alligator_xsec.png` would fit here.'
+        "Cook et al. 2017: _Crocodylus niloticus_",
+        "Heart chambers",
+        [
+          "Turtles, _Sphenodon_, squamates: two atria, one ventricle (partly divided)",
+          "Crocodylians, birds, mammals: ventricle fully divided"
+        ],
+        "Both aortic arches retained (birds: right only; mammals: left only)",
+        [
+          "Left aorta from the right ventricle",
+          "Right aorta from the left ventricle"
+        ],
+        "Foramen of Panizza: opening between the two aortae at their base; only in crocodylians",
+        "Cog-teeth: connective-tissue nodules in the pulmonary outflow",
+        [
+          "Partial closure → right-to-left shunt: right-ventricle blood exits the left aorta, bypassing the lungs",
+          "Diving; digestion (gastric-acid hypothesis, Farmer et al. 2008: contested)"
+        ],
+        "No oval fossa"
       ]
     }),
 
@@ -498,7 +702,10 @@ Diapsida
       panels: [I('Cook2017_Fig15_outflow-cartilages.jpg', 'Cook et al. 2017')],
       foot: [{ text: 'Two cartilages, not one' }],
       side: true,
-      notes: ['The old account (White 1956) said one cartilage. It\'s two.']
+      notes: [
+        "Cook et al. 2017, Fig. 15: two outflow cartilages",
+        "White 1956 described one"
+      ]
     }),
 
     K.plate('piston', 'Hepatic piston', {
@@ -509,10 +716,19 @@ Diapsida
       legend: SHORTEN,
       side: true,
       notes: [
-        'Crocs still use the ribs to breathe, the amniote way. Then they add a piston: a muscle from the pubis and the belly ribs to the liver. It pulls the liver back like a plunger, and air comes in.',
-        'That muscle is called the diaphragmaticus. The turtle one is also "diaphragmaticus", and it\'s the transversus. Same name, different muscle, not homologous. Everything in anatomy has two names, except when two things share one.',
-        'Remember the lungs: amphibians, big single sacs; diapsids, a series of tubes; mammals, a bunch of little sacs. In an alligator, air goes one way through the tubes, like a bird, with no air sacs (Farmer & Sanders 2010). Hold onto that for birds: one-way airflow is probably an archosaur thing.',
-        'For the oxygen question: the rib and belly muscles are spinal nerves; the larynx is X.'
+        "Costal aspiration retained",
+        "Hepatic piston: diaphragmaticus, pubis + gastralia → liver",
+        [
+          "Pulls the liver caudally; lungs expand",
+          "Not homologous with the turtle \"diaphragmaticus\" (transversus) or the mammalian diaphragm"
+        ],
+        "Unidirectional airflow in _Alligator_ lungs, without air sacs (Farmer & Sanders 2010)",
+        [
+          "Likely an archosaur character (cf. birds)"
+        ],
+        "Lung types: lissamphibians, simple sacs; diapsids, chambered tubes; mammals, alveolar",
+        "Innervation: trunk muscles, spinal nerves; larynx, CN X",
+        "Schematic after Farmer & Carrier 2000"
       ]
     }),
 
@@ -525,8 +741,15 @@ Diapsida
       ],
       foot: [{ text: 'Gizzard-like stomach', at: 1 }, { text: 'Swallowed stones', at: 2 }, { text: 'No caecum', at: 2 }],
       notes: [
-        'Two sacs: a big, thick, muscular one, basically a gizzard like a bird\'s, and a little one before the intestine. Caimans only have one.',
-        'Double loop of the duodenum with the pancreas on it (_Alligator_ has one loop).'
+        "Shaker & Ibrahium 2021: _Crocodylus niloticus_",
+        "Two-chambered stomach",
+        [
+          "Fundic sac: large, three muscle layers, gizzard-like; gastroliths",
+          "Pyloric sac: small; strong sphincter between"
+        ],
+        "Caimans: single-chambered stomach",
+        "Double duodenal loop with pancreas (_Alligator_: single)",
+        "No caecum; S-shaped colorectum"
       ]
     }),
 
@@ -538,7 +761,11 @@ Diapsida
         M('3d87992f50434bfb8d762bd2a3d41994', SF('3D Jaw muscles of Crocodylus moreletii', 'Holliday Lab'), { label: 'adductors: close the jaw', m: 'a1', short: 'Crocodile jaw muscles', at: 1 })
       ],
       legend: SHORTEN,
-      notes: ['Depressor mandibulae (arch 2, VII) pulls up on the retroarticular process, the bit of jaw behind the joint, and the jaw drops. The adductors (arch 1, V) close it. Same deal as salamanders.']
+      notes: [
+        "Depressor mandibulae (arch 2, CN VII): on the retroarticular process; opens",
+        "Adductor mandibulae (arch 1, CN V): closes",
+        "Witmer Lab _Alligator_ OUVC 10389; Holliday Lab _C. moreletii_ jaw muscles"
+      ]
     }),
 
     K.plate('limbs', 'Gallop or grip', {
@@ -548,8 +775,13 @@ Diapsida
       foot: [{ text: 'Crocodiles: long fibers → gallop', m: 'limb' }, { text: 'Alligators: thick muscles → force', m: 'limb', at: 1 }, { text: 'Caudofemoralis: hindlimb retractor', m: 'limb', at: 2 }],
       side: true,
       notes: [
-        'Long fibers: speed, distance. Thick: force. Crocodiles gallop. Alligators pretty much don\'t.',
-        'Caudofemoralis: tail to femur, the biggest muscle for walking. It\'s the one we reconstruct in theropods (lecture 4).'
+        "Allen et al. 2014",
+        "Crocodylids: longer fascicles; heavier forelimbs (2.7% vs. 2.2% of body mass); gallop",
+        "Alligatorids: larger cross-sectional area (force); rarely gallop",
+        "Caudofemoralis longus: tail → femur; largest locomotor muscle; hindlimb retractor",
+        [
+          "Reconstructed in theropods"
+        ]
       ]
     }),
 
@@ -561,7 +793,10 @@ Diapsida
         I('Meers2003_Fig2_alligator-brachial-plexus.jpg', 'Meers 2003', { label: 'brachial plexus: spinal nerves 7–11', at: 1 })
       ],
       legend: SHORTEN,
-      notes: ['The arm muscles are about the same in every crocodylian. Brachial plexus from spinal nerves 7–11 (lizards about 6–10, next lecture).']
+      notes: [
+        "Meers 2003: forelimb muscles conserved across Crocodylia",
+        "Brachial plexus: spinal nerves 7–11 (lizards ~6–10)"
+      ]
     }),
 
     K.plate('klink', 'Croc limbs in 3D', {
@@ -572,7 +807,11 @@ Diapsida
         I('Klinkhamer2017_Fig12_croc-hindlimb-3D.jpg', 'Klinkhamer et al. 2017', { at: 1 })
       ],
       foot: [{ text: 'Hindlimb varies the most', m: 'limb', at: 1 }],
-      notes: ['Digital dissection. The leg is where crocodylians differ the most.']
+      notes: [
+        "Klinkhamer et al. 2017: _Crocodylus porosus_, digital dissection",
+        "Hindlimb most variable among crocodylians",
+        "Flexor tibialis internus: 4 parts; ambiens: single head"
+      ]
     }),
 
     K.plate('iso', 'ISOs', {
@@ -580,7 +819,12 @@ Diapsida
       head: { name: 'Integumentary sensory organs' },
       panels: [I('ph_Crocodylus-acutus.jpg', '_Crocodylus acutus_ · jimdaniels · iNaturalist · CC BY-NC', { label: 'the dots on the jaws' })],
       foot: [{ text: 'Dome pressure receptors' }, { text: 'CN V' }, { text: 'More sensitive than a fingertip', at: 1 }],
-      notes: ['On the jaws in alligators, pretty much all over in crocodiles. Nerve V. More sensitive than your fingertip, which is how a croc can carry its babies in its mouth (Leitch & Catania 2012).']
+      notes: [
+        "Integumentary sensory organs: dome pressure receptors",
+        "Jaws only in alligatorids; whole body in crocodylids",
+        "CN V",
+        "More sensitive than human fingertips (Leitch & Catania 2012)"
+      ]
     }),
 
     /* ============================================================ Sphenodon */
@@ -595,10 +839,15 @@ Diapsida
       ],
       foot: [{ text: '1 species' }, { text: 'New Zealand', at: 1 }, { text: 'Active at 5–12 °C', at: 1 }],
       notes: [
-        'One species, and it\'s the last one. Sphenodontians do weird stuff in the Mesozoic: they were all over the world, and some went back into the water. Today, just this. It lives a lot colder than most lepidosaurs.',
-        '⚠ The 440 notes say two species. "_S. guntheri_" got sunk in 2010 on the genetics.',
-        'It\'s sister to all the squamates, which means it\'s how we tell what\'s new about lizards and snakes. Next lecture.',
-        '_Sphen_ is wedge, _odon_ is tooth. Tuatara is Māori for "peaks on the back".'
+        "_Sphenodon punctatus_: one species",
+        [
+          "_S. guntheri_ synonymized in 2010 (Hay et al. 2010); 440 notes list two"
+        ],
+        "Last rhynchocephalian; Mesozoic diversity worldwide, incl. aquatic pleurosaurs",
+        "Offshore islands, New Zealand",
+        "Active at 5–12 °C",
+        "Sister to Squamata (Lepidosauria)",
+        "_sphēn_ wedge + _odōn_ tooth; tuatara: Māori, \"peaks on the back\""
       ]
     }),
 
@@ -610,10 +859,15 @@ Diapsida
       ],
       foot: [{ text: 'Postorbital – squamosal bar' }, { text: 'Jugal – quadratojugal bar', at: 1 }, { text: 'Parietal eye', at: 2 }, { text: 'No tympanum', at: 2 }],
       notes: [
-        'Upper hole, lower hole, a full bar of bone under each. The upper bar is the postorbital and squamosal; the lower bar is the jugal coming back to meet the quadratojugal and squamosal. That\'s the skull from the start of class.',
-        '⚠ Don\'t call it "the most primitive diapsid skull". Most of its fossil relatives had the lower bar open; _Sphenodon_ got it back. Which is kind of what you\'d predict from a strong bite at the front.',
-        'Squamates lose that lower bar, and that\'s what frees up the quadrate to swing. Next lecture.',
-        'The parietal eye, the "third eye": a lens and a retina under the skin on top of the head, easiest to see in babies. No eardrum, no ear opening.'
+        "Upper bar: postorbital + squamosal",
+        "Lower bar: jugal meets quadratojugal and squamosal",
+        "Lower bar re-evolved: most Mesozoic rhynchocephalians had it open (Whiteside 1986; Jones 2008)",
+        [
+          "Not the most plesiomorphic diapsid skull"
+        ],
+        "Squamates: lower bar lost → streptostyly (mobile quadrate)",
+        "Parietal eye: lens and retina under the skin; most visible in hatchlings",
+        "No tympanum; no external ear opening"
       ]
     }),
 
@@ -625,10 +879,17 @@ Diapsida
       side: true,
       legend: SHORTEN,
       notes: [
-        'These are proper teeth, enamel and dentine, not a beak. They\'re just fused right onto the top of the bone: no root, no socket. Acrodont: acro, like acrobat, means on top. Not replaced in adults.',
-        'Compare: pleurodont, pleuro means side, the tooth sits on the inside of the jaw (most lizards, all snakes). Thecodont, socket teeth (crocs, mammals). A few lizards, the agamids, are acrodont too.',
-        'Two rows up top, maxillary and palatine. ⚠ The 440 notes say the second row is pterygoid. It\'s palatine.',
-        'The lower teeth close into the groove between the two rows, then the lower jaw slides forward and saws. Old tuatara wear them down flat.'
+        "Tooth attachment",
+        [
+          "Acrodont: fused to the top of the jaw; not replaced in adults (_Sphenodon_, agamids, chameleons)",
+          "Pleurodont: on the lingual side of the jaw (most lizards, snakes)",
+          "Thecodont: roots in sockets (crocodylians, mammals)"
+        ],
+        "Two upper rows: maxillary + palatine (not pterygoid, as the 440 notes say)",
+        "Dentary row closes between the two upper rows",
+        "Propalinal shear: lower jaw slides forward after closing",
+        "Teeth worn flat in old adults; front \"incisors\" are premaxillary projections",
+        "oVert _Sphenodon_ UF Herp 14110 (MorphoSource 000011010)"
       ]
     }),
 
@@ -637,9 +898,15 @@ Diapsida
       head: ['', 'Kept', 'Fused into the plastron', 'Lost'],
       rows: [['Gastralia', 'Crocodylians · _Sphenodon_', 'Turtles', 'Squamates · birds · mammals']],
       notes: [
-        'Belly ribs. Kind of a weird eclectic mix: three groups of diapsids keep them, the other two and all the synapsids lost them.',
-        'They\'re anchors for the belly muscles, but they make it harder to breathe while you\'re moving. A croc that surfaces only rarely: not a big deal. A turtle that can\'t breathe with its ribs anyway: not a big deal. _Sphenodon_ in the cold, not breathing very often: not a big deal. The more active groups, birds, mammals, squamates, lost them.',
-        '_Sphenodon_ also has uncinate processes on the ribs, like birds. And no phallus at all, so hemipenes are a squamate thing. Turtles and crocs: one. Tuatara: none. Squamates: two.'
+        "Gastralia: dermal bones in the ventral body wall",
+        [
+          "Kept: crocodylians, _Sphenodon_",
+          "Fused into the plastron: turtles",
+          "Lost: squamates, birds, mammals"
+        ],
+        "Anchor abdominal muscles (obliques, rectus abdominis)",
+        "_Sphenodon_ also: uncinate processes on the ribs",
+        "Intromittent organs: turtles and crocodylians one phallus; _Sphenodon_ none; squamates paired hemipenes"
       ]
     }),
 
@@ -648,7 +915,11 @@ Diapsida
       head: { name: '_Sphenodon_ trunk' },
       panels: [M('d4c51970dac94f39bceb47916b73c717', '_Sphenodon punctatus_ UF 14110 · Blackburn Lab · Sketchfab', { label: 'ribs, uncinates, gastralia', short: '_Sphenodon_ skeleton', aspect: 16 / 9 })],
       foot: [{ text: 'Uncinate processes' }, { text: 'Gastralia', at: 1 }, { text: 'No hemipenes', at: 1 }],
-      notes: ['The tuatara\'s belly muscles are what we compare the turtle breathing muscles to.']
+      notes: [
+        "_Sphenodon_ UF 14110 skeleton (Blackburn Lab)",
+        "Ribs with uncinate processes; gastralia",
+        "No hemipenes"
+      ]
     }),
 
     K.plate('scales', 'Scales', {
@@ -657,7 +928,12 @@ Diapsida
       panels: [I('Chang2009_Fig1_reptile-scale-types.jpg', 'Chang et al. 2009')],
       foot: [{ text: 'β-keratin' }, { text: 'No follicle', at: 1 }],
       side: true,
-      notes: ['Tuatara scales are just thickened keratin, like a turtle\'s or a bird\'s feet, not the folded-over scales of a squamate. No follicle, which is the difference from feathers and hair.']
+      notes: [
+        "Chang et al. 2009, Fig. 1",
+        "Reptile scales: β-keratin over a dermal core; no follicle",
+        "_Sphenodon_: thickened keratin; squamates: overlapping epidermal folds",
+        "Feathers and hair: follicles"
+      ]
     }),
 
     /* ============================================================ review */
@@ -670,7 +946,12 @@ Diapsida
         { c: ['lizard + turtle'], a: 'Diapsida' },
         { c: ['frog + turtle'], a: 'Tetrapoda' }
       ],
-      notes: ['Smallest clade is just the most recent common ancestor, named. Turtle + pigeon would be Archelosauria. Lizard + turtle is Diapsida whichever way you put the turtles. And "reptiles" is never the answer.']
+      notes: [
+        "Smallest clade = the most recent common ancestor of the pair",
+        "turtle + pigeon = Archelosauria",
+        "lizard + turtle = Diapsida under either turtle placement",
+        "\"Reptilia\" includes birds; \"reptiles\" without birds is paraphyletic"
+      ]
     }),
 
     K.clues('giveaway', 'What gives it away', {
@@ -691,16 +972,26 @@ Diapsida
       head: { name: 'Practice tree', facts: '11 tips · 10 nodes' },
       panels: [],
       foot: ['box turtle', 'sea turtle', 'softshell', 'matamata', 'snapping turtle', 'alligator', 'gharial', 'Nile crocodile', 'tuatara', 'iguana', 'pigeon'].map((text) => ({ text })),
-      notes: ['Turtle goes with the birds and the crocs, not with the salamander, shell or no shell. Tuatara goes with the iguana.']
+      notes: [
+        "11 tips · 10 nodes",
+        "Answer on the next slide"
+      ]
     }),
 
     K.tree('practice-a', 'Practice tree: answer', {
       min: 1.5, src: PRACTICE,
       steps: [{}, { hi: ['Testudines'] }, { hi: ['Archosauria'] }, { hi: ['Lepidosauria'] }],
-      notes: ['Turtles with the lepidosaurs is defensible too; the data aren\'t totally settled.']
+      notes: [
+        "Testudines: matamata (Pleurodira) + Cryptodira (softshell + (box turtle + (snapping turtle + sea turtle)))",
+        "Crocodylia: alligator + Longirostres (gharial + Nile crocodile)",
+        "Lepidosauria: tuatara + iguana",
+        "Alternative: turtles + lepidosaurs"
+      ]
     }),
 
-    K.models('models', '3D models', { notes: ['Every model in the deck. Click one to spin it and zoom (needs the network). For you all afterwards; skip it in class.'] }),
+    K.models('models', '3D models', { notes: [
+                                    "All 3D models in the deck, live (Sketchfab; needs the network)"
+                                  ] }),
 
     K.practiceTips({ lines: ['Turtles: sister to archosaurs'] })
   ];
