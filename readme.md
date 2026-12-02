@@ -96,7 +96,7 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
 - **Photo credits.** Pictures kept from the old slides (no clean CC replacement: cirri,
   courtship, tongue projection, garter snake eating a newt, the olm, the aquatic adult
   newt, regeneration) were found by web image search and their sources were never
-  recorded. Each slide's notes mark these with ⚑; caption them when the source turns up.
+  recorded. Each slide's notes list these as "source not recorded".
   `tools/photos.tsv` says where each came from.
 - **3D models in class are GIFs**, so they work offline. Only the 3D models slide at the end
   needs the network. GIFs of models without a CC licence (Blackburn Lab, Florida Museum, and
@@ -113,7 +113,7 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
 - Not used: the course-root files that were still syncing (`turtleMuscles.png`,
   `alligator_xsec.png`, `salvator_skull.png`, `stellarseacow.jpg`, `anklebones.jpg`,
   `mammal_female_reproductiveTract.pdf`), Uno et al. 2025, and the _Amphisbaena_ mesh
-  whose ID is doubtful. The notes say where each would go.
+  whose ID is doubtful.
 
 ## Tests
 

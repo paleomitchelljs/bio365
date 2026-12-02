@@ -93,8 +93,8 @@ Gnathostomata
       sub: 'mammals',
       pic: 'img/ph_Didelphis.jpg', cap: '_Didelphis virginiana_, the Virginia opossum · iNaturalist · CC0',
       notes: [
-        'Past runs gave mammals 6–8 lectures. This run has one: organized around the mammal toolkit, with one anatomical hero per clade.',
-        'Tier 2 (L to switch) holds the cuttable blocks. If there are spare minutes, spend them on reproduction: it\'s where mammals differ most from each other.'
+        "Sections: mammal toolkit (jaw and ear, braincase, teeth, trunk, skin and heat, posture) · Monotremata · reproduction · Metatheria · Eutheria",
+        "Level 2: additional clade slides"
       ]
     }),
 
@@ -107,9 +107,15 @@ Gnathostomata
       ],
       foot: [{ text: 'trunk muscles = face muscles', m: 'a2' }, { text: 'touch: nerve V₂', at: 1 }, { text: 'V₂ bigger than V₁ + V₃', at: 2 }],
       notes: [
-        'Motor: the trunk\'s muscles are facial (second-arch) muscles, VII. Sensory: the maxillary division of V. In the trigeminal ganglion V₂ is "larger than both [V₁ and V₃] put together".',
-        'Vibrissae cluster on the ventral trunk tip.',
-        'Payoff of L1\'s facial-nerve paradox: the sphincter colli is a throat sheet in salamanders; in mammals it spreads forward into the muscles of facial expression, and in elephants into a 100,000-fascicle hand (fascicle count commonly quoted: check).'
+        "Sprinz 1951: elephant trunk innervation",
+        "Trunk muscles: facial (arch 2) musculature, CN VII",
+        "Sensory: maxillary division of CN V (V2)",
+        [
+          "V2 larger than V1 and V3 combined in the trigeminal ganglion"
+        ],
+        "Vibrissae concentrated on the ventral trunk tip",
+        "Muscle-fascicle counts: ~40,000–150,000 (estimates vary)",
+        "Sphincter colli (VII): throat sheet in salamanders → mammalian muscles of facial expression → trunk"
       ]
     }),
 
@@ -117,7 +123,12 @@ Gnathostomata
       min: 1, root: 'Amniota', to: 'Mammalia', fossils: true,
       steps: [{}, { hi: ['Synapsida'] }, { hi: ['Mammalia'] }],
       marks: [{ on: 'Mammalia', text: 'dentary–squamosal joint', at: 2 }],
-      notes: ['Synapsids: the mammal line, with its fossil stem (pelycosaurs, dicynodonts, non-mammal cynodonts).']
+      notes: [
+        "Synapsida: mammals + fossil stem",
+        [
+          "\"Pelycosaurs\" (grade; e.g. _Dimetrodon_), dicynodonts, non-mammaliaform cynodonts"
+        ]
+      ]
     }),
 
     /* ------------------------------------------------------------ toolkit */
@@ -133,9 +144,11 @@ Gnathostomata
       foot: [{ text: 'new joint: dentary–squamosal', at: 1 }, { text: 'old joint → ear: malleus + incus', at: 2 }, { text: 'chorda tympani shows the way', at: 3 }, { text: '_Morganucodon_: both joints', at: 3 }],
       legend: SHORTEN,
       notes: [
-        'The old articular–quadrate joint became the malleus and incus. The chorda tympani still threads between them, marking the old joint.',
-        '_Morganucodon_ has both joints at once.',
-        'The GIF: temporalis, masseter, digastric.'
+        "Mammalian jaw joint: dentary–squamosal",
+        "Former jaw joint → middle ear: articular = malleus; quadrate = incus",
+        "Chorda tympani (VII) passes between malleus and incus",
+        "_Morganucodon_: dentary–squamosal and articular–quadrate joints both present",
+        "Animation: temporalis, masseter, digastric"
       ]
     }),
 
@@ -148,10 +161,12 @@ Gnathostomata
       ],
       foot: [{ text: '_Morganucodon_: palatine wall', at: 1 }, { text: 'monotremes: petrosal wall', at: 2 }, { text: 'therians: alisphenoid wall', at: 3 }],
       notes: [
-        'Non-mammaliaform cynodonts left the medial orbital wall mostly unossified; _Morganucodon_ closes it with the orbital flange of the palatine.',
-        'Monotremes fill the side wall with an anterior lamina of the petrosal; therians with the alisphenoid (= epipterygoid).',
-        'Callback: L2\'s cryptodire turtles also used the epipterygoid for the braincase wall. Same bone, same job, two amniote lineages.',
-        'Fig 3 (_Morganucodon_ braincase) is in the outline set if you want it.'
+        "Crompton et al. 2018",
+        "Non-mammaliaform cynodonts: medial orbital wall largely unossified",
+        "_Morganucodon_: orbital flange of the palatine",
+        "Monotremes: anterior lamina of the petrosal",
+        "Therians: alisphenoid (= epipterygoid)",
+        "Cryptodire turtles: epipterygoid also forms the braincase wall (convergent use)"
       ]
     }),
 
@@ -160,7 +175,15 @@ Gnathostomata
       head: { name: 'Teeth' },
       panels: [I('sf_mammal-teeth.jpg', '"Mammals displaying various types of teeth" · UQ School of the Environment · Sketchfab', { label: 'heterodont teeth across mammals' })],
       foot: [{ text: 'heterodont: tooth types' }, { text: 'diphyodont: 2 sets' }, { text: 'tribosphenic molars', at: 1 }, { text: 'upper cusp grinds in a lower basin', at: 1 }],
-      notes: ['One replacement. The protocone grinds in the talonid basin.', '⚠ The 440 notes wrote "trigonospheric". The term is *tribosphenic*.']
+      notes: [
+        "Heterodont: incisors, canines, premolars, molars",
+        "Diphyodont: deciduous + permanent sets (one replacement)",
+        "Tribosphenic molar: protocone (upper) occludes in the talonid basin (lower)",
+        [
+          "440 notes: \"trigonospheric\": incorrect term"
+        ],
+        "Teeth only on premaxilla, maxilla and dentary"
+      ]
     }),
 
     K.plate('trunk', 'Trunk', {
@@ -171,10 +194,14 @@ Gnathostomata
       side: true,
       legend: SHORTEN,
       notes: [
-        'The diaphragm is hypaxial muscle from the neck somites. Muscular diaphragm: mammals only. Supplied by the phrenic nerve, C3–C5, because it forms in the neck and migrates down. "C3, 4, 5 keeps the diaphragm alive."',
-        'Contrast the two non-homologous "diaphragmaticus" muscles in L2.',
-        'No lumbar ribs: the spine can flex up and down when bounding. Whales inherited the up-and-down stroke for their flukes.',
-        'Seven cervicals almost without exception; the exceptions are sloths and manatees.'
+        "Muscular diaphragm: mammals only",
+        [
+          "Hypaxial muscle from cervical somites",
+          "Phrenic nerve, C3–C5"
+        ],
+        "Not homologous with the turtle or crocodylian \"diaphragmaticus\"",
+        "No lumbar ribs: dorsoventral flexion of the spine in bounding; whale flukes beat dorsoventrally",
+        "7 cervical vertebrae; exceptions: sloths, manatees"
       ]
     }),
 
@@ -190,10 +217,14 @@ Gnathostomata
         ['loop of Henle', 'best developed in mammals']
       ],
       notes: [
-        '"Mammal milk is just better sweat." Prolactin: in L4 pigeon crop milk used the same hormone.',
-        'Marsupials heat by a higher proton leak in mitochondria (Legendre & Davesne 2020). UCP1 list added from Gaudry et al. 2017: that is why newborn piglets shiver.',
-        'Same gland, the thyroid, that runs salamander metamorphosis (L1).',
-        '⚠ The loop of Henle is not "no other vertebrate": birds have loops too (L4).'
+        "Mammary glands: modified skin glands; lactation under prolactin (also pigeon crop milk)",
+        "Brown adipose tissue: UCP1",
+        [
+          "UCP1 lost or nonfunctional in some lineages, e.g. pigs (Gaudry et al. 2017): newborn piglets shiver"
+        ],
+        "Marsupials: higher mitochondrial proton leak (Legendre & Davesne 2020)",
+        "Thyroid hormone: thermogenesis in mammals; metamorphosis in amphibians",
+        "Loop of Henle: mammals and birds"
       ]
     }),
 
@@ -206,8 +237,10 @@ Gnathostomata
       ],
       foot: [{ text: 'fully erect hindlimb: late' }, { text: 'leg force peaked in cynodonts', m: 'limb', at: 1 }, { text: '13 of 18 shoulder muscles match the tegu', m: 'limb', at: 2 }],
       notes: [
-        'Fully erect, therian-like hindlimb function arrives late: even _Vincelestes_ sits outside it. Hindlimb force capacity peaked in cynodonts and then declined.',
-        'Shoulder conservative: 13 of 18 muscles homologous between a tegu and an opossum, ~320 Myr.'
+        "Bishop & Pierce 2024; Fahn-Lai et al. 2020",
+        "Fully erect, therian-like hindlimb function arose late (outside _Vincelestes_)",
+        "Hindlimb force capacity peaked in cynodonts, then declined",
+        "Shoulder: 13 of 18 muscles homologous between tegu and opossum (~320 Myr)"
       ]
     }),
 
@@ -219,21 +252,35 @@ Gnathostomata
         I('D09_sprawl_to_erect.gif', 'Schematic', { at: 1 })
       ],
       legend: SHORTEN,
-      notes: ['Ground-force moment arm, sprawling to erect.']
+      notes: [
+        "Ground-reaction-force moment arm, sprawling to erect"
+      ]
     }),
 
     /* ------------------------------------------------------------ tree */
     K.tree('tree', 'Mammalia', {
       min: 4, src: MAMMALIA, subs: true,
       steps: [{}, { hi: ['Monotremata'] }, { hi: ['Metatheria'] }, { hi: ['Atlantogenata'] }, { hi: ['Boreoeutheria'] }],
-      notes: ['From the 365 phylogeny §12. Four placental superorders.', 'Where Xenarthra goes is debated: the four superorders and Boreoeutheria are the solid part.']
+      notes: [
+        "From the 365 phylogeny §12",
+        "Mammalia: Monotremata + Theria (Metatheria + Eutheria)",
+        "Placental superorders: Xenarthra, Afrotheria, Laurasiatheria, Euarchontoglires",
+        [
+          "Boreoeutheria = Laurasiatheria + Euarchontoglires",
+          "Xenarthra position (with Afrotheria as Atlantogenata, or elsewhere): debated"
+        ]
+      ]
     }),
 
     K.grid('converge', 'Convergence', {
       min: 2, reveal: 'col', px: 25,
       head: ['', 'Monotremata', 'Metatheria', 'Xenarthra', 'Afrotheria', 'Laurasiatheria'],
       rows: [['ant-eater', 'echidna', 'numbat', 'anteaters', 'aardvark', 'pangolin'], ['"mole"', '', 'marsupial mole', '', 'golden mole', 'true mole']],
-      notes: ['Keeps the five "moles" and four "anteaters" straight. Ant-eaters: long sticky tongue on a sternoglossus.']
+      notes: [
+        "\"Moles\": talpids (Laurasiatheria), golden moles (Afrotheria), marsupial moles (Metatheria), mole-rats (Rodentia), and others",
+        "\"Anteaters\": anteaters (Xenarthra), pangolins (Laurasiatheria), aardvark (Afrotheria), echidnas (Monotremata), numbat (Metatheria)",
+        "Ant-eating: long sticky tongue; sternoglossus muscle"
+      ]
     }),
 
     /* ------------------------------------------------------------ monotremes */
@@ -249,11 +296,15 @@ Gnathostomata
       ],
       foot: [{ text: 'reptile-like girdle bones kept', at: 1 }, { text: 'pectoralis in one piece', m: 'limb', at: 2 }, { text: 'a sprawling digger', at: 3 }],
       notes: [
-        '5 species: platypus, short-beaked echidna, *3* long-beaked echidnas (_Zaglossus_). ⚠ The 440 notes say 4.',
-        'Girdle: interclavicle, coracoid and epicoracoid, all lost in therians. Shoulder swings ~118° in abduction.',
-        'Coracoid muscles (sternocoracoideus, subcoracoideus, supracoracoideus) still present.',
-        'Gambaryan et al.: "among living tetrapods, one cannot find a better model" for the mammal-like-reptile locomotor system.',
-        'Scapulocoracoid–clavicle–interclavicle works as one hinge with one degree of freedom; the shoulder mostly abducts–adducts (~118°): a sprawling digger.'
+        "Gambaryan et al. 2015; Regnault & Pierce 2018",
+        "5 monotreme species: platypus, short-beaked echidna, 3 long-beaked echidnas (_Zaglossus_)",
+        [
+          "440 notes: 4 echidna species: incorrect"
+        ],
+        "Pectoral girdle: interclavicle, coracoid, epicoracoid (lost in therians)",
+        "Coracoid muscles retained: sternocoracoideus, subcoracoideus, supracoracoideus",
+        "Scapulocoracoid–clavicle–interclavicle: one hinge, one degree of freedom",
+        "Shoulder: abduction–adduction ~118°; sprawling digger"
       ]
     }),
 
@@ -261,7 +312,9 @@ Gnathostomata
       tier: 2, min: 1, mini: mm('Monotremata'),
       head: { name: 'Echidna pectoral girdle' },
       panels: [I('Griffiths1989_Fig15.5_echidna-pectoral-girdle.jpg', 'Griffiths 1989')],
-      notes: []
+      notes: [
+        "Griffiths 1989: echidna pectoral girdle"
+      ]
     }),
 
     K.plate('echidna-feed', 'Echidna feeding', {
@@ -272,7 +325,15 @@ Gnathostomata
         I('Griffiths1989_Fig15.4_echidna-skull.jpg', 'Griffiths 1989', { at: 2 })
       ],
       foot: [{ text: 'tongue out ~180 mm, ~100 times a minute', at: 1 }, { text: 'keratin "teeth" grind ants', at: 2 }],
-      notes: ['Protrusion by circular muscle plus vascular stiffening; retraction by sternoglossi from the xiphisternum.', 'Keratinous palatal and lingual "teeth" grind ants, audibly.']
+      notes: [
+        "Griffiths 1989",
+        "Tongue protrusion ~180 mm, ~100 times per minute",
+        [
+          "Protrusion: circular muscle + vascular stiffening",
+          "Retraction: sternoglossi from the xiphisternum"
+        ],
+        "Keratinous palatal and lingual spines grind ants"
+      ]
     }),
 
     K.plate('platypus', 'Monotremes', {
@@ -285,9 +346,13 @@ Gnathostomata
         { text: 'runs cool: ~32 °C', at: 3 }, { text: '10 sex chromosomes', at: 3 }
       ],
       notes: [
-        'Platypus: ~40,000 electroreceptors in the bill, via V, re-evolved (the lateral line was lost in amniotes).',
-        'Venom spur on the male ankle (crural gland). No adult teeth; juveniles have molars.',
-        'Milk patches, no nipples. Platypus males: 5 X + 5 Y, a chain at meiosis (Grützner et al. 2004).'
+        "Platypus bill: ~40,000 electroreceptors; CN V; electroreception re-evolved (lateral line lost in amniotes)",
+        "Venom spur on the male ankle; crural gland",
+        "No adult teeth; juveniles have molars",
+        "Cloaca; eggs; milk patches, no nipples",
+        "Epipubic bones",
+        "Body temperature ~32 °C",
+        "Platypus males: 5 X + 5 Y; chain at meiosis (Grützner et al. 2004)"
       ]
     }),
 
@@ -304,9 +369,10 @@ Gnathostomata
         ['placenta', 'none', 'yolk-sac, short-lived', 'chorioallantoic']
       ],
       notes: [
-        'Monotreme eggs incubated ~10 days (in a pouch in echidnas). Echidna penis four-headed.',
-        'Marsupial median birth canal = pseudovaginal canal. Placental uterus duplex → bicornuate → simplex; testicond exceptions.',
-        'Your `mammal_female_reproductiveTract.pdf` fits here.'
+        "Monotremes: eggs incubated ~10 days; echidna eggs in a pouch; echidna penis four-headed",
+        "Marsupials: paired uteri and vaginae; median birth canal (pseudovaginal canal)",
+        "Placentals: uterus duplex → bicornuate → simplex",
+        "Testicond (internal testes): afrotherians and some others"
       ]
     }),
 
@@ -319,9 +385,11 @@ Gnathostomata
       ],
       foot: [{ text: 'both sexes have them' }, { text: 'brace the trunk when walking', m: 'hypax', at: 1 }, { text: 'not pouch bones', at: 2 }],
       notes: [
-        'Present in both sexes of marsupials and in monotremes.',
-        'Levers in a cross-couplet: pectineus and hypaxials pull diagonally from one supporting hindlimb to the opposite forelimb, stiffening the trunk in walking.',
-        'Eutherians lost them, plausibly because they constrain abdominal expansion in long pregnancies.'
+        "Reilly & White 2003",
+        "Epipubic bones: both sexes of marsupials and monotremes",
+        "Cross-couplet: pectineus + hypaxials pull diagonally from one hindlimb to the opposite forelimb; stiffen the trunk in walking",
+        "Not pouch supports",
+        "Lost in eutherians; constraint on abdominal expansion in long pregnancies (hypothesis)"
       ]
     }),
 
@@ -334,9 +402,10 @@ Gnathostomata
       ],
       foot: [{ text: 'live birth arose >137 times', at: 1 }, { text: 'placenta genes borrowed from viruses', at: 3 }],
       notes: [
-        'Once in mammals, ~115 in squamates (L3), 23 in fishes, 8 in amphibians.',
-        'Uterus and extraembryonic membranes already did gas exchange, calcium transport and signalling in egg-layers; the placenta re-used those jobs.',
-        'Syncytins, which fuse placental cells into a syncytium, are captured retroviral envelope genes, captured independently by different lineages (Dupressoir, Heidmann et al.).'
+        "Griffith & Wagner 2017",
+        "Viviparity >137 origins: 1 in mammals, ~115 squamates, 23 fishes, 8 amphibians",
+        "Egg-layers: uterus and extraembryonic membranes already do gas exchange, calcium transport, signalling",
+        "Syncytins: retroviral envelope genes; fuse trophoblast into syncytium; captured independently in different lineages (Dupressoir, Heidmann et al.)"
       ]
     }),
 
@@ -351,8 +420,10 @@ Gnathostomata
       ],
       foot: [{ text: 'jaw angle turned in', at: 1 }, { text: 'holes in the palate', at: 1 }, { text: 'toes II + III fused', at: 3 }, { text: 'hops on toe IV', at: 3 }],
       notes: [
-        '_Didelphis_ has 50 teeth, the most of any North American land mammal. ⚠ The 440 notes say 55.',
-        'Diprotodontia: two procumbent lower incisors; syndactylous digits II + III (a grooming comb). Kangaroos hop on an enlarged digit IV with tendon springs; tail as a fifth limb at slow speed.'
+        "Inflected jaw angle; palatal vacuities",
+        "_Didelphis_: 50 teeth, most of any North American land mammal (440 notes: 55)",
+        "Diprotodontia: two procumbent lower incisors; syndactyly of digits II + III (grooming comb)",
+        "Kangaroos: hop on enlarged digit IV; tendon springs; tail as a fifth limb at slow speed"
       ]
     }),
 
@@ -362,9 +433,11 @@ Gnathostomata
       panels: [I('ph_Vombatus.jpg', '_Vombatus ursinus_ · Simon Grove · iNaturalist · CC BY-NC', { label: 'wombats' }), I('ph_Phascolarctos.jpg', '_Phascolarctos cinereus_ · KBarnes87 · iNaturalist · CC BY-NC', { label: 'koala', at: 1 })],
       foot: [{ text: 'wombat: backward pouch · cube feces' }, { text: 'koala: velar vocal folds', at: 1 }, { text: 'marsupial moles', at: 1 }, { text: 'thylacine: 1936', at: 2 }, { text: 'devil facial tumor: ~1986', at: 2 }],
       notes: [
-        'Wombats: armored rump; cube-shaped feces from stiff vs. soft bands in the intestinal wall (Yang et al. 2021).',
-        'Koalas: tiny brains, a large caecum, extra "velar" vocal folds for a deep bellow.',
-        '⚠ Devil facial tumor disease originated ~1986, not "60 years ago".'
+        "Wombats: backward-opening pouch; armored rump; cube-shaped feces from stiff and soft bands of intestinal wall (Yang et al. 2021)",
+        "Koalas: small brain; large caecum; velar vocal folds (low-pitched bellow)",
+        "Marsupial moles (_Notoryctes_)",
+        "Thylacine: last known individual died 1936",
+        "Devil facial tumor disease: first recorded ~1996, origin ~1986"
       ]
     }),
 
@@ -380,10 +453,11 @@ Gnathostomata
       ],
       foot: [{ text: 'extra joints on the vertebrae' }, { text: 'teeth without enamel', at: 1 }, { text: 'sloths: 5–10 neck vertebrae', at: 2 }, { text: 'armadillos: identical quadruplets', at: 3 }],
       notes: [
-        '"Strange-joint" lumbar vertebrae with extra articulations. Anteaters have no teeth.',
-        'Sloths break the "seven" rule: _Bradypus_ 8–10, _Choloepus_ 5–7.',
-        'Nine-banded armadillos always give birth to identical quadruplets (polyembryony).',
-        'Evolutionary anachronisms (avocado, Joshua tree): present as hypotheses.'
+        "Xenarthrous vertebrae: extra articulations on lumbar vertebrae",
+        "Teeth without enamel; anteaters toothless",
+        "Cervical count: _Bradypus_ 8–10, _Choloepus_ 5–7",
+        "Nine-banded armadillo: identical quadruplets (polyembryony)",
+        "Evolutionary anachronisms (avocado, Joshua tree): hypotheses"
       ]
     }),
 
@@ -397,9 +471,15 @@ Gnathostomata
       foot: [{ text: 'huge malleus' }, { text: 'relatively largest of 126 species', at: 1 }, { text: 'hears through the ground', at: 2 }],
       side: true,
       notes: [
-        'Afrotheria was found by DNA, not by looks.',
-        '_Chrysochloris_, _Chrysospalax_, _Eremitalpa_: malleus head club-shaped or spherical. Relative to body size, the largest ossicles of 126 mammal species measured.',
-        'Bad for airborne hearing (lowest eardrum-to-footplate ratio recorded); good for inertial bone conduction of seismic vibration: head on the sand as a seismometer. _Amblysomus_ has ordinary ossicles.'
+        "Mason 2003",
+        "Afrotheria recognized from molecular data",
+        "_Chrysochloris_, _Chrysospalax_, _Eremitalpa_: malleus head club-shaped or spherical",
+        [
+          "Relatively largest ossicles of 126 mammal species measured"
+        ],
+        "Lowest eardrum-to-footplate area ratio recorded: poor airborne hearing",
+        "Inertial bone conduction of seismic vibration",
+        "_Amblysomus_: ordinary ossicles"
       ]
     }),
 
@@ -412,7 +492,13 @@ Gnathostomata
       ],
       foot: [{ text: '~4.8 kg brain' }, { text: 'newborn: ~50% of adult', at: 1 }, { text: 'huge temporal lobe', at: 2 }, { text: 'molars replaced front to back', at: 3 }],
       side: true,
-      notes: ['Largest brain of any land animal. Newborn brain ~50% of adult size (~25% in humans). Three temporal gyri, as in humans. Air cells over the braincase.', 'Molar conveyor: one tooth per quadrant at a time, six sets.']
+      notes: [
+        "Shoshani, Kupsky & Marchant 2006",
+        "Brain ~4.8 kg: largest of any land animal",
+        "Newborn brain ~50% of adult size (humans ~25%)",
+        "Large temporal lobe; three temporal gyri (as in humans); air cells over the braincase",
+        "Molar replacement front to back: one tooth per quadrant in use; six sets"
+      ]
     }),
 
     K.plate('sirenia', 'Sirenians', {
@@ -424,9 +510,13 @@ Gnathostomata
       ],
       foot: [{ text: 'heavy, dense bones: ballast' }, { text: 'molars replaced front to back', at: 1 }, { text: 'Steller\'s sea cow: gone by 1768', at: 2 }],
       notes: [
-        'Dense ballast bones. Manatee teeth march forward without limit.',
-        '⚠ The 440 notes credit "rock hyraxes" with endless molars. The other infinite-molar mammal is a marsupial: the pygmy rock-wallaby (_Petrogale concinna_).',
-        'Steller\'s sea cow: ⚠ Commander Islands, not "the Aleutians"; extinct by 1768. Otter → urchin → kelp cascade is a hypothesis. Your `stellarseacow.jpg` fits here.'
+        "Pachyostotic, dense bones: ballast",
+        "Manatees: molars replaced front to back, indefinitely",
+        [
+          "Other mammal with indefinite molar replacement: pygmy rock-wallaby (_Petrogale concinna_); 440 notes: \"rock hyraxes\""
+        ],
+        "Steller's sea cow: Commander Islands (440 notes: Aleutians); extinct by 1768",
+        "Sea otter → urchin → kelp cascade in its extinction: hypothesis"
       ]
     }),
 
@@ -441,9 +531,12 @@ Gnathostomata
       ],
       foot: [{ text: 'temporalis', m: 'a1' }, { text: 'every diet: same layout, different sizes', m: 'a1', at: 1 }, { text: 'no automatic wrist', at: 2 }, { text: 'echolocators: larynx tied to the ear', at: 3 }],
       notes: [
-        'diceCT of 12 noctilionoids. The temporalis is the arch-1 adductor block; here in four parts (superficialis, medius, profundus, suprazygomatica: names not needed).',
-        'Origins and insertions conserved across diets from insects to nectar to blood; the variation is in size, not layout. Contrast rodents, which rebuilt the masseter several times.',
-        'Wing: no elbow–wrist coupling, many joints (L4; Chin et al. 2017). In laryngeal echolocators the stylohyoid links the larynx to the tympanic.'
+        "Santana 2018: diceCT of 12 noctilionoid bats",
+        "Temporalis (arch 1, V3): four parts (superficialis, medius, profundus, suprazygomatica)",
+        "Origins and insertions conserved across diets (insects, nectar, fruit, blood); size varies",
+        "Rodents: masseter rearranged several times",
+        "No elbow–wrist coupling; many wing joints (Chin et al. 2017)",
+        "Laryngeal echolocators: stylohyoid links the larynx to the tympanic"
       ]
     }),
 
@@ -457,9 +550,10 @@ Gnathostomata
       ],
       foot: [{ text: 'ankle bone of artiodactyls', at: 2 }, { text: 'born tail first', at: 2 }],
       notes: [
-        'Compound stomach in porpoises: convergent in layout with ruminant foregut chambers.',
-        'Every rectus muscle has a huge palpebral belly into the eyelids and a small scleral belly on the globe; the eyelid bellies form a fused cone in three patterns. Protects the eye and shapes the lids under pressure.',
-        'The double-pulley astragalus tied fossil whales to artiodactyls (Gingerich et al. 2001). Your `anklebones.jpg` fits here.'
+        "Double-pulley astragalus: whales nested in Artiodactyla (Gingerich et al. 2001)",
+        "Porpoises: compound stomach; layout convergent with the ruminant foregut",
+        "Extraocular rectus muscles: large palpebral belly (eyelids) + small scleral belly (globe); palpebral bellies form a fused cone",
+        "Born tail first"
       ]
     }),
 
@@ -472,7 +566,11 @@ Gnathostomata
         I('Chivers1980_Fig1_faunivore-guts-pangolin.jpg', 'Chivers & Hladik 1980', { at: 2 })
       ],
       foot: [{ text: 'keratin scales' }, { text: 'tongue muscle reaches the pelvis', m: 'hb', at: 1 }, { text: 'gizzard-like stomach', at: 2 }],
-      notes: ['Keratin scales: no bone, unlike armadillo osteoderms.', 'A keratin-lined muscular stomach with swallowed stones: no teeth, so the stomach chews.']
+      notes: [
+        "Scales: keratin, no bone (armadillo osteoderms: bone)",
+        "Tongue muscle origin reaches the pelvis",
+        "Keratin-lined muscular stomach with swallowed stones; no teeth"
+      ]
     }),
 
     K.plate('laura-rest', 'Other laurasiatherians', {
@@ -480,7 +578,14 @@ Gnathostomata
       head: { name: 'Laurasiatheria' },
       panels: [I('ph_Condylura.jpg', '_Condylura cristata_ · ginebigkwe · iNaturalist · CC BY-NC', { label: 'star-nosed mole' })],
       foot: [{ text: 'cows ferment in front, horses behind' }, { text: 'carnivores: shearing carnassials', at: 1 }, { text: 'star-nosed mole: touch', at: 2 }],
-      notes: ['Star-nosed mole: 22 rays; "sniffs" bubbles underwater. ⚠ Not the "only amniote that smells underwater": water shrews do it too (Catania 2006).']
+      notes: [
+        "Foregut fermenters: ruminants; hindgut fermenters: horses",
+        "Carnivora: carnassials (P4/m1) shear",
+        "Star-nosed mole: 22 rays; touch organ; exhales and re-inhales bubbles underwater (Catania 2006)",
+        [
+          "Water shrews also smell underwater"
+        ]
+      ]
     }),
 
     K.plate('glires', 'Euarchontoglires', {
@@ -496,10 +601,14 @@ Gnathostomata
         { text: 'lemurs: tooth comb · tapetum', at: 2 }, { text: 'primates: most facial expression', m: 'a2', at: 3 }
       ],
       notes: [
-        'Glires: >40% of mammal species. Lagomorphs have a second, small upper incisor behind the first.',
-        'Sciuromorph / hystricomorph / myomorph masseters: a quick ID set for skull labs.',
-        'Primates: strepsirrhine tooth comb and tapetum; tarsiers have no tapetum, giant eyes instead; platyrrhines vs. catarrhines.',
-        'Facial expression muscles (VII) peak in primates. This closes the L1 → L5 thread.'
+        "Glires: >40% of mammal species",
+        "Ever-growing incisors; enamel on the anterior face only",
+        "Lagomorphs: second, peg-like upper incisor behind the first",
+        "Rodent masseter: sciuromorph, hystricomorph, myomorph",
+        "Strepsirrhines: tooth comb; tapetum lucidum",
+        "Tarsiers: no tapetum; enlarged eyes",
+        "Platyrrhines vs. catarrhines",
+        "Facial expression muscles (CN VII): most elaborate in primates"
       ]
     }),
 
@@ -512,7 +621,10 @@ Gnathostomata
         ['latissimus dorsi', 'reduced', 'huge'],
         ['birth', 'in water', 'on land']
       ],
-      notes: ['Three independent returns to the sea, plus sea otters and the extinct sea sloths.']
+      notes: [
+        "Three independent returns to the sea: cetaceans, sirenians, pinnipeds",
+        "Also sea otters; extinct marine sloths (_Thalassocnus_)"
+      ]
     }),
 
     /* ------------------------------------------------------------ review */
@@ -528,20 +640,28 @@ Gnathostomata
         { c: ['carnassials P⁴/M₁'], a: 'Carnivora', more: true },
         { c: ['ever-growing incisors', 'enamel in front', 'diastema'], a: 'Glires', more: true }
       ],
-      notes: ['Glires with 2 pairs of upper incisors = lagomorph.']
+      notes: [
+        "Two pairs of upper incisors = lagomorph"
+      ]
     }),
 
     K.plate('practice', 'Practice tree', {
       min: 1,
       head: { name: 'Practice tree', facts: '11 tips · 10 nodes' },
       panels: [],
-      foot: ['kangaroo', 'echidna', 'porcupine', 'aardvark', 'tree shrew', 'armadillo', 'elephant', 'golden mole', 'mole', 'rhinoceros', 'human'].map((text) => ({ text }))
+      foot: ['kangaroo', 'echidna', 'porcupine', 'aardvark', 'tree shrew', 'armadillo', 'elephant', 'golden mole', 'mole', 'rhinoceros', 'human'].map((text) => ({ text })),
+      notes: [
+        "11 tips · 10 nodes",
+        "Answer on the next slide"
+      ]
     }),
 
     K.tree('practice-a', 'Practice tree: answer', {
       min: 3, src: PRACTICE,
       steps: [{}, { hi: ['Theria'] }, { hi: ['Atlantogenata'] }, { hi: ['Boreoeutheria'] }],
-      notes: ['Afrotheria splits into Afroinsectiphilia (aardvark, golden moles, tenrecs, elephant shrews) and Paenungulata (elephants, sirenians, hyraxes). Shown for context.']
+      notes: [
+        "Afrotheria: Afroinsectiphilia (aardvark, golden moles, tenrecs, elephant shrews) + Paenungulata (elephants, sirenians, hyraxes)"
+      ]
     }),
 
     K.plate('practice2', 'Capstone tree', {
@@ -549,7 +669,10 @@ Gnathostomata
       head: { name: 'Capstone tree', facts: 'the whole course' },
       panels: [],
       foot: ['anteater', 'kangaroo', 'chameleon', 'opossum', 'dove', 'pangolin', 'echidna', 'lizardfish', 'cobra', 'gecko', 'manatee', 'bat', 'mouse', 'crocodile', 'platypus', 'armadillo', 'great white', '_Sphenodon_', 'human', 'aardvark', 'dolphin'].map((text) => ({ text })),
-      notes: ['Label Xenarthra, Squamata, Eutheria, Amniota, Mammalia. Serves as a capstone review for all five lectures.']
+      notes: [
+        "21 tips · 20 nodes",
+        "Labels: Xenarthra, Squamata, Eutheria, Amniota, Mammalia"
+      ]
     }),
 
     K.tree('practice2-a', 'Capstone tree: answer', {
@@ -558,7 +681,9 @@ Gnathostomata
       notes: []
     }),
 
-    K.models('models', '3D models', { notes: ['Every model from the deck. Click one to turn and zoom it live (needs the network). For students afterwards; skip in class.'] }),
+    K.models('models', '3D models', { notes: [
+                                    "All 3D models in the deck, live (Sketchfab; needs the network)"
+                                  ] }),
 
     K.practiceTips({ lines: ['The 4 placental superorders are the solid part; order inside Afrotheria is shown for context'] })
   ];

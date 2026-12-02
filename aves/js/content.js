@@ -84,9 +84,9 @@ Aves
       sub: 'birds',
       pic: 'img/ph_Struthio.jpg', cap: '_Struthio camelus_, the ostrich · Andrew Allen · iNaturalist · CC BY',
       notes: [
-        'Birds are theropod dinosaurs, so start from what was *already there*: feathers, air sacs and pneumatic bones, one-way lung airflow (seen in crocodylians, L2), the furcula, bipedal hindlimbs, brooding. Then what flight remodeled.',
-        'Thesis: "Most of what makes a bird a bird evolved before birds."',
-        'Use crocodylians as the bracket all lecture: if crocs and birds share it, assume it is archosaurian.'
+        "Birds: theropod dinosaurs",
+        "Present before birds: feathers, air sacs and pneumatic bones, unidirectional lung airflow, furcula, bipedal hindlimbs, brooding",
+        "Outgroup bracket: crocodylians; traits shared by crocodylians and birds = likely archosaurian"
       ]
     }),
 
@@ -100,17 +100,23 @@ Aves
       ],
       foot: [{ text: 'no wing at all' }, { text: 'the wing gene (_Tbx5_) still works', at: 1 }, { text: 'put in a chick: feathered leg', at: 2 }],
       notes: [
-        'Not reduced wings: no humerus, no hand; only a tiny vestigial scapulocoracoid.',
-        'Yet _Tbx5_, the forelimb-identity switch, recovered from ~600-year-old bone, is fully functional: it activates target promoters as well as chicken _Tbx5_.',
-        'In a chick *hindlimb* it makes the leg sprout feathers and turns digit IV toward a wing digit. The wing was lost *downstream* of the switch.',
-        'Theme: development keeps machinery long after the structure is gone (Dollo\'s law, reconsidered).'
+        "Moa (Dinornithiformes): no forelimb skeleton except a vestigial scapulocoracoid",
+        "_Tbx5_ (forelimb identity) recovered from ~600-year-old moa bone: fully functional (Huynen et al. 2014)",
+        [
+          "Activates target promoters as well as chicken _Tbx5_",
+          "In chick hindlimb: feathered leg; digit IV shifted toward wing identity"
+        ],
+        "Wing loss downstream of _Tbx5_"
       ]
     }),
 
     K.path('where', 'Where we are', {
       min: 1, root: 'Vertebrata', to: 'Aves',
       steps: [{}, { hi: ['Archosauria'] }, { hi: ['Aves'] }],
-      notes: ['~11,000 species: the largest group of "reptiles".']
+      notes: [
+        "~11,000 species",
+        "Aves within Dinosauria, Theropoda; \"reptiles\" without birds is paraphyletic"
+      ]
     }),
 
     K.path('dinos', 'Birds are dinosaurs', {
@@ -121,8 +127,17 @@ Aves
         { on: 'Theropoda', text: 'furcula · hollow bones · feathers', at: 2 }
       ],
       notes: [
-        'Archosauria → Ornithodira → Dinosauria → Saurischia → Theropoda → Paraves → Aves (365 phylogeny §14).',
-        'Kept from dinosaurs: perforate acetabulum, erect limbs under the body, digitigrade feet, furcula (already in theropods), hollow pneumatic bones, feathers, brooding posture.'
+        "Archosauria → Ornithodira → Dinosauria → Saurischia → Theropoda → Paraves → Aves (365 phylogeny §14)",
+        "Dinosaur characters retained in birds",
+        [
+          "Perforate acetabulum",
+          "Erect limbs under the body",
+          "Digitigrade feet",
+          "Furcula (theropods)",
+          "Hollow, pneumatic bones",
+          "Feathers",
+          "Brooding posture"
+        ]
       ]
     }),
 
@@ -130,28 +145,43 @@ Aves
       min: 4, src: AVES, subs: true,
       steps: [{}, { hi: ['Palaeognathae'] }, { hi: ['Galloanserae'] }, { hi: ['Neoaves'] }],
       notes: [
-        'Condensed from the 2018 Aves I and II decks (Prum et al. 2015-style backbone).',
-        'Targets: palaeognaths sister to all other birds; Galloanserae sister to Neoaves.',
-        '⚠ The Neoaves backbone still shifts between genomic studies (Jarvis 2014; Prum 2015; Stiller et al. 2024). Put weight only on the robust nodes.',
-        'Neoaves backbone from Stiller et al. 2024 (Nature 629:851; 363 genomes, 63,430 loci): flamingos + grebes (Mirandornithes) first, then Columbaves, then landbirds (Telluraves) vs. Elementaves. Charadriiformes + Gruiformes form Cursorimorphae. Prum 2015\'s "Aequorlitornithes" (waterbirds) does not survive: Mirandornithes, shorebirds and Phaethoquornithes land in different places.',
-        'Least stable in Stiller et al.: Strisores (sister to Telluraves in the concatenated tree, bootstrap 32) and the hoatzin (left off here). Show the whole tree; the parts worth knowing are palaeognaths, Galloanserae, Neoaves, Telluraves.'
+        "Palaeognathae: sister to all other birds (Neognathae)",
+        "Neognathae = Galloanserae + Neoaves",
+        "Neoaves backbone: Stiller et al. 2024 (Nature 629:851; 363 genomes, 63,430 loci)",
+        [
+          "Mirandornithes (flamingos + grebes) first",
+          "Then Columbaves",
+          "Then Telluraves (landbirds) vs. Elementaves",
+          "Charadriiformes + Gruiformes = Cursorimorphae",
+          "Prum et al. 2015 \"Aequorlitornithes\" (waterbirds) not recovered"
+        ],
+        "Least stable nodes: Strisores (bootstrap 32, concatenated tree); hoatzin (not shown)",
+        "Robust: Palaeognathae, Galloanserae, Neoaves, Telluraves",
+        "Neoaves backbone differs among Jarvis et al. 2014, Prum et al. 2015, Stiller et al. 2024"
       ]
     }),
 
     K.tree('land', 'Landbirds', {
       min: 1.5, src: LAND,
       steps: [{}, { hi: ['falcons'] }],
-      notes: ['Falcons are closer to parrots and passerines than to hawks: not raptor kin. A robust molecular result.', 'Passeriformes: NZ wrens (rifleman) | Tyranni (suboscines) | Passeri (oscines).']
+      notes: [
+        "Falcons: sister to parrots + passerines, not to hawks",
+        "Passeriformes: Acanthisittidae (New Zealand wrens, rifleman) | Tyranni (suboscines) | Passeri (oscines)",
+        [
+          "~1,500 suboscines; ~4,500 oscines"
+        ]
+      ]
     }),
 
     K.tree('palaeo', 'Palaeognathae', {
       min: 2.5, src: PALAEO,
       steps: [{}, { hi: ['tinamous'] }, { hi: ['kiwi', 'elephant bird'] }],
       notes: [
-        'Ratites are not a clade: flighted tinamous nest inside them.',
-        'The kiwi\'s closest relative is the extinct Madagascan elephant bird, not the moa (Mitchell et al. 2014, _Science_).',
-        'So flightlessness evolved several times in palaeognaths: back to the moa hook.',
-        'Placement of rheas varies between studies; the ostrich-first split and the two pairings shown are the points to teach.'
+        "Palaeognathae: ~60 species, mostly tinamous; southern hemisphere",
+        "Ratites not a clade: flighted tinamous nested within",
+        "Kiwi sister to the extinct elephant birds of Madagascar, not to moa (Mitchell et al. 2014, _Science_)",
+        "Flightlessness evolved several times within palaeognaths",
+        "Rhea placement varies among studies; ostrich sister to all other palaeognaths"
       ]
     }),
 
@@ -168,10 +198,14 @@ Aves
       ],
       side: true,
       notes: [
-        'Hooklets (hamuli) zip the vane; down lacks them.',
-        'Feathers grow from a follicle, proximal to distal from a dermal papilla. Scales have no follicle. Feather β-keratins appeared ~150–180 Ma in archosaurs.',
-        'Dhouailly\'s recombination: lizard epidermis + chick dermis gives scales in a feather-like pattern. The dermis sends the "where"; the epidermis decides the "what".',
-        'Bird leg (scutate) scales are secondarily derived from feathers, not retained reptile scales. Feathered-foot pigeons flip the switch back (Dhouailly 2009).'
+        "Feather: rachis (shaft) → barbs → barbules; hooklets (hamuli) link barbules; down lacks hooklets",
+        "Grows from a follicle, proximal to distal, from a dermal papilla; scales have no follicle",
+        "Feather β-keratins: ~150–180 Ma, archosaurs",
+        "Dhouailly recombination: dermis specifies pattern; epidermis specifies appendage type",
+        [
+          "Lizard epidermis + chick dermis → scales in a feather-like pattern"
+        ],
+        "Bird scutate leg scales: derived secondarily from feathers (Dhouailly 2009); feathered-foot pigeons revert"
       ]
     }),
 
@@ -185,9 +219,10 @@ Aves
       foot: [{ text: 'air sacs inside the bone' }, { text: 'thin walls, wide tubes', at: 1 }, { text: 'laminar bone resists twisting', at: 2 }],
       side: true,
       notes: [
-        'Air sacs invade vertebrae, humerus, sometimes femur through pneumatic foramina.',
-        'Bird and bat bones save weight by thin walls and large diameter plus ~3% lower mineralization, *not* lower bone density.',
-        'Bird wing bones are often laminar with circular canals, resisting torsion. Bat wing bones are not.'
+        "Chin et al. 2017",
+        "Pneumatic foramina: air sacs invade vertebrae, humerus, sometimes femur",
+        "Birds and bats: thin walls, large diameter, ~3% lower mineralization; bone density not lower",
+        "Bird wing bones: laminar, circumferential canals; resist torsion; bat wing bones not laminar"
       ]
     }),
 
@@ -201,11 +236,13 @@ Aves
       ],
       foot: [{ text: 'coracoid strut', at: 1 }, { text: 'furcula: a spring', at: 1 }, { text: 'pectoralis: downstroke', m: 'limb', at: 2 }, { text: 'supracoracoideus: upstroke, by pulley', m: 'limb', at: 2 }, { text: 'a ligament holds the shoulder', at: 3 }],
       notes: [
-        'Coracoid: a strut from sternum to shoulder (a process on the scapula in mammals). Furcula = fused clavicles, a spring.',
-        'Supracoracoideus pulley: it sits under the pectoralis on the keel; its tendon runs through the triosseal canal (coracoid + scapula + furcula) and inserts on top of the humerus, so a ventral muscle raises the wing.',
-        'Tinamous (flying palaeognaths) have a keel and the two muscles act as antagonists. Ratites keep both but they no longer oppose each other.',
-        'Both flight muscles are ventral limb muscles on the keel. Pulley = the triosseal canal.',
-        'Acrocoracohumeral ligament: taut through the downstroke and most of the upstroke, a passive stabilizer.'
+        "Suzuki et al. 2014",
+        "Coracoid: strut from sternum to shoulder (mammals: coracoid process of the scapula)",
+        "Furcula: fused clavicles; elastic spring",
+        "Pectoralis: on the keel; downstroke",
+        "Supracoracoideus: deep to the pectoralis on the keel; tendon through the triosseal canal (coracoid + scapula + furcula) to the dorsal humerus; upstroke",
+        "Tinamous (keeled): pectoralis and supracoracoideus antagonists; ratites: both present, not antagonistic",
+        "Acrocoracohumeral ligament: taut through the downstroke and most of the upstroke; passive shoulder stabilizer"
       ]
     }),
 
@@ -215,8 +252,13 @@ Aves
       panels: [M('3215f6a2a0a14624838f4a23b41f081c', '"Common Gull Wing Skeleton" · Blackburn Lab · Sketchfab', { label: 'gull wing, bones colored', short: 'Gull wing', aspect: 16 / 9 })],
       foot: [{ text: 'carpometacarpus: wrist + palm fused' }, { text: 'alula + 2 digits', at: 1 }, { text: 'which 3 fingers? II–IV or I–III', at: 2 }, { text: 'answer: a frame shift', at: 3 }],
       notes: [
-        'Embryos form digits in positions II–III–IV, but they look like I–II–III. A frame shift is the leading explanation, which matters for the theropod link (Tamura et al. 2011, via Suzuki et al. 2014).',
-        'Propatagium: its tensor muscle has multiple developmental origins (Uno et al. 2025, _J Anat_). The PDF was still syncing when the outline was written: read it before using.'
+        "Carpometacarpus: distal carpals + metacarpals fused",
+        "Alula + two main digits",
+        "Digit identity: embryonic positions II–III–IV; adult morphology I–II–III",
+        [
+          "Frame-shift hypothesis (Tamura et al. 2011)"
+        ],
+        "Propatagium tensor: multiple developmental origins (Uno et al. 2025, _J. Anat._; not yet read)"
       ]
     }),
 
@@ -230,9 +272,10 @@ Aves
       foot: [{ text: 'radius slides along the ulna', at: 1 }, { text: 'bats lack it', at: 2 }, { text: 'a wrist extensor fires to straighten the elbow', m: 'limb', at: 3 }],
       legend: SHORTEN,
       notes: [
-        'Radius and ulna lie parallel with an offset. Extending the elbow drives the radius along the ulna and extends the wrist automatically: the distal wing under proximal muscle control.',
-        'Bats lack it: more skeletal degrees of freedom, fingers reshape the membrane.',
-        '⚠ Anatomy can mislead: extensor carpi radialis "should" flex the elbow by its attachments, yet EMG shows it fires only during extension. The linkage changes what a muscle does.'
+        "Chin et al. 2017",
+        "Radius and ulna parallel, offset: elbow extension slides the radius along the ulna and extends the wrist",
+        "Bats: no coupling; fingers shape the membrane",
+        "Extensor carpi radialis: attachments predict elbow flexion; EMG shows activity only in extension"
       ]
     }),
 
@@ -240,7 +283,10 @@ Aves
       tier: 2, min: 1.5,
       head: { name: 'Birds and bats' },
       panels: [I('Chin2017_Fig1_bird-bat-flight-phylogeny.jpg', 'Chin et al. 2017')],
-      notes: []
+      notes: [
+        "Powered flight evolved three times: pterosaurs, birds, bats",
+        "Chin et al. 2017"
+      ]
     }),
 
     K.plate('leg', 'Trunk and leg', {
@@ -256,10 +302,19 @@ Aves
       side: true,
       legend: SHORTEN,
       notes: [
-        'Notarium = fused thoracic vertebrae. Uncinate processes too.',
-        'The femur is held near-horizontal, so the knee does most of the stride work.',
-        'Zygodactyl: parrots, woodpeckers, cuckoos; owls and ospreys semi-zygodactyl (reversible 4th toe). Didactyl: ostrich.',
-        'Lab: `Labs/PoultryAnatomyandPhysiologyPres.pdf`; the pigeon dissection handout.'
+        "Notarium: fused thoracic vertebrae",
+        "Synsacrum: fused lumbar, sacral and some caudal vertebrae with the pelvis",
+        "Pygostyle: fused terminal caudal vertebrae",
+        "Uncinate processes on the ribs",
+        "Tibiotarsus: tibia + proximal tarsals; tarsometatarsus: distal tarsals + metatarsals",
+        "Femur near-horizontal; knee does most of the stride work",
+        "Toe arrangements",
+        [
+          "Anisodactyl: 3 forward, 1 back (most birds)",
+          "Zygodactyl: 2 and 2 (parrots, woodpeckers, cuckoos); owls and ospreys semi-zygodactyl",
+          "Didactyl: ostrich"
+        ],
+        "Lab: Labs/PoultryAnatomyandPhysiologyPres.pdf; pigeon dissection handout"
       ]
     }),
 
@@ -273,10 +328,15 @@ Aves
       foot: [{ text: 'air sacs: bellows' }, { text: 'one breath takes two cycles', at: 1 }, { text: 'blood crosses the airflow', at: 2 }, { text: 'one-way flow: also alligators, monitors', at: 3 }],
       side: true,
       notes: [
-        'Rigid parabronchial lungs; the air sacs are the bellows.',
-        '⚠ Gas exchange is *cross-current*, not countercurrent. Capillaries run perpendicular to parabronchial airflow. Still beats alveoli: arterial PO₂ can exceed exhaled PO₂. Save "countercurrent" for fish gills.',
-        'Archosaur bracket: one-way flow also in alligators (L2) and monitor lizards (L3), with no air sacs (Farmer & Sanders 2010; Schachner et al. 2014). Older than birds, maybe older than archosaurs.',
-        'Uncinate processes lever the ribs and sternum. Bar-headed geese over the Himalayas.'
+        "Rigid parabronchial lungs; air sacs act as bellows",
+        "One breath takes two respiratory cycles",
+        "Cross-current exchange: capillaries perpendicular to parabronchial airflow (not countercurrent)",
+        [
+          "Arterial PO₂ can exceed exhaled PO₂"
+        ],
+        "Unidirectional flow without air sacs: alligators, monitor lizards (Farmer & Sanders 2010; Schachner et al. 2014)",
+        "Uncinate processes: levers for rib and sternal movement",
+        "Bar-headed geese: Himalayan migration"
       ]
     }),
 
@@ -291,11 +351,15 @@ Aves
         ['loop of Henle', 'some nephrons', 'yes']
       ],
       notes: [
-        'Crocodylians keep both aortas (L2): the archosaur outgroup condition. Birds lost the left.',
-        'Birds have no UCP1; it was lost in the reptile stem. Heat from skeletal muscle: ANT-mediated uncoupling and sarcolipin-driven futile Ca²⁺ cycling. The same trick as the billfish heater organ (modified eye muscle), independently.',
-        'Legendre & Davesne 2020: avian endothermy partly a by-product of large theropod and flight muscles.',
-        'Chick limb mesenchyme can still be driven to make brown-fat-like cells with PGC-1α in culture (Mezentseva et al. 2008).',
-        'Kidney: uric acid as a paste. Birds also have loops of Henle in "mammalian-type" nephrons. ⚠ In L5 don\'t call the loop "mammal-only".'
+        "Crocodylians: both aortic arches; birds: right only",
+        "No UCP1 in birds (lost in the reptile stem)",
+        "Muscle thermogenesis: ANT-mediated uncoupling; sarcolipin-driven futile Ca²⁺ cycling",
+        [
+          "Convergent: billfish heater organ (modified extraocular muscle)"
+        ],
+        "Avian endothermy partly a by-product of large theropod and flight muscles (Legendre & Davesne 2020)",
+        "Chick limb mesenchyme + PGC-1α in culture → brown-fat-like cells (Mezentseva et al. 2008)",
+        "Kidney: uric acid excreted as a paste; some nephrons with loops of Henle"
       ]
     }),
 
@@ -312,10 +376,16 @@ Aves
       ],
       foot: [{ text: 'hyoid: up to 9 bones' }, { text: 'parrots: muscles inside the tongue', m: 'hb', at: 1 }, { text: 'hyoid horns wrap the skull', at: 2 }, { text: 'backward spikes grip', at: 3 }],
       notes: [
-        'Hyoid: paraglossal/entoglossum, basihyale, urohyale, ceratobranchiale, epibranchiale. Johnston 2014 is a non-peer-reviewed review drawing on Gardner 1925, Lucas 1895, Homberger.',
-        'Most birds have only extrinsic tongue muscles. Parrots have intrinsic ones: part of why they manipulate food (and maybe sound) so well.',
-        'Woodpeckers and hummingbirds: hyoid horns wrap around the braincase. Flickers: they end at the right nostril; _Picus_: loop around the right eye. Herons: short low horns widen the gap for swallowing fish.',
-        'Duck lamellae filter. Kestrel papillae point backward and grip.'
+        "Johnston 2014 (review; after Gardner 1925, Lucas 1895, Homberger)",
+        "Hyoid: paraglossal/entoglossum, basihyale, urohyale, ceratobranchiale, epibranchiale",
+        "Most birds: extrinsic tongue muscles only; parrots: intrinsic tongue muscles",
+        "Woodpeckers and hummingbirds: hyoid horns wrap the braincase",
+        [
+          "Flickers: horns end at the right nostril",
+          "_Picus_: horns loop around the right eye"
+        ],
+        "Herons: short, low horns",
+        "Ducks: lamellae for filtering; kestrels: backward-pointing papillae"
       ]
     }),
 
@@ -327,7 +397,11 @@ Aves
         M('1a4de3fbce9c4dcbbe595abcb9afd49f', SF('Ruby-throated Hummingbird, WY Game and Fish', 'University of Wyoming Libraries'), { label: 'specimen scan', short: 'Ruby-throated hummingbird', aspect: 4 / 3 })
       ],
       foot: [{ text: 'tongue tip unfurls in nectar' }, { text: 'then springs back: a pump', at: 1 }],
-      notes: ['⚠ Not "a passive capillary trap". The forked tip\'s lamellae unfurl in nectar and trap it by changing shape (Rico-Guevara & Rubega 2011). Later: an elastic micropump (Rico-Guevara et al. 2015).']
+      notes: [
+        "Forked tongue tip: lamellae unfurl in nectar and trap it by changing shape (Rico-Guevara & Rubega 2011)",
+        "Elastic micropump on tongue release (Rico-Guevara et al. 2015)",
+        "Not passive capillary filling"
+      ]
     }),
 
     K.plate('kinesis', 'Skull kinesis', {
@@ -338,7 +412,9 @@ Aves
         M('ea49d0dd500647cbb4b61ad5ca9e659a', SF('Mallard duck skull joints', 'Holliday Lab'), { label: 'mallard skull joints', short: 'Mallard skull joints', at: 1, aspect: 4 / 3 })
       ],
       legend: SHORTEN,
-      notes: ['Cranial kinesis: the upper bill rotates on a flexible zone as the quadrate swings.']
+      notes: [
+        "Cranial kinesis: upper bill rotates on a flexible zone at its base as the quadrate swings"
+      ]
     }),
 
     K.plate('gut', 'Gut', {
@@ -347,9 +423,11 @@ Aves
       panels: [I('ph_Columba.jpg', '_Columba livia_ · Drew T Henderson · iNaturalist · CC BY-NC', { label: 'pigeon: crop milk' })],
       foot: [{ text: 'crop: storage' }, { text: 'glandular stomach + gizzard', at: 1 }, { text: 'same two sacs as a crocodile', at: 2 }, { text: 'crop milk (prolactin)', at: 3 }],
       notes: [
-        'Crop: an esophageal pouch. Proventriculus glandular; gizzard muscular, with grit.',
-        'Matches the croc\'s two-sac stomach (L2, Shaker & Ibrahium 2021): another archosaur echo.',
-        'Pigeon crop milk is made by both parents\' crop lining under prolactin, the same hormone as mammalian milk. Sets up L5.'
+        "Crop: esophageal storage pouch",
+        "Proventriculus: glandular stomach",
+        "Gizzard (ventriculus): muscular; grit",
+        "Crocodylians: two-chambered stomach, muscular fundic sac (Shaker & Ibrahium 2021)",
+        "Crop milk (pigeons, both parents): crop lining, under prolactin (same hormone as mammalian lactation)"
       ]
     }),
 
@@ -364,7 +442,11 @@ Aves
         I('ph_Steatornis.jpg', '_Steatornis caripensis_ · Aitor · iNaturalist · CC BY', { label: 'oilbird', at: 3 })
       ],
       foot: [{ text: 'where the trachea splits' }, { text: 'two notes at once', at: 1 }, { text: 'songbirds: many syrinx muscles', m: 'hb', at: 2 }, { text: 'echolocation: oilbird · swiftlets', at: 3 }],
-      notes: ['Paired sound sources. Suboscines have few intrinsic syringeal muscles.', '⚠ The oilbird is *not* the only echolocating bird: swiftlets (_Aerodramus_) click in caves too.']
+      notes: [
+        "Syrinx: at the tracheal bifurcation; paired sound sources",
+        "Oscines: many intrinsic syringeal muscles; suboscines: few",
+        "Echolocation: oilbird (_Steatornis_) and swiftlets (_Aerodramus_)"
+      ]
     }),
 
     K.plate('brain', 'Brain', {
@@ -376,10 +458,13 @@ Aves
       ],
       foot: [{ text: 'pallium = our cortex' }, { text: 'a "prefrontal" region of its own', at: 1 }, { text: 'nuclei, not layers', at: 2 }, { text: 'more neurons per gram', at: 3 }],
       notes: [
-        '⚠ The 440 framing said bird intelligence routes "through the thalamus, not the cerebrum". The integrative work is in the pallium, especially the nidopallium caudolaterale (functionally like prefrontal cortex).',
-        'Corvid and parrot forebrains pack more neurons per gram than primate cortex (Olkowicz et al. 2016, _PNAS_). The "bird brain" error came from looking for layers.',
-        'Corvids: hook-bending New Caledonian crows (also in the wild); traffic-light nut-cracking in Japanese crows (anecdotal).',
-        '⚠ Cache-protection deception experiments are on western scrub-jays (Emery & Clayton), not crows.'
+        "Avian pallium = mammalian cortex (homologous territory); nuclear organization, not layers",
+        "Nidopallium caudolaterale: functional analog of prefrontal cortex",
+        "Corvid and parrot forebrains: more neurons per gram than primate cortex (Olkowicz et al. 2016, _PNAS_)",
+        "440 framing \"through the thalamus, not the cerebrum\": incorrect",
+        "New Caledonian crows: hook-tool manufacture (lab and wild)",
+        "Japanese crows at traffic lights cracking nuts: anecdotal",
+        "Cache-protection experiments: western scrub-jays (Emery & Clayton)"
       ]
     }),
 
@@ -392,12 +477,15 @@ Aves
       ],
       foot: [{ text: 'left ovary only' }, { text: 'phallus: palaeognaths · ducks · a few others', at: 1 }, { text: 'chickens start one, then lose it', at: 2 }, { text: 'kiwi egg ~20% of mass', at: 3 }],
       notes: [
-        'The right ovary and oviduct regress in development.',
-        'Most birds have no phallus ("cloacal kiss"). Present, lymph-inflated, in palaeognaths, Anseriformes, some galliforms (cracids).',
-        'In chickens the phallus starts to form and is removed by programmed cell death (_Bmp4_); turn that off and one grows back (Herrera et al. 2013).',
-        'Duck genital arms race: counter-spiralling vaginae with blind pouches.',
-        'Callback: the moa, _Tbx5_, the chicken phallus: loss by a downstream "off" switch with the upstream program intact.',
-        'Altricial vs. precocial. Grebes carry chicks in a feather "pouch".'
+        "Right ovary and oviduct regress; left only",
+        "Phallus: absent in most birds (cloacal contact)",
+        [
+          "Present, lymphatic erection: palaeognaths, Anseriformes, some galliforms (cracids)",
+          "Chickens: phallus forms then regresses by _Bmp4_-mediated cell death; blocking it restores growth (Herrera et al. 2013)"
+        ],
+        "Ducks: counter-spiralling vaginae with blind pouches",
+        "Kiwi egg: ~20% of female body mass",
+        "Altricial vs. precocial young; grebes carry chicks on the back"
       ]
     }),
 
@@ -418,16 +506,25 @@ Aves
       min: 1,
       head: { name: 'Practice tree', facts: '11 tips · 10 nodes' },
       panels: [],
-      foot: ['ostrich', 'chicken', 'loon', 'peacock', 'mallard', 'parrot', 'goose', 'pelican', 'kookaburra', 'crow', 'tyrant flycatcher'].map((text) => ({ text }))
+      foot: ['ostrich', 'chicken', 'loon', 'peacock', 'mallard', 'parrot', 'goose', 'pelican', 'kookaburra', 'crow', 'tyrant flycatcher'].map((text) => ({ text })),
+      notes: [
+        "11 tips · 10 nodes",
+        "Answer on the next slide"
+      ]
     }),
 
     K.tree('practice-a', 'Practice tree: answer', {
       min: 3, src: PRACTICE,
       steps: [{}, { hi: ['Galloanserae'] }, { hi: ['Neoaves'] }],
-      notes: ['Loon + pelican (both Phaethoquornithes, as the 2018 answer had it); kookaburra with parrots + passerines (Telluraves). Stiller et al. 2024.', 'The course tree (phylo) still leaves Neoaves open; this slide resolves it.']
+      notes: [
+        "Loon + pelican (Phaethoquornithes); kookaburra with parrots + passerines (Telluraves) (Stiller et al. 2024)",
+        "Course tree (jonsmitchell.com/phylo) leaves Neoaves unresolved"
+      ]
     }),
 
-    K.models('models', '3D models', { notes: ['Every model from the deck. Click one to turn and zoom it live (needs the network). For students afterwards; skip in class.'] }),
+    K.models('models', '3D models', { notes: [
+                                    "All 3D models in the deck, live (Sketchfab; needs the network)"
+                                  ] }),
 
     K.practiceTips({ lines: ['Order inside Neoaves: shown for context'] })
   ];

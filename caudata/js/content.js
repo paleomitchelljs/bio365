@@ -55,7 +55,9 @@ Gnathostomata
     K.cover('Caudata', {
       sub: 'Urodela · salamanders',
       pic: 'img/ph_Cryptobranchus.jpg', cap: '_Cryptobranchus alleganiensis_, the hellbender · Dominic · iNaturalist · CC BY',
-      notes: ['Salamanders were promised as the treat for after Thanksgiving (lec24).', 'Caudata (_cauda_, tail) = Urodela (_oura_ + _dēlos_, visible tail). Interchangeable.']
+      notes: [
+        "Caudata (_cauda_, tail) = Urodela (_oura_, tail + _dēlos_, visible)"
+      ]
     }),
 
     K.plate('hook', '_Homo diluvii testis_', {
@@ -67,10 +69,10 @@ Gnathostomata
       ],
       foot: [{ text: '1726: "a man drowned in the Flood"', at: 0 }, { text: 'c. 1811: Cuvier says giant salamander', at: 1 }, { text: '_Andrias_, still alive', at: 2 }],
       notes: [
-        '1726: Scheuchzer describes a skeleton from Öhningen as a man drowned in Noah\'s flood. The photo is that slab: find the skull, the spine, the forelimbs.',
-        'Cuvier (c. 1811) shows it is a giant salamander. Comparative anatomy beat the story in ~85 years.',
-        'Same genus alive today in China and Japan. The fossil is Miocene European: the family once spanned Laurasia (comes back with the disjunct distribution).',
-        'The living _Andrias_ in the photo is the Japanese giant salamander, to ~1.4 m.'
+        "1726: Scheuchzer, _Homo diluvii testis_ (\"man, witness of the Flood\"); Miocene slab from Öhningen, Germany",
+        "c. 1811: Cuvier identifies it as a giant salamander",
+        "Genus _Andrias_: living in China and Japan; Miocene fossils in Europe (formerly across Laurasia)",
+        "Photo: _Andrias japonicus_ (Japanese giant salamander), to ~1.4 m"
       ]
     }),
 
@@ -78,10 +80,12 @@ Gnathostomata
       min: 2, root: 'Vertebrata', to: 'Caudata',
       steps: [{}, { hi: ['Tetrapoda'] }, { hi: ['Lissamphibia'] }, { hi: ['Batrachia'] }, { hi: ['Caudata'] }],
       notes: [
-        'Picks up from frogs (lec23–24). Caecilians (lec22) are the outgroup.',
-        'Batrachia (_batrachos_, frog) = salamanders + frogs.',
-        'Name trap: Salamandr*oidea* is the big clade; Salamandr*idae* is only the newts.',
-        '~800+ species (AmphibiaWeb; old slides said ~700). About half of world diversity is in the SE US and Appalachia.'
+        "Batrachia (_batrachos_, frog) = Caudata + Anura; Gymnophiona (caecilians) = outgroup",
+        "Salamandroidea: large clade; Salamandridae: newts only",
+        "~800+ species (AmphibiaWeb)",
+        [
+          "~half of the diversity: southeastern US and Appalachia"
+        ]
       ]
     }),
 
@@ -98,11 +102,14 @@ Gnathostomata
         { text: 'new job on land: resist twisting', m: 'hypax', at: 2 }
       ],
       notes: [
-        'Body plan = the generalized tetrapod run in reverse: sprawling limbs, lateral undulation, cold wet habitats, skin as a respiratory organ.',
-        'Epaxials on dorsal rami; hypaxials on ventral rami. Same two blocks as every vertebrate so far.',
-        'Names in the figure, for reference only (students file them by block, not by name): epaxial block = dorsalis trunci, interspinalis, intertransversarii; hypaxial block = subvertebralis + the three layers, external oblique (often two sheets), internal oblique, transversus.',
-        'The 3D axolotl shows the head (craniofacial) muscles only, segmented from microCT (GigaScience dataset, Tesarova et al. 2022): not the whole body, and not the trunk myomeres.',
-        'New land job for the hypaxials: resisting long-axis *torsion* of the trunk.'
+        "Generalized tetrapod body: sprawling limbs, lateral undulation, cutaneous respiration",
+        "Epaxials (dorsal rami): dorsalis trunci, interspinalis, intertransversarii",
+        "Hypaxials (ventral rami): subvertebralis + three sheets",
+        [
+          "External oblique (often two sheets), internal oblique, transversus"
+        ],
+        "Hypaxials on land: resist long-axis torsion of the trunk",
+        "3D model: axolotl craniofacial muscles from microCT (Tesarova et al. 2022, GigaScience); head only"
       ]
     }),
 
@@ -115,9 +122,9 @@ Gnathostomata
       ],
       legend: SHORTEN,
       notes: [
-        'In water the bend travels head to tail and grows toward the tail.',
-        'On land: a standing wave. The spine bends side to side but hips and shoulders stay put.',
-        'Embodied prompt: on all fours, elbows out, walk a standing wave.'
+        "Water: traveling wave, head to tail, amplitude increasing toward the tail",
+        "Land: standing wave; lateral flexion of the trunk with girdles as nodes",
+        "Standing-wave lateral flexion: also in early tetrapods and lizards; reduced in mammals and birds; absent in turtles"
       ]
     }),
 
@@ -126,11 +133,20 @@ Gnathostomata
       steps: [{}, { hi: ['Cryptobranchoidea'] }, { hi: ['Salamandroidea'] }],
       marks: [{ on: 'Cryptobranchoidea', text: 'external fertilization', at: 1 }, { on: 'Salamandroidea', text: 'spermatophore', at: 2 }],
       notes: [
-        'The big thing is which families sit in Salamandroidea. The order inside it is shown for context; nobody needs to memorize it.',
-        'Topology: Hime et al. 2021 (Syst. Biol. 70:49), 220 nuclear loci: Cryptobranchoidea first, then sirens sister to Salamandroidea. Inside Salamandroidea, newts + (mole + Pacific giant salamanders) vs. proteids + (torrent salamanders + (amphiumas + plethodontids)). Same as Pyron & Wiens 2011.',
-        '⚠ Past lectures said all Caudata fertilize internally, and described hynobiids passing spermatophores. Only *Salamandroidea* use spermatophores. Cryptobranchoids fertilize externally (hellbender males guard a nest cavity).',
-        'Siren fertilization is poorly known; no spermatophore found. Hedge.',
-        'Amphibian table: caecilians internal with a phallodeum; most salamanders internal, no intromittent organ; cryptobranchoids external; frogs external except _Ascaphus_.'
+        "Topology: Hime et al. 2021 (Syst. Biol. 70:49), 220 nuclear loci; same as Pyron & Wiens 2011",
+        [
+          "Cryptobranchoidea (Cryptobranchidae + Hynobiidae) sister to all others",
+          "Sirenidae sister to Salamandroidea",
+          "Salamandroidea: (Salamandridae + (Ambystomatidae + Dicamptodontidae)) + (Proteidae + (Rhyacotritonidae + (Amphiumidae + Plethodontidae)))"
+        ],
+        "Fertilization",
+        [
+          "Cryptobranchoidea: external (hellbender males guard a nest cavity)",
+          "Salamandroidea: internal, by spermatophore; no intromittent organ",
+          "Sirenidae: poorly known; no spermatophore found",
+          "440 notes: \"all Caudata internal\" and hynobiid spermatophores: incorrect"
+        ],
+        "Amphibian fertilization: caecilians internal (phallodeum); frogs external except _Ascaphus_"
       ]
     }),
 
@@ -145,10 +161,14 @@ Gnathostomata
       ],
       foot: [{ text: 'adults keep 1 pair of gill slits' }, { text: 'disjunct: E Asia + E North America', at: 1 }],
       notes: [
-        '_kryptos_ hidden + _branchia_ gill. _Andrias_ to ~1.8 m; now split into several species (_A. sligoi_ 2019); wild populations mostly farm-mixed.',
-        'Hellbender ("snot otter"), ~70 cm, fast cold streams of Appalachia and the Ozarks. Breathes mostly through its baggy lateral skin.',
-        'Adults lose the gills but keep one pair of gill slits (Iordansky 2001).',
-        'Disjunct: eastern Asia and eastern North America, nothing between. Paddlefish and _Alligator_ show the same pattern: a once-Laurasian group, relict at both ends.',
+        "_kryptos_ hidden + _branchia_ gill",
+        "_Andrias_: to ~1.8 m; several species (_A. sligoi_, 2019); wild populations largely farm-admixed",
+        "_Cryptobranchus alleganiensis_ (hellbender): ~70 cm; cold fast streams, Appalachia and Ozarks",
+        [
+          "Gas exchange mostly through folded lateral skin"
+        ],
+        "Adults: gills lost; one pair of gill slits retained (Iordansky 2001)",
+        "Distribution: eastern Asia + eastern North America (cf. paddlefish, _Alligator_)"
       ]
     }),
 
@@ -162,9 +182,14 @@ Gnathostomata
       ],
       foot: [{ text: 'external fertilization' }, { text: 'lungs, except _Onychodactylus_' }],
       notes: [
-        '~90 species, Asia. The 3D model is a photogrammetry scan of a live clouded salamander.',
-        '⚠ The 440 notes call Hynobiidae lungless. Most have lungs. Only _Onychodactylus_ is lungless, independently of plethodontids (Lewis & Hanken 2017).',
-        '_Salamandrella keyserlingii_ survives freezing, reportedly to −35 °C and below.',
+        "~90 species; Asia",
+        "External fertilization",
+        "Lunged except _Onychodactylus_ (lungless, convergent with plethodontids; Lewis & Hanken 2017)",
+        [
+          "440 notes: \"Hynobiidae lungless\": incorrect"
+        ],
+        "_Salamandrella keyserlingii_: freeze tolerant to about −35 °C; glycerol as cryoprotectant",
+        "3D model: photogrammetry of a live clouded salamander"
       ]
     }),
 
@@ -177,10 +202,13 @@ Gnathostomata
       ],
       foot: [{ text: 'horny beak' }, { text: '3 pairs of gill slits' }, { text: 'no hind limbs', at: 1 }],
       notes: [
-        'SE US, permanently gilled. Keratinous beak on a toothless premaxilla (Iordansky 2001).',
-        'Watch the skeleton turn: shoulder girdle and tiny forelimbs, then nothing behind but vertebrae.',
-        'Sirens and proteids also lack prefrontals, bones that normally ossify at metamorphosis (said, not on the slide).',
-        'Aestivate in a mucus cocoon when ponds dry. The photo is the reticulated siren, described only in 2018.'
+        "SE US (lesser siren to the Great Lakes and NE Mexico); permanently gilled",
+        "Keratinous beak on a toothless premaxilla (Iordansky 2001)",
+        "Three pairs of gill slits",
+        "No hind limbs, no pelvic girdle; small forelimbs",
+        "No prefrontals (also proteids): bones that ossify at metamorphosis",
+        "Aestivation in a mucus cocoon",
+        "Photo: reticulated siren (_Siren reticulata_), described 2018"
       ]
     }),
 
@@ -195,11 +223,15 @@ Gnathostomata
       ],
       foot: [{ text: 'larva → eft → adult', at: 2 }],
       notes: [
-        'Rough, dry, keratinized skin: the eft can wander far from water for years. Compare the slick plethodontid skin.',
-        'Frontosquamosal arch: a bony bridge over the orbit, thought to protect the retracted eye (Wu, Wang & Hanken 2012).',
-        '⚠ The 440 notes call it a convergent "temporal fenestra". Call it the frontosquamosal arch. Newts still lack a jugal.',
-        'Three-stage life cycle: larva → terrestrial eft → aquatic adult.',
-        '⚑ Aquatic-adult photo from the 2022 slides (web image search); source not recorded.'
+        "Keratinized, rough skin; desiccation-resistant",
+        "Life cycle: aquatic larva → terrestrial eft → aquatic adult",
+        "Frontosquamosal arch: bony bridge over the orbit (Wu, Wang & Hanken 2012)",
+        [
+          "Called a \"temporal fenestra\" in the 440 notes",
+          "Jugal absent, as in other salamanders"
+        ],
+        "_Salamandra_ (fire salamander): a salamandrid; \"newt\" in the narrow sense = pleurodelines",
+        "Aquatic-adult photo: 2022 slides; source not recorded"
       ]
     }),
 
@@ -216,9 +248,14 @@ Gnathostomata
       ],
       foot: [{ text: 'vernal pools' }, { text: 'unisexual _Ambystoma_', at: 1 }, { text: 'kleptogenesis', at: 1 }],
       notes: [
-        'Unisexual _Ambystoma_: all-female polyploids that "steal" sperm, mostly from blue-spotted and Jefferson salamanders. Lineage ~5 Myr old (Bogart et al.).',
-        '⚠ Drop the 440 "natural de-extinction" framing; present it as genome-stealing.',
-        'The tiger in the photo is the barred tiger salamander, _A. mavortium_, the western split from _A. tigrinum_. Wild axolotls are dark; the pink ones are a lab line.'
+        "Ambystomatidae: North America; mole salamanders; fossorial adults",
+        "Breed in vernal pools; early breeding vs. freezing risk; late breeding vs. predation by earlier larvae and odonates",
+        "Unisexual _Ambystoma_: all-female polyploid lineage, ~5 Myr (Bogart et al.)",
+        [
+          "Kleptogenesis: incorporate sperm genomes, mainly from blue-spotted and Jefferson salamanders"
+        ],
+        "Photo: _A. mavortium_ (barred tiger salamander), western split from _A. tigrinum_",
+        "Axolotl: wild-type dark; pink = laboratory line"
       ]
     }),
 
@@ -227,7 +264,10 @@ Gnathostomata
       head: { name: 'Dicamptodontidae', facts: 'Pacific giant salamanders' },
       panels: [I('ph_Dicamptodon.jpg', '_D. tenebrosus_ · Tony Iwane · iNaturalist · CC BY-NC'), I('ph_Dicamptodon-stream.jpg', '_Dicamptodon_ larva · Todd Pierson')],
       foot: [{ text: 'facultative paedomorphs' }],
-      notes: ['Some species are facultatively paedomorphic. Adults to ~35 cm; they bark.']
+      notes: [
+        "_Dicamptodon_: Pacific Northwest; adults to ~35 cm; vocalize",
+        "Facultative paedomorphosis in some species"
+      ]
     }),
 
     K.plate('proteid', 'Proteidae', {
@@ -241,10 +281,12 @@ Gnathostomata
       ],
       foot: [{ text: '2 pairs of gill slits' }, { text: '3 ceratobranchials' }],
       notes: [
-        'Opisthotic stays separate from the exoccipital: a larval condition (Iordansky 2001).',
-        '_Necturus_ has a uniquely complex ceratomandibularis: the proteid autapomorphy (Bauer 1997).',
-        'Olm: depigmented cave form, eyes under the skin, predicted lifespan >100 years (Voituron et al. 2011).',
-        '⚑ Olm photo from the 2022 slides (web image search); source not recorded.'
+        "_Necturus_ (mudpuppy): eastern North America; _Proteus_ (olm): Dinaric karst caves, SE Europe",
+        "Two pairs of gill slits; three ceratobranchials",
+        "Opisthotic separate from exoccipital: larval condition (Iordansky 2001)",
+        "_Necturus_: complex ceratomandibularis, proteid autapomorphy (Bauer 1997)",
+        "Olm: depigmented, eyes under the skin; predicted lifespan >100 years (Voituron et al. 2011)",
+        "Olm photo: 2022 slides; source not recorded"
       ]
     }),
 
@@ -253,7 +295,11 @@ Gnathostomata
       head: { name: 'Rhyacotritonidae', facts: 'Pacific Northwest' },
       panels: [I('ph_Rhyacotriton.jpg', '_R. kezeri_ · corndog · iNaturalist · CC BY-NC'), I('ph_Rhyacotriton-b.jpg', '_R. variegatus_ · spencer_riffle · iNaturalist · CC BY-NC')],
       foot: [{ text: '4 species' }, { text: 'no paedomorphs' }],
-      notes: ['Four species, Pacific Northwest, no paedomorphic members. Cold seeps and splash zones.']
+      notes: [
+        "Rhyacotritonidae (torrent salamanders): 4 species; Pacific Northwest",
+        "Cold seeps and splash zones of small streams",
+        "No paedomorphic species"
+      ]
     }),
 
     K.plate('amphiuma', 'Amphiumidae', {
@@ -266,9 +312,14 @@ Gnathostomata
       ],
       foot: [{ text: 'species by toe count: 1, 2 or 3' }, { text: 'larval ceratomandibularis kept', m: 'a2', at: 2 }],
       notes: [
-        'Three species, told apart by toe count. One pair of gill slits. Females coil around their eggs.',
-        'Adult-type skull: firm temporal crest, pinnate adductors working over a parietal "pulley" (Iordansky 2001).',
-        'Keep the larval ceratomandibularis into adulthood (Bauer 1997).',
+        "Three species, SE US; to ~1.2 m",
+        [
+          "_A. pholeter_ (1 toe), _A. means_ (2 toes), _A. tridactylum_ (3 toes)"
+        ],
+        "Four tiny limbs; one pair of gill slits; no external gills",
+        "Females coil around their eggs",
+        "Adult-type skull: temporal crest; pinnate adductors over a parietal \"pulley\" (Iordansky 2001)",
+        "Larval ceratomandibularis retained in adults (Bauer 1997)"
       ]
     }),
 
@@ -282,11 +333,14 @@ Gnathostomata
         I('ph_Plethodon-eggs.jpg', '_Plethodon_ · davehuth.com', { label: 'direct development', at: 2 })
       ],
       notes: [
-        'Most species-rich family. Most are direct developers: no larva, the female guards eggs on land.',
-        'Nasolabial groove: slit from lip to nostril that wicks chemicals to the vomeronasal organ. A real family synapomorphy.',
-        '⚠ The 440 notes say cirri "contain vomeronasal organs". Cirri are fleshy downward extensions of the groove in males of some genera (_Eurycea_); they carry chemicals up to the VNO, they do not house it.',
-        'Courtship: tail-straddling walk; male slaps or scratches pheromone from the mental (chin) gland onto the female (inset in the photo).',
-        '⚑ Cirri and courtship photos from the 2022 slides (web image search); sources not recorded. Egg photo: davehuth.com, licence unknown.'
+        "Plethodontidae: most species-rich salamander family; lungless",
+        "Highest diversity: Mexico and Central America; also Appalachia, Amazonia, _Speleomantes_ (Europe), _Karsenia_ (Korea)",
+        "Most species: direct development; terrestrial eggs, often guarded by the female",
+        "Nasolabial groove: lip to nostril; delivers chemicals to the vomeronasal organ; family synapomorphy",
+        "Cirri: downward extensions of the groove in males of some genera (_Eurycea_); do not contain the vomeronasal organ (440 notes)",
+        "Courtship: tail-straddling walk; mental (chin) gland pheromone delivered to the female; single spermatophore",
+        "Biomass: Hubbard Brook salamander biomass ≈ small mammals and > breeding birds (Burton & Likens 1975)",
+        "Cirri and courtship photos: 2022 slides, sources not recorded; egg photo: davehuth.com, licence unknown"
       ]
     }),
 
@@ -306,11 +360,18 @@ Gnathostomata
       ],
       side: true,
       notes: [
-        'Batrachian skulls keep ~19 of the 41 temnospondyl dermal bones.',
-        'Never present at any stage: postfrontal, postorbital, jugal, tabular, ectopterygoid. In branchiosaurid temnospondyls these were the *last* to ossify, so truncating the sequence removes exactly them. The jugal is the one to remember (ID character).',
-        'Fused, not lost: "salamander parietal" = parietal + postparietal; "salamander squamosal" = squamosal + supratemporal.',
-        'Palatopterygoid: a toothed larval compound bone; its front part is resorbed at metamorphosis.',
-        'Cheek opens into the orbit (gymnokrotaphy), which is why "no jugal" is the ID character. Fig 4: adductors bulge through the open cheek.'
+        "Schoch 2014: batrachian skulls keep ~19 of 41 temnospondyl dermal bones",
+        "Never present: postfrontal, postorbital, jugal, tabular, ectopterygoid",
+        [
+          "The last to ossify in branchiosaurid temnospondyls: truncated ossification sequence"
+        ],
+        "Fused, not lost",
+        [
+          "Salamander \"parietal\" = parietal + postparietal",
+          "Salamander \"squamosal\" = squamosal + supratemporal"
+        ],
+        "Palatopterygoid: toothed larval compound bone; anterior part resorbed at metamorphosis",
+        "Gymnokrotaphy: cheek open into the orbit; adductors bulge through (Fig. 4)"
       ]
     }),
 
@@ -323,10 +384,12 @@ Gnathostomata
       ],
       foot: [{ text: 'no jugal' }, { text: 'open cheek' }, { text: '2 occipital condyles', at: 1 }, { text: 'pedicellate teeth', at: 2 }, { text: 'vomerine teeth', at: 2 }, { text: 'big hyobranchials', at: 3 }],
       notes: [
-        'Spotted salamander skull, in side view as it turns: no bar under the orbit, the cheek opens straight into it.',
-        'Two occipital condyles: lissamphibians and mammals.',
-        'Pedicellate teeth on upper *and* lower jaws (unlike most frogs).',
-        'Huge hyobranchials in gilled forms.'
+        "No jugal; cheek open into the orbit",
+        "Two occipital condyles (also mammals)",
+        "Pedicellate teeth on upper and lower jaws (most frogs: upper only)",
+        "Vomerine teeth",
+        "Large hyobranchial skeleton in gilled forms",
+        "3D model: spotted salamander (_Ambystoma maculatum_) skull"
       ]
     }),
 
@@ -336,7 +399,11 @@ Gnathostomata
       panels: [I('Clemen2009_Fig1_Eurycea-rathbuni-skull.jpg', 'Clemen, Sever & Greven 2009')],
       foot: [{ text: 'no maxillae' }, { text: '47–49 premaxillary teeth' }, { text: '~85 dentary teeth' }],
       side: true,
-      notes: ['Broad flat duck-bill skull. Teeth in a single row each.', 'The pedicel "dividing zone" barely forms, so the teeth never become fully pedicellate.']
+      notes: [
+        "_Eurycea rathbuni_ (Texas blind salamander): broad, flat skull",
+        "No maxillae; 47–49 premaxillary teeth; ~85 dentary teeth; single rows",
+        "Pedicel dividing zone barely forms: teeth not fully pedicellate"
+      ]
     }),
 
     /* ------------------------------------------------------------ jaws */
@@ -352,9 +419,11 @@ Gnathostomata
       foot: [{ text: 'adductor mandibulae: closes', m: 'a1' }, { text: 'depressor mandibulae: opens', m: 'a2', at: 1 }, { text: 'ceratomandibularis: opens too', m: 'a2', at: 2 }],
       legend: SHORTEN,
       notes: [
-        'Depressor inserts behind the jaw joint, so it opens; the adductor inserts in front, so it closes. Same rule in every jawed vertebrate.',
-        'Colour = block: arch 1 (V₃) closes, arch 2 (VII) opens. DM and CM both on the ramus jugularis of VII (Bauer 1997).',
-        'Larval DM stays one muscle in most adults; divided into anterior and posterior parts in bolitoglossine plethodontids and _Amphiuma_.'
+        "Adductor mandibulae (arch 1, CN V3): inserts in front of the jaw joint; closes",
+        "Depressor mandibulae (arch 2, CN VII): inserts on the retroarticular process behind the joint; opens",
+        "Ceratomandibularis (arch 2, CN VII): ceratohyal → mandible; opens; larvae and paedomorphs",
+        "DM and CM: ramus jugularis of VII (Bauer 1997)",
+        "DM single in most adults; anterior + posterior parts in bolitoglossine plethodontids and _Amphiuma_"
       ]
     }),
 
@@ -368,10 +437,15 @@ Gnathostomata
       ],
       foot: [{ text: 'stalked occipital condyles', at: 3 }],
       notes: [
-        'Dusky salamanders: stream-side plethodontids that wedge under rocks. Note the thick neck.',
-        'QP is a splinter of the interhyoideus, so a VII muscle. It pulls the back of the skull down toward the pectoral girdle.',
-        'AM ligament runs from the atlas through a trochlea on the otic–parietal region to the lower jaw. Flex the head, the ligament goes taut and drags the mandible shut.',
-        'Stalked condyles shorten the out-lever as the head flexes. Fig 4 is the slide: raised → resting → flexed, levers drawn.'
+        "_Desmognathus_ (dusky salamanders): stream-side plethodontids; wedge under rocks; thick neck",
+        "Opens the mouth by raising the skull",
+        "Quadratopectoralis (QP): derived from the interhyoideus (CN VII); quadrate → pectoral girdle",
+        "Atlanto-mandibular ligament: atlas → trochlea on the otic–parietal region → lower jaw",
+        [
+          "Head flexion tightens the ligament and closes the jaw"
+        ],
+        "Stalked occipital condyles: shorten the out-lever as the head flexes",
+        "Deban & Richardson 2017, Fig. 4: raised, resting and flexed head positions"
       ]
     }),
 
@@ -385,10 +459,11 @@ Gnathostomata
       foot: [{ text: 'quadratopectoralis: 73–85% of the bite', m: 'a2', at: 1 }, { text: 'bite ~13× a same-size _Pseudotriton_', at: 2 }, { text: 'caecilians close the jaw the same way', m: 'a2', at: 3 }],
       legend: SHORTEN,
       notes: [
-        'QP gives 73% of bite moment at rest, 85% with the head flexed. The indirect route gives 5× the force of all three jaw levators combined.',
-        '_D. quadramaculatus_ bites 8.2 N mean (max 14.3 N), ~13× a same-sized _Pseudotriton_. Lizard-class: a similar _Anolis_ bites ~11 N.',
-        'Why: they wedge under rocks and burrow, so bulky dorsal adductors would widen the head.',
-        'Callback to lec22: caecilians close the jaw with the interhyoideus posterior on the retroarticular process. Deban & Richardson: homologous to the QP. Two burrowing lineages recruited the same second-arch muscle.'
+        "QP: 73% of bite moment at rest, 85% with head flexed",
+        "Indirect route: ~5× the force of the three jaw levators combined",
+        "_D. quadramaculatus_: mean 8.2 N, max 14.3 N; ~13× a same-sized _Pseudotriton_; comparable _Anolis_ ~11 N",
+        "Context: burrowing and wedging favor a narrow head without bulky dorsal adductors",
+        "Caecilians: interhyoideus posterior on the retroarticular process closes the jaw; homologous to QP (Deban & Richardson)"
       ]
     }),
 
@@ -400,8 +475,12 @@ Gnathostomata
         I('Iordansky2001_Fig2_Amphiuma-jaw-muscles.jpg', 'Iordansky 2001', { label: '_Amphiuma_', at: 1 })
       ],
       notes: [
-        'Paedomorphic jaws are not just big larval jaws. Simple axolotl adductors vs. complex pinnate _Amphiuma_ adductors.',
-        'Neoteny (a physiological block on the thyroid signal) ≠ evolved paedomorphosis.'
+        "Iordansky 2001: paedomorphic jaws ≠ enlarged larval jaws",
+        [
+          "Axolotl: simple adductors",
+          "_Amphiuma_: complex pinnate adductors"
+        ],
+        "Neoteny: thyroid signal blocked physiologically; evolved paedomorphosis: fixed in the lineage"
       ]
     }),
 
@@ -410,9 +489,15 @@ Gnathostomata
       head: ['', 'larval', 'adult', 'specialized'],
       rows: [['_Siren_', '18', '8', '9'], ['_Amphiuma_', '6', '21', '9'], ['_Andrias_', '3', '23', '3'], ['axolotl', '12', '10', '*0*']],
       notes: [
-        'Iordansky\'s character tallies. _Andrias_ appears as _Megalobatrachus_ in the paper.',
-        'The axolotl is the only one with no specialized characters.',
-        'Hyobranchial skeleton stays larval in all perennibranchiates. Ceratobranchials: 4 in _Siren_, cryptobranchids, _Amphiuma_, axolotl; 3 in proteids; 1–2 in metamorphosed salamanders.'
+        "Iordansky 2001 character tallies (_Andrias_ listed as _Megalobatrachus_)",
+        "Axolotl: no specialized characters",
+        "Hyobranchial skeleton larval in all perennibranchiates",
+        "Ceratobranchials",
+        [
+          "4: _Siren_, cryptobranchids, _Amphiuma_, axolotl",
+          "3: proteids",
+          "1–2: metamorphosed salamanders"
+        ]
       ]
     }),
 
@@ -426,8 +511,10 @@ Gnathostomata
       foot: [{ text: 'ossified basibranchial' }, { text: 'ossified ceratobranchial 2' }, { text: 'bowed epibranchial', at: 1 }],
       side: true,
       notes: [
-        'Chinese stout newts. Basibranchial and second ceratobranchial fully ossified; cartilage in terrestrial salamanders.',
-        'A strongly bowed epibranchial wraps the neck and is pulled down and forward to expand the mouth. X-ray: ceratobranchials in yellow.'
+        "_Pachytriton_ (Chinese stout newts): aquatic suction feeders",
+        "Ossified basibranchial and ceratobranchial 2 (cartilaginous in terrestrial salamanders)",
+        "Bowed epibranchial wraps the neck; pulled anteroventrally to expand the buccal cavity",
+        "X-ray: ceratobranchials in yellow"
       ]
     }),
 
@@ -441,12 +528,18 @@ Gnathostomata
       ],
       foot: [{ text: 'rectus cervicis: reels it back', m: 'hb', at: 2 }],
       notes: [
-        'Subarcualis rectus (third arch, IX) spirals around the epibranchials and squeezes them forward like a watermelon seed.',
-        'Power comes from elastic recoil of collagen in the muscle sheath; peak power well beyond muscle alone (_Hydromantes_, _Bolitoglossa_; Deban et al. 2007).',
-        '⚠ Not "fastest vertebrate movement". Say "among the most powerful (power per unit mass) movements measured in vertebrates".',
-        'Bolitoglossine feet: progenesis leaves fully webbed pad-like feet, useful on wet leaves.',
-        'Video in the 2022 notes: youtube.com/watch?v=Fu8zrLCxiH8.',
-        '⚑ The 0–6 ms figure and the _Hydromantes_ photo are from the 2022 slides (web image search); sources not recorded. The figure looks like Deban et al.: check before citing.'
+        "Bolitoglossines (_Bolitoglossa_, _Hydromantes_): projectile tongues",
+        "Subarcualis rectus (arch 3, CN IX): spirals around the epibranchials; squeezes them forward",
+        [
+          "Homolog: stylopharyngeus"
+        ],
+        "Elastic recoil of collagen in the muscle sheath; power output exceeds muscle alone (Deban et al. 2007)",
+        "Rectus cervicis: retracts the tongue",
+        "Among the most powerful movements (power per unit mass) measured in vertebrates; not the fastest",
+        "Progenesis: fully webbed, pad-like feet",
+        "_Bolitoglossa_: \"mushroom tongue\"",
+        "Video: youtube.com/watch?v=Fu8zrLCxiH8",
+        "0–6 ms figure and _Hydromantes_ photo: 2022 slides; sources not recorded (figure resembles Deban et al.)"
       ]
     }),
 
@@ -459,11 +552,17 @@ Gnathostomata
       ],
       foot: [{ text: 'no AS2: plethodontids · _Onychodactylus_', at: 2 }, { text: 'no pulmonary vein', at: 3 }],
       notes: [
-        'Lungless salamanders breathe through skin plus buccopharyngeal pumping over the vascular mouth lining. Gilled forms hang gills off enlarged hyobranchials.',
-        'Lunged: AS1 at ~45° to the sagittal plane; AS2 dorsoventral, the dorsal wall of the left atrium. Ancestral (cryptobranchids, hynobiids): both.',
-        'Plethodontids never form AS2 at any stage: non-appearance, not regression. _Onychodactylus_, lungless independently, also lacks AS2. Two convergent losses.',
-        'No pulmonary vein, no spiral valve in plethodontids. In mammals part of the septum (dorsal mesenchymal protrusion) is induced by the pulmonary vein. Lose the lung, lose the signal, lose the septum.',
-        'Human parallel: atrial septal defects (Holt–Oram, _TBX5_). "Folding, not adding."'
+        "Lungless salamanders: cutaneous + buccopharyngeal gas exchange",
+        "Atrial septa (Lewis & Hanken 2017)",
+        [
+          "AS1: ~45° to the sagittal plane",
+          "AS2: dorsoventral; dorsal wall of the left atrium",
+          "Cryptobranchids, hynobiids: both"
+        ],
+        "Plethodontids: AS2 never forms; _Onychodactylus_ (lungless) also lacks AS2: two convergent losses",
+        "Plethodontids: no pulmonary vein, no spiral valve",
+        "Mammals: part of the atrial septum (dorsal mesenchymal protrusion) induced by the pulmonary vein",
+        "Human atrial septal defects: Holt–Oram syndrome (_TBX5_)"
       ]
     }),
 
@@ -474,8 +573,10 @@ Gnathostomata
       foot: [{ text: 'cucullaris → trapezius', m: 'a3' }, { text: 'from beside somites 1–3', at: 1 }],
       side: true,
       notes: [
-        'GFP grafts in the axolotl: the cucullaris (→ trapezius and sternocleidomastoid in us, XI) and the posterior gill levators come from unsegmented cranial mesoderm next to somites 1–3.',
-        'Somite 3 is the posterior limit of head mesoderm. Axolotl vs. chicken schematic.'
+        "Sefton et al. 2016: GFP grafts, axolotl",
+        "Cucullaris (→ trapezius, sternocleidomastoid; CN XI) and posterior gill levators: from unsegmented cranial mesoderm beside somites 1–3",
+        "Somite 3: posterior limit of head mesoderm",
+        "Axolotl vs. chicken schematic"
       ]
     }),
 
@@ -488,9 +589,9 @@ Gnathostomata
         ['3rd arch', 'IX', 'subarcualis rectus']
       ],
       notes: [
-        'V₁, V₂, V₃: only V₃ is motor.',
-        'VII branches: ophthalmicus and buccalis (lateral line); palatinus; hyomandibularis → mandibularis internus (= chorda tympani) + jugularis (motor).',
-        'The facial-nerve paradox: the sphincter colli is only a throat sheet here. In mammals it spreads forward to become the muscles of facial expression. Set it up now; it pays off in L5.'
+        "CN V: V1, V2 sensory; V3 sensory + motor",
+        "CN VII branches: ophthalmicus and buccalis (lateral line); palatinus; hyomandibularis → mandibularis internus (= chorda tympani) + jugularis (motor)",
+        "Sphincter colli (VII): throat sheet in salamanders; mammalian muscles of facial expression"
       ]
     }),
 
@@ -503,8 +604,10 @@ Gnathostomata
       ],
       foot: [{ text: 'tiny cerebellum (~0.15 mm³)' }, { text: 'myelin only at the back', at: 1 }, { text: 'huge genome: ~10× ours', at: 2 }],
       notes: [
-        'MRI atlas. Myelin only in medulla, cerebellum, tectum; none in olfactory bulb or telencephalon.',
-        'Small brain regions track enormous genomes: axolotl ~32 Gb, ~10× ours. Big genomes make big, slow cells. (Genome figure is an addition: check.)'
+        "Lazcano et al. 2021: axolotl MRI atlas",
+        "Cerebellum ~0.15 mm³",
+        "Myelin: medulla, cerebellum, tectum; none in olfactory bulb or telencephalon",
+        "Axolotl genome ~32 Gb (~10× human); large, slow cells (unverified link to small brain regions)"
       ]
     }),
 
@@ -520,9 +623,11 @@ Gnathostomata
         I('fig_TTX-matching.jpg', 'Hanifin, Brodie & Brodie 2008', { label: 'toxicity ↔ resistance', at: 2 })
       ],
       notes: [
-        'Unken reflex: the newt arches and flashes its orange belly. Warning colouration for TTX in the skin.',
-        'TTX arms race: _Taricha_ toxicity and _Thamnophis sirtalis_ resistance match across a geographic mosaic. Poisonous vs. venomous: poison you get by touching or eating it; venom it puts into you.',
-        '⚑ Garter-snake photo and graph from the 2022 slides (web image search). The graph matches Hanifin, Brodie & Brodie 2008 (PLoS Biol.): check before citing.'
+        "_Taricha_: tetrodotoxin (TTX) in the skin",
+        "Unken reflex: arched posture, orange venter (aposematic)",
+        "Arms race: _Taricha_ toxicity vs. _Thamnophis sirtalis_ resistance; geographic mosaic",
+        "Poisonous: toxin taken in by touch or ingestion; venomous: toxin delivered by a wound",
+        "Garter-snake photo and graph: 2022 slides; graph resembles Hanifin, Brodie & Brodie 2008 (PLoS Biol.)"
       ]
     }),
 
@@ -535,9 +640,12 @@ Gnathostomata
         I('fig_Pleurodeles-ribs-CT.jpg', 'Heiss et al. 2010', { label: 'ribs rotate ~65°', at: 1 })
       ],
       notes: [
-        '⚠ The ribs are *not broken*. They rotate forward up to ~65° on flexible costovertebral joints and push through weak points in the skin at the poison glands. The skin heals; the defense is repeatable (Heiss et al. 2010, J. Zool. 280:156).',
-        'Poison delivered by a wound the animal makes itself: is that venom? It\'s a fun edge case for poisonous vs. venomous.',
-        'Also _Tylototriton_ and _Echinotriton_.'
+        "_Pleurodeles waltl_ (Heiss et al. 2010, J. Zool. 280:156)",
+        "Ribs rotate forward up to ~65° on flexible costovertebral joints",
+        "Rib tips pierce the body wall at poison-gland warts; ribs not broken",
+        "Skin heals; defense repeatable",
+        "Also in _Tylototriton_ and _Echinotriton_",
+        "Toxin delivered by a self-made wound: borderline between poisonous and venomous"
       ]
     }),
 
@@ -546,9 +654,10 @@ Gnathostomata
       head: ['', 'metamorphosis'],
       rows: [['marbled salamander', 'always'], ['tiger salamander', 'conditional'], ['axolotl · mudpuppy', 'obligate paedomorph'], ['regeneration', 'limbs · eyes · spinal cord · heart']],
       notes: [
-        'T₄/T₃ is the metamorphic switch. Same gland, the thyroid, runs metamorphosis here and brown-fat burning in mammals.',
-        'The axolotl can still be induced with T₄ (Huxley, c. 1920).',
-        'Schoch 2014 cites TH experiments that *add back* ossification centers in newts and frogs: bone loss and metamorphic timing are the same knob.'
+        "Thyroid hormone (T₄ → T₃): trigger of metamorphosis",
+        "Thyroid also controls brown-fat thermogenesis in mammals",
+        "Axolotl metamorphosis inducible with T₄ (Huxley, c. 1920)",
+        "TH treatment adds back ossification centers in newts and frogs (cited in Schoch 2014)"
       ]
     }),
 
@@ -560,10 +669,11 @@ Gnathostomata
         I('fig_Micromelerpeton-regeneration.jpg', '_Micromelerpeton_ · Fröbisch, Bickelmann & Witzmann 2014', { label: 'regenerated limb, ~300 Ma', at: 1 })
       ],
       notes: [
-        'Regeneration is the retained ancestral condition. Trade-off: flexibility vs. positional stability (extra limbs, digits).',
-        'Permian temnospondyl _Micromelerpeton_ shows the same regeneration abnormalities as salamanders: the ability predates crown salamanders.',
-        'Frogs lose regeneration after metamorphic climax.',
-        '⚑ Photo from the 2022 slides (web image search); source not recorded.'
+        "Limb regeneration: retained ancestral condition",
+        "Trade-off: regenerative flexibility vs. positional stability (extra limbs, digits)",
+        "_Micromelerpeton_ (Permian temnospondyl): same regeneration abnormalities",
+        "Frogs: lost after metamorphic climax",
+        "Photo: 2022 slides; source not recorded"
       ]
     }),
 
@@ -578,7 +688,10 @@ Gnathostomata
         { c: ['giant', 'skin folds', 'Appalachian or Chinese stream'], a: 'Cryptobranchidae', more: true },
         { c: ['lungless', 'Asian'], a: '_Onychodactylus_' }
       ],
-      notes: ['Lungless + Asian = _Onychodactylus_ (Hynobiidae), not a plethodontid.', 'Genera worth knowing by name: _Plethodon, Desmognathus, Ambystoma, Notophthalmus, Necturus, Siren, Cryptobranchus, Amphiuma_.']
+      notes: [
+        "Lungless + Asian = _Onychodactylus_ (Hynobiidae), not a plethodontid",
+        "Common genera: _Plethodon, Desmognathus, Ambystoma, Notophthalmus, Necturus, Siren, Cryptobranchus, Amphiuma_"
+      ]
     }),
 
     K.plate('practice', 'Practice tree', {
@@ -586,16 +699,24 @@ Gnathostomata
       head: { name: 'Practice tree', facts: '11 tips · 10 nodes' },
       panels: [],
       foot: ['tree frog', 'midwife toad', '_Ascaphus_', 'hellbender', 'siren', 'mudpuppy', 'red-backed salamander', 'newt', 'caecilian', 'lizard', 'shark'].map((text) => ({ text })),
-      notes: ['The final\'s format, level 2.']
+      notes: [
+        "11 tips · 10 nodes",
+        "Answer on the next slide"
+      ]
     }),
 
     K.tree('practice-a', 'Practice tree: answer', {
       min: 3, src: PRACTICE,
       steps: [{}, { hi: ['Batrachia'] }, { hi: ['Caudata'] }],
-      notes: ['Order inside Salamandroidea is shown for context: the mudpuppy sits closer to the red-backed salamander than either does to the newt (Hime et al. 2021).', 'Midwife toad (discoglossid) is closer to tree frogs than _Ascaphus_ is.']
+      notes: [
+        "Order inside Salamandroidea: mudpuppy closer to red-backed salamander than either is to the newt (Hime et al. 2021)",
+        "Midwife toad (Alytidae) closer to tree frogs than _Ascaphus_ is"
+      ]
     }),
 
-    K.models('models', '3D models', { notes: ['Every model from the deck. Click one to turn and zoom it live (needs the network). For students afterwards; skip in class.'] }),
+    K.models('models', '3D models', { notes: [
+                                    "All 3D models in the deck, live (Sketchfab; needs the network)"
+                                  ] }),
 
     K.practiceTips({ lines: ['Order inside Salamandroidea: shown for context'] })
   ];
