@@ -115,7 +115,7 @@ Diapsida
       mix: [3, 1, 5, 7, 0, 6, 2, 4],
       tree: { n: 'Amniota', c: [
         { n: 'Synapsida', c: [0, 1] },
-        { n: 'Reptilia', c: [2, { n: 'Diapsida', c: [
+        { c: [2, { n: 'Diapsida', c: [
           { n: 'Lepidosauria', c: [3, 4] },
           { n: 'Archelosauria', c: [5, { n: 'Archosauria', c: [6, 7] }] }
         ] }] }
@@ -1128,8 +1128,7 @@ Diapsida
       notes: [
         "Smallest clade = the most recent common ancestor of the pair",
         "turtle + pigeon = Archelosauria",
-        "lizard + turtle = Diapsida under either turtle placement",
-        "\"Reptilia\" includes birds; \"reptiles\" without birds is paraphyletic"
+        "lizard + turtle = Diapsida under either turtle placement"
       ]
     }),
 
