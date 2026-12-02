@@ -132,7 +132,7 @@ Diapsida
       ],
       foot: [{ text: 'shell goes on before laying → internal fertilization', at: 3 }],
       notes: [
-        'Build 0: embryo + yolk sac. A fish or frog egg has this much, and must sit in water or somewhere wet.',
+        'Build 0: embryo and yolk sac, which every vertebrate egg has. Fish and amphibian eggs stop there, so they must be laid in water or somewhere wet.',
         'Amnion (build 1): a fluid-filled sac around the embryo. The embryo carries its own pond. It names the clade.',
         'Allantois (build 2): grows out of the hindgut; stores nitrogen waste (uric acid in most reptiles and birds) and, fused with the chorion, does the gas exchange.',
         'Chorion (build 3): the outermost membrane, under the shell; gas exchange. In therians the chorion + allantois become the placenta (lecture 5).',

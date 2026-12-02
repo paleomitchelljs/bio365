@@ -4,7 +4,7 @@
 usage: python3 tools/draw_amniote_egg.py      writes diapsida/img/amniote-egg-*.svg
 
 One schematic egg, cut open, in four states that the slide steps through: the embryo
-and its yolk sac (all a frog's egg has), then the amnion, the allantois and the chorion,
+and its yolk sac (shared with fish and amphibian eggs), then the amnion, the allantois and the chorion,
 each added in red as it is named and grey once it has been named. Words are the
 membrane's name and its job in two or three words; the rest is said.
 """
@@ -18,10 +18,10 @@ YOLK, YOLK_EDGE, EMB, EMB_EDGE = '#f6d36b', '#a8861f', '#e9b9a4', '#9a5a44'
 AMN, ALL, CHOR = '#cfe3f5', '#f6d9b8', 'none'
 
 ORDER = ['yolk', 'amnion', 'allantois', 'chorion']
-TITLES = {'yolk': 'Embryo + yolk sac: a frog egg has this much',
-          'amnion': 'Amnion: a pond around the embryo',
-          'allantois': 'Allantois: stores waste, breathes',
-          'chorion': 'Chorion: wraps it all, under the shell'}
+TITLES = {'yolk': 'Embryo and yolk sac: shared by all vertebrate eggs',
+          'amnion': 'Amnion: a fluid-filled sac around the embryo',
+          'allantois': 'Allantois: waste storage and gas exchange',
+          'chorion': 'Chorion: the outermost membrane, under the shell'}
 
 
 def label(x, y, tx, ty, name, job, state, anchor='start'):
@@ -70,7 +70,7 @@ def draw(k):
     o.append(label(cx + 30, cy - 20, 270, 330, 'embryo', '', 'old', 'end'))
     o.append(label(cx - 100, cy + 140, 270, 560, 'yolk sac', 'food', 'new' if k == 'yolk' else 'old', 'end'))
     if st('amnion'):
-        o.append(label(cx + 110, cy - 130, 960, 150, 'amnion', 'a pond for the embryo', st('amnion'), 'start'))
+        o.append(label(cx + 110, cy - 130, 960, 150, 'amnion', 'fluid around the embryo', st('amnion'), 'start'))
     if st('allantois'):
         o.append(label(cx + 230, cy + 80, 960, 470, 'allantois', 'waste · gas exchange', st('allantois'), 'start'))
     if st('chorion'):
