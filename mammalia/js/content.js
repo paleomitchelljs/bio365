@@ -628,7 +628,7 @@ Gnathostomata
     }),
 
     /* ------------------------------------------------------------ review */
-    K.clues('giveaway', 'What gives it away', {
+    K.clues('giveaway', 'Key traits for identification', {
       min: 4, px: 23,
       rows: [
         { c: ['single dentary', '3 ossicles', '2 occipital condyles', 'diaphragm', 'no RBC nuclei'], a: 'Mammalia' },

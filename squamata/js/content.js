@@ -612,7 +612,7 @@ Squamata
     }),
 
     /* ------------------------------------------------------------ review */
-    K.clues('giveaway', 'What gives it away', {
+    K.clues('giveaway', 'Key traits for identification', {
       min: 4, px: 23,
       rows: [
         { c: ['diapsid', 'no lower temporal bar', 'streptostylic quadrate', 'hemipenes'], a: 'Squamata' },

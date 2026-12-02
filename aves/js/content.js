@@ -490,7 +490,7 @@ Aves
     }),
 
     /* ------------------------------------------------------------ review */
-    K.clues('giveaway', 'What gives it away', {
+    K.clues('giveaway', 'Key traits for identification', {
       min: 4,
       rows: [
         { c: ['archosaur', 'toothless beak', 'furcula', 'carpometacarpus', 'pygostyle'], a: 'Aves' },

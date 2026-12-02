@@ -678,7 +678,7 @@ Gnathostomata
     }),
 
     /* ------------------------------------------------------------ review */
-    K.clues('giveaway', 'What gives it away', {
+    K.clues('giveaway', 'Key traits for identification', {
       min: 4,
       rows: [
         { c: ['no jugal', '2 occipital condyles', 'pedicellate teeth, both jaws', 'tail'], a: 'Caudata' },

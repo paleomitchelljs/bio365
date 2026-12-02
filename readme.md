@@ -44,7 +44,7 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
 - **No paper citations in slide headers**; figure captions keep their credits. No subtitles.
 - **No test framing.** Nothing says "on a test", "exam", or "not tested"; say what the fact is useful for
   (telling a skull, a fossil or a roadkill apart; comparing how two animals solve the same problem).
-  The clue slides are "What gives it away"; what is shown only for context says so.
+  The clue slides are "Key traits for identification"; what is shown only for context says so.
 
 ## How it is built
 
@@ -56,7 +56,7 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
     synapomorphies on stems. Plates can carry a small wordless tree in the header.
   - `coursetree.js`: the course tree, copied from `phylo/docs/js/course.js`. Re-copy
     with `python3 tools/sync_course_tree.py` when that changes.
-  - `parts/extra.js`: cover, "What gives it away" clue tables, term grids.
+  - `parts/extra.js`: cover, "Key traits for identification" clue tables, term grids.
   - `kit.js`: the builders each `content.js` uses.
 - `<deck>/js/content.js`: every word on the slides and in the notes. Edit here.
 - `<deck>/img/`, `<deck>/js/dims.js`: written by `python3 tools/assets.py`, which copies

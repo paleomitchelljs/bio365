@@ -1056,7 +1056,7 @@ Diapsida
       ]
     }),
 
-    K.clues('giveaway', 'What gives it away', {
+    K.clues('giveaway', 'Key traits for identification', {
       min: 2.5,
       rows: [
         { c: ['Amniote embryo sacs', 'Keratin in skin (+ claws)', 'Ribs used to breathe'], a: 'Amniota' },

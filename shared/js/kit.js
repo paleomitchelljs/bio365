@@ -118,7 +118,7 @@
     return seg(id, title, def, range(n), [Object.assign({ kind: 'tree', box: def.box || (def.heading ? [60, 120, 1480, 740] : [60, 40, 1480, 810]) }, def)]);
   };
 
-  /* "What gives it away": rows [{c: [clues], a: answer, more}]; one answer per build. */
+  /* "Key traits for identification": rows [{c: [clues], a: answer, more}]; one answer per build. */
   K.clues = (id, title, def) => seg(id, title, Object.assign({ heading: title, min: 4 }, def), range(def.rows.length + 1),
     [{ kind: 'clues', box: def.box || BODY, rows: def.rows, px: def.px }]);
 
