@@ -1,7 +1,7 @@
 /* Lecture 2 of 5: Amniota, then Testudines, Crocodylia, Sphenodon. One class (~50 min) at level 1.
  * From lectures/outlines/L2_Turtles_Crocodylians_Sphenodon.md, the BIO 440 turtle, Sphenodon/croc and
- * Permian-amniote lectures, the 2018–2022 exams, the 2026 pretest, and the lec25 (Caudata) delivery.
- * Level 1 is what the exams ask: the egg membranes and other amniote traits, what temporal fenestrae
+ * Permian-amniote lectures, the 2018–2022 exams and 2026 pretest (as a guide to the core ideas), and lec25.
+ * Level 1 is the core: the egg membranes and other amniote traits, what temporal fenestrae
  * are for and who has them, the shell and where it came from, breathing in a box and with a liver,
  * the crocodylian heart, Sphenodon's skull and teeth, smallest-clade pairs, and the tree.
  * Level 2 keeps the rest.
@@ -82,7 +82,7 @@ Diapsida
       notes: [
         'One class. Level 1 is ~50 min; level 2 (L) adds extras, and then the clock spills into a second day.',
         'Rough plan: amniotes ~13 min, turtles ~15, crocodylians ~11, _Sphenodon_ ~6, pairs/clues/tree ~6.',
-        'Caudata ran out at the tongues. If we\'re behind at the croc heart, say the liver piston in a sentence and go to _Sphenodon_. Don\'t skip the clues and the tree; that\'s what the test looks like.',
+        'Caudata ran out at the tongues. If we\'re behind at the croc heart, say the liver piston in a sentence and go to _Sphenodon_. Don\'t skip the give-aways and the tree at the end; that\'s where it all comes together.',
         'Three groups, each basically the last of a big Mesozoic radiation, and each one does something weird with one system: turtles the trunk, crocodylians the heart and lungs, _Sphenodon_ the skull and teeth.'
       ]
     }),
@@ -97,7 +97,7 @@ Diapsida
         'Same bones on both skulls. The tuatara has the classic diapsid skull: two holes, two bars. The snapping turtle has no holes at all.',
         'So how is a turtle a diapsid with no holes in its head? We\'ll get there.',
         'Remember the newts: a hole in the top of the skull, and I said amniotes do this a couple of different ways. Today is that.',
-        'If I give you a sea turtle skull and ask you to label ten bones (2018 exam 1), they\'re all on this figure: premaxilla, maxilla, jugal, quadratojugal, squamosal, postorbital, parietal, frontal, prefrontal, quadrate.'
+        'These are the bones you\'ll name on the turtle skulls in lab, and they\'re all on this figure: premaxilla, maxilla, jugal, quadratojugal, squamosal, postorbital, parietal, frontal, prefrontal, quadrate.'
       ]
     }),
 
@@ -121,8 +121,8 @@ Diapsida
       notes: [
         'Two groups of amniotes make it to today. Synapsida: that\'s mammals, us, plus a bunch of fossil things like _Dimetrodon_. _Dimetrodon_ is not a dinosaur; it\'s closer to you than to any dinosaur. Diapsida: basically everything else, birds included. Mammals get their own day.',
         'Build 3: today we\'re going to do three of them, kind of one from each part of the tree. Squamates and birds get their own lectures.',
-        'Turtles sister to archosaurs: that\'s got the most evidence. A bunch of people still put them with the lepidosaurs, and I\'ve accepted that on past tests. I don\'t care which one you use.',
-        'The smallest-clade question shows up every year. Kangaroo + crocodile: Amniota. Crocodile + _Dimetrodon_: Amniota. _Sphenodon_ + eagle: Diapsida. Frog + turtle: Tetrapoda.'
+        'Turtles sister to archosaurs: that\'s got the most evidence. A bunch of people still put them with the lepidosaurs, and the data aren\'t totally settled, so either is defensible. I don\'t care which one you use.',
+        'Smallest clade is how you say how related two animals are. Kangaroo + crocodile: Amniota. Crocodile + _Dimetrodon_: Amniota. _Sphenodon_ + eagle: Diapsida. Frog + turtle: Tetrapoda.'
       ]
     }),
 
@@ -143,10 +143,9 @@ Diapsida
         'Amnion (build 1): goes around just the embryo, full of fluid. It names the group.',
         'Allantois (build 2): kind of the opposite of the yolk. The yolk gives you food; the allantois stores the waste. Uric acid, for most reptiles and birds. It also helps with gas exchange.',
         'Chorion (build 3): goes around pretty much the whole thing, yolk included, right under the shell. Helps it not dry out, and does gas exchange. In placental mammals, chorion + allantois make the placenta.',
-        'I want you to know all three, and which one is which. Amnion vs. chorion is the one people mix up on tests: amnion is just the embryo, chorion is everything.',
+        'I want you to know all three, and which one is which. Amnion vs. chorion is the one people mix up: amnion is just the embryo, chorion is everything.',
         'Build 4, the trade-off: the shell goes on before the egg is laid, so the sperm have to get there first. All amniotes have internal fertilization.',
-        'It\'s not how we got onto land; tetrapods were already on land, and plethodontids lay eggs on land with no amnion. What it buys you is decoupling your eggs from the water: lay them wherever you want.',
-        'Exam (2020 exam 2): "name one of the membranes amniotes make, and three other traits." Next slide is the three other traits.'
+        'It\'s not how we got onto land; tetrapods were already on land, and plethodontids lay eggs on land with no amnion. What it buys you is decoupling your eggs from the water: lay them wherever you want.'
       ]
     }),
 
@@ -165,8 +164,7 @@ Diapsida
         'Remember newts: they thicken up the keratin, but they don\'t have the proteins that glue it into our kind of skin. And salamandroids fertilize internally with a spermatophore. They each get part of the way there; amniotes have the whole set.',
         'Claws: keratin wrapped around the last bone of the finger. Look at a salamander or a frog: no claws. You have them; they\'re your fingernails.',
         'Ribs used to breathe: muscles swing the ribs out and that pulls air in. Frogs and salamanders push air in with the floor of the mouth. Turtles are about to break this rule, and crocs add a liver piston on top.',
-        'Kidneys: a new kidney farther back (metanephros) does the work in adults. You don\'t have to worry about the details here.',
-        'Any three of these answers the 2020 exam question.'
+        'Kidneys: a new kidney farther back (metanephros) does the work in adults. You don\'t have to worry about the details here.'
       ]
     }),
 
@@ -185,7 +183,7 @@ Diapsida
         'What are they for? The jaw closer, the adductor mandibulae (arch 1, V), bulges through the hole and anchors around the edge. Bigger muscle, stronger bite.',
         'Why there? Bone stays where the bite puts stress on it. A strong bite at the front, you keep a bar on the bottom. A strong bite at the back, you keep an arch on top. In between, nothing\'s really carrying any load, so you lose the bone and get a window. Which means the homology is in the bones around the hole, not the hole.',
         'Figure, top to bottom: closed skulls in early tetrapods. Synapsids open one low hole (d, e). Reptiles try a bunch of different things (f–l) and end up with the two-hole diapsid skull at the bottom (l). Turtles (i, k) close them back up and carve the skull away from behind instead, shaped by pulling the head into the shell.',
-        'Exam (2018 exam 4): (a) what\'s the temporal fenestra for, (b, c) two groups that evolved them independently: synapsids, diapsids (and newts, from salamanders; the horned frog one I haven\'t verified), (d) one group that lost them: turtles.',
+        'So the three questions to ask about any skull: what are the holes for (bigger jaw closers); who opened them on their own (synapsids, diapsids, and newts, from salamanders; the horned frog one I haven\'t verified); who closed them back up (turtles).',
         'Level 2 has front bite vs. back bite, if somebody asks.'
       ]
     }),
@@ -212,8 +210,7 @@ Diapsida
       notes: [
         'There aren\'t very many turtles: under 400 species, fewer than sharks. Two big centers of diversity, the southeastern US and Southeast Asia, and pretty much nothing anywhere that freezes.',
         'Side-necked turtles are southern hemisphere for the most part: South America, Africa, Australia. Chelids (that\'s the matamata), podocnemidids, pelomedusids.',
-        'Hidden-necked turtles are basically everywhere. Softshells + the pig-nosed turtle are sister to all the others; then the tortoises, box and river turtles; then snappers, mud and musk turtles, and sea turtles.',
-        'Past tests: "river turtle", "box turtle", "sea turtle".'
+        'Hidden-necked turtles are basically everywhere. Softshells + the pig-nosed turtle are sister to all the others; then the tortoises, box and river turtles; then snappers, mud and musk turtles, and sea turtles.'
       ]
     }),
 
@@ -235,7 +232,7 @@ Diapsida
         'Osteoderms: osteo is bone, derm is skin, so bones in the skin. That\'s not the weird part. We\'ve been building bone in our skin forever, and osteoderms evolve over and over: crocs, armadillos, ankylosaurs. The weird part is what turtles do with them.',
         'They fuse the ribs to the vertebrae (frogs do that, not that weird). The ribs broaden out until each one touches the next, and they fuse rib to rib. Then they fuse the skin bone onto the ribs. That\'s the carapace.',
         '⚠ The 440 notes say "fused to the spinal cord". It\'s fused to the vertebrae.',
-        'Plastron, the bottom: the belly ribs, the gastralia, fused together and to the carapace, plus the clavicles and the interclavicle. So the bottom of the shell has part of the shoulder girdle in it. (2020 exam 2: four pectoral girdle bones in diapsids: clavicle, interclavicle, scapula, coracoid.)',
+        'Plastron, the bottom: the belly ribs, the gastralia, fused together and to the carapace, plus the clavicles and the interclavicle. So the bottom of the shell has part of the shoulder girdle in it. A diapsid shoulder is clavicle, interclavicle, scapula, coracoid; a turtle has two of those in its belly.',
         'Scapula sits deep to the ribs: in the embryo the ribs grow out and over the shoulder blade. Same parts, folded differently, about as far as it goes.',
         'Remember the standing wave from salamanders: a turtle can\'t bend its trunk at all. All the walking is in the legs.'
       ]
@@ -256,7 +253,7 @@ Diapsida
         'Left to right, the trunk gets stiffer. A basal amniote. _Eunotosaurus_: nine broad, overlapping, T-shaped ribs, fewer vertebrae. _Odontochelys_: a plastron but not a full carapace, and it still has teeth. _Proganochelys_: the whole shell, no teeth. Then a snapping turtle.',
         'Right side: in a regular amniote the ribs and the belly muscles do two jobs, hold the trunk stiff and breathe. Turtles split the jobs: the shell holds you stiff, and a sling of belly muscle does the breathing.',
         '_Eunotosaurus_ has already lost its intercostals (no scars on the edges of the ribs where they\'d attach), but it already has the breathing sling. Which means belly breathing shows up something like 50 million years before the shell. Big claws, a big forelimb: it was probably digging, so the stiff trunk probably started as a digging brace, not armor.',
-        'Exam (2022 exam 2): "~250 Ma, large wide claws, a pronounced olecranon, broad flat overlapping ribs, bony plates in the skin, small teeth not in sockets, a diapsid skull but no temporal fenestrae. What is it?" An early turtle, something like _Eunotosaurus_.',
+        'This is how you\'d recognize a stem turtle in the rocks: ~250 Ma, large wide claws, a big olecranon, broad flat overlapping ribs, bony plates in the skin, small teeth not in sockets, a diapsid skull but no temporal fenestrae. Every piece of that fits an early turtle that digs.',
         'Level 2 has the _Eunotosaurus_ ribs themselves.'
       ]
     }),
@@ -288,7 +285,7 @@ Diapsida
         'In (build 2): the oblique pulls the flank skin out, and the serratus swings the shoulder girdle forward. The body cavity gets bigger, the guts drop, air comes in.',
         'Build 3: a sheet of muscle around the lung, the pulmonalis. Nobody\'s really sure what it does. You don\'t have to worry about the name.',
         'Water turtles can also breathe through the cloaca (level 2, softshells).',
-        'Exam (2018 exam 4): "compare how two vertebrates get oxygen; name a muscle, a structure and a nerve." Turtle and crocodile were both options. This slide and the croc lungs are the answer.',
+        'Worth keeping a turtle and a croc side by side: both have the amniote rib setup, and each one breathes some other way on top. For each, you can name a muscle, a structure and a nerve.',
         'Cartoon drawn for this deck (tools/draw_turtle_breathing.py). Red = working.'
       ]
     }),
@@ -342,26 +339,30 @@ Diapsida
       min: 2,
       head: { name: 'Pleurodira vs. Cryptodira', facts: 'hiding the head' },
       panels: [
-        I('D02_turtle_neck_retraction.gif', 'Schematic after Werneburg & Maier 2019'),
-        I('ph_Chelodina.jpg', '_Chelodina_ · Dominic Williams · iNaturalist · CC BY', { label: 'side-neck: tucks it sideways', at: 1 })
+        I('turtle-neck-out.svg', 'Drawn for this deck', { swap: [{ src: 'turtle-neck-crypto.svg', at: 1 }, { src: 'turtle-neck-both.svg', at: 2 }] })
       ],
       foot: [
-        { text: 'Akinetic skull, braced two ways', at: 2 },
-        { text: 'Jaw-muscle pulley on different bones', m: 'a1', at: 2 }
+        { text: 'Akinetic skull, braced two ways', at: 3 },
+        { text: 'Jaw-muscle pulley on different bones', m: 'a1', at: 3 }
       ],
       notes: [
-        'Side-necked turtles bend the neck sideways into kind of an S and tuck the head in along the side. Hidden-necked turtles pull it straight back, which gives the spine a truly atrocious angle. Bend most spines like that and you\'re paralyzed. How do they not? Nobody\'s really sure.',
+        'Build 1, hidden-necked turtles: they pull the neck straight back into a vertical S. The base of the neck bends down, the middle folds back, and the head comes back in facing forward. That gives the spine a truly atrocious angle. Bend most spines like that and you\'re paralyzed. How do they not? Nobody\'s really sure.',
+        'Build 2, side-necked turtles: the neck bends sideways into kind of a flat S and the head tucks in along the front edge of the shell, beside the arm.',
         'And think about where the head ends up: inside the rib cage, down by the heart.',
-        'Both lock the skull stiff (akinetic), but they build it two ways: hidden-necks brace the braincase with the epipterygoid, side-necks with a flange of the parietal. The pulley the jaw muscle wraps over is on a different bone too. Same job, different bone: not homologous.',
-        'Neither one is primitive. Stem turtles bent the neck sideways, but a lot less.'
+        'Build 3: both lock the skull stiff (akinetic), but they build it two ways: hidden-necks brace the braincase with the epipterygoid, side-necks with a flange of the parietal. The pulley the jaw muscle wraps over is on a different bone too. Same job, different bone: not homologous.',
+        'Neither one is primitive. Stem turtles bent the neck sideways, but a lot less.',
+        'Drawn for this deck (tools/draw_turtle_necks.py): eight neck vertebrae on one curve, so the neck keeps its length.'
       ]
     }),
 
     K.plate('neck2', 'Akinetic skulls', {
       tier: 2, min: 1.5,
       head: { name: 'Akinetic skulls on the turtle tree' },
-      panels: [I('WerneburgMaier2019_Fig2_akinesis-on-turtle-tree.jpg', 'Werneburg & Maier 2019')],
-      notes: ['The arrow: bigger quadrate and a more mobile neck, less movement in the skull.']
+      panels: [
+        I('ph_Chelodina.jpg', '_Chelodina_ · Dominic Williams · iNaturalist · CC BY', { label: 'side-neck: tucks it sideways' }),
+        I('WerneburgMaier2019_Fig2_akinesis-on-turtle-tree.jpg', 'Werneburg & Maier 2019', { at: 1 })
+      ],
+      notes: ['A snake-necked turtle, _Chelodina_, with the neck folded to the side. Then the tree: the arrow is bigger quadrate and a more mobile neck, less movement in the skull.']
     }),
 
     K.plate('matamata', 'Matamata', {
@@ -444,11 +445,11 @@ Diapsida
       ],
       notes: [
         'Living diapsids that keep the classic diapsid skull, both bars: only _Sphenodon_ and crocodylians.',
-        'If I tell you on a test there\'s a mandibular fenestra, a hole in the lower jaw, that\'s an archosaur. Same with the antorbital fenestra, the hole in front of the eye (closed over in crocs).',
+        'If you pick up a skull with a mandibular fenestra, a hole in the lower jaw, it\'s an archosaur. Same with the antorbital fenestra, the hole in front of the eye (closed over in crocs).',
         'Thecodont: socket teeth. The tooth has a root and the jaw wraps around it. Archosaurs and mammals. Crocs replace them their whole life.',
         'Hard palate: the nose runs back over a shelf of bone and opens way at the back, with a flap that closes off the throat. So they can sit with the mouth open underwater and still breathe.',
         'Osteoderms: bones in the skin, under the scutes on the back. Not fused to the skeleton, which is the difference from a turtle. Birds don\'t have them.',
-        'Pretest Q2: roadkill in the US with two temporal fenestrae, a mandibular fenestra, and osteoderms. Two holes, diapsid; mandibular fenestra, archosaur; bones in the skin, not a bird. American alligator (or the American crocodile, way down in south Florida).'
+        'Say a friend finds roadkill in the US and tells you: two temporal fenestrae, a mandibular fenestra, and osteoderms. Two holes, diapsid; mandibular fenestra, archosaur; bones in the skin, not a bird. American alligator (or the American crocodile, way down in south Florida).'
       ]
     }),
 
@@ -486,7 +487,7 @@ Diapsida
         'Turtles, _Sphenodon_ and all the squamates have three chambers, same as a frog. Archosaurs have four. But crocs are weird.',
         'They keep both aortic arches (birds keep only the right). And the left aorta comes off the *right* ventricle, the right aorta off the left. There\'s a little window between them at the base: the foramen of Panizza. No other vertebrate has it.',
         'Then little toothed knobs of tissue in the pulmonary outflow, the cog-teeth, can partly close it off. Now right-ventricle blood goes out the left aorta and skips the lungs. Useful on a dive, maybe while digesting. (The stomach-acid idea is argued about.)',
-        'So: a four-chambered heart that can act like a three-chambered one. If I tell you on a test "foramen of Panizza", that\'s a crocodylian.',
+        'So: a four-chambered heart that can act like a three-chambered one. The foramen of Panizza is only in crocodylians.',
         'Your `alligator_xsec.png` would fit here.'
       ]
     }),
@@ -669,10 +670,10 @@ Diapsida
         { c: ['lizard + turtle'], a: 'Diapsida' },
         { c: ['frog + turtle'], a: 'Tetrapoda' }
       ],
-      notes: ['All five are straight off past tests (2018 exam 2, 2020 exam 2). Turtle + pigeon would be Archelosauria. Lizard + turtle is Diapsida whichever way you put the turtles. And "reptiles" is never the answer.']
+      notes: ['Smallest clade is just the most recent common ancestor, named. Turtle + pigeon would be Archelosauria. Lizard + turtle is Diapsida whichever way you put the turtles. And "reptiles" is never the answer.']
     }),
 
-    K.clues('test', 'If I tell you on a test…', {
+    K.clues('giveaway', 'What gives it away', {
       min: 2.5,
       rows: [
         { c: ['Amniote embryo sacs', 'Keratin in skin (+ claws)', 'Ribs used to breathe'], a: 'Amniota' },
@@ -690,13 +691,13 @@ Diapsida
       head: { name: 'Practice tree', facts: '11 tips · 10 nodes' },
       panels: [],
       foot: ['box turtle', 'sea turtle', 'softshell', 'matamata', 'snapping turtle', 'alligator', 'gharial', 'Nile crocodile', 'tuatara', 'iguana', 'pigeon'].map((text) => ({ text })),
-      notes: ['Pretest Q5 had shark, tuna, salamander, turtle, human, sparrow: the turtle goes with the sparrow, not the salamander. 2018 exam 2 asked "river turtle, sea turtle". 2022 exam 2 put the alligator with an aetosaur and a sphenosuchian (crocodile-line fossils we didn\'t do this year).']
+      notes: ['Turtle goes with the birds and the crocs, not with the salamander, shell or no shell. Tuatara goes with the iguana.']
     }),
 
     K.tree('practice-a', 'Practice tree: answer', {
       min: 1.5, src: PRACTICE,
       steps: [{}, { hi: ['Testudines'] }, { hi: ['Archosauria'] }, { hi: ['Lepidosauria'] }],
-      notes: ['Turtles with the lepidosaurs, I\'ve accepted that on past tests too.']
+      notes: ['Turtles with the lepidosaurs is defensible too; the data aren\'t totally settled.']
     }),
 
     K.models('models', '3D models', { notes: ['Every model in the deck. Click one to spin it and zoom (needs the network). For you all afterwards; skip it in class.'] }),

@@ -126,7 +126,7 @@ Gnathostomata
       steps: [{}, { hi: ['Cryptobranchoidea'] }, { hi: ['Salamandroidea'] }],
       marks: [{ on: 'Cryptobranchoidea', text: 'external fertilization', at: 1 }, { on: 'Salamandroidea', text: 'spermatophore', at: 2 }],
       notes: [
-        'Know which families sit in Salamandroidea; the order inside it is shown but not tested.',
+        'The big thing is which families sit in Salamandroidea. The order inside it is shown for context; nobody needs to memorize it.',
         'Topology: Hime et al. 2021 (Syst. Biol. 70:49), 220 nuclear loci: Cryptobranchoidea first, then sirens sister to Salamandroidea. Inside Salamandroidea, newts + (mole + Pacific giant salamanders) vs. proteids + (torrent salamanders + (amphiumas + plethodontids)). Same as Pyron & Wiens 2011.',
         '⚠ Past lectures said all Caudata fertilize internally, and described hynobiids passing spermatophores. Only *Salamandroidea* use spermatophores. Cryptobranchoids fertilize externally (hellbender males guard a nest cavity).',
         'Siren fertilization is poorly known; no spermatophore found. Hedge.',
@@ -323,7 +323,6 @@ Gnathostomata
       ],
       foot: [{ text: 'no jugal' }, { text: 'open cheek' }, { text: '2 occipital condyles', at: 1 }, { text: 'pedicellate teeth', at: 2 }, { text: 'vomerine teeth', at: 2 }, { text: 'big hyobranchials', at: 3 }],
       notes: [
-        '2018 exam 4 Q19 asked caudate vs. squamate from photographs, all-or-nothing.',
         'Spotted salamander skull, in side view as it turns: no bar under the orbit, the cheek opens straight into it.',
         'Two occipital condyles: lissamphibians and mammals.',
         'Pedicellate teeth on upper *and* lower jaws (unlike most frogs).',
@@ -522,7 +521,7 @@ Gnathostomata
       ],
       notes: [
         'Unken reflex: the newt arches and flashes its orange belly. Warning colouration for TTX in the skin.',
-        'TTX arms race: _Taricha_ toxicity and _Thamnophis sirtalis_ resistance match across a geographic mosaic. Poisonous vs. venomous is the exam-worthy distinction.',
+        'TTX arms race: _Taricha_ toxicity and _Thamnophis sirtalis_ resistance match across a geographic mosaic. Poisonous vs. venomous: poison you get by touching or eating it; venom it puts into you.',
         '⚑ Garter-snake photo and graph from the 2022 slides (web image search). The graph matches Hanifin, Brodie & Brodie 2008 (PLoS Biol.): check before citing.'
       ]
     }),
@@ -537,7 +536,7 @@ Gnathostomata
       ],
       notes: [
         '⚠ The ribs are *not broken*. They rotate forward up to ~65° on flexible costovertebral joints and push through weak points in the skin at the poison glands. The skin heals; the defense is repeatable (Heiss et al. 2010, J. Zool. 280:156).',
-        'Poison delivered by a wound the animal makes: is that venom? The exam-worthy distinction.',
+        'Poison delivered by a wound the animal makes itself: is that venom? It\'s a fun edge case for poisonous vs. venomous.',
         'Also _Tylototriton_ and _Echinotriton_.'
       ]
     }),
@@ -547,7 +546,7 @@ Gnathostomata
       head: ['', 'metamorphosis'],
       rows: [['marbled salamander', 'always'], ['tiger salamander', 'conditional'], ['axolotl · mudpuppy', 'obligate paedomorph'], ['regeneration', 'limbs · eyes · spinal cord · heart']],
       notes: [
-        'T₄/T₃ is the metamorphic switch. 2022 exam 4: which organ controls amphibian metamorphosis *and* BAT burning in mammals? The thyroid.',
+        'T₄/T₃ is the metamorphic switch. Same gland, the thyroid, runs metamorphosis here and brown-fat burning in mammals.',
         'The axolotl can still be induced with T₄ (Huxley, c. 1920).',
         'Schoch 2014 cites TH experiments that *add back* ossification centers in newts and frogs: bone loss and metamorphic timing are the same knob.'
       ]
@@ -569,7 +568,7 @@ Gnathostomata
     }),
 
     /* ------------------------------------------------------------ review */
-    K.clues('test', 'If I tell you on a test…', {
+    K.clues('giveaway', 'What gives it away', {
       min: 4,
       rows: [
         { c: ['no jugal', '2 occipital condyles', 'pedicellate teeth, both jaws', 'tail'], a: 'Caudata' },
@@ -579,7 +578,7 @@ Gnathostomata
         { c: ['giant', 'skin folds', 'Appalachian or Chinese stream'], a: 'Cryptobranchidae', more: true },
         { c: ['lungless', 'Asian'], a: '_Onychodactylus_' }
       ],
-      notes: ['Lungless + Asian = _Onychodactylus_ (Hynobiidae), not a plethodontid.', '2022 exam 4: "Write any two real salamander genera. Spelling counts." _Plethodon, Desmognathus, Ambystoma, Notophthalmus, Necturus, Siren, Cryptobranchus, Amphiuma_.']
+      notes: ['Lungless + Asian = _Onychodactylus_ (Hynobiidae), not a plethodontid.', 'Genera worth knowing by name: _Plethodon, Desmognathus, Ambystoma, Notophthalmus, Necturus, Siren, Cryptobranchus, Amphiuma_.']
     }),
 
     K.plate('practice', 'Practice tree', {
@@ -593,12 +592,12 @@ Gnathostomata
     K.tree('practice-a', 'Practice tree: answer', {
       min: 3, src: PRACTICE,
       steps: [{}, { hi: ['Batrachia'] }, { hi: ['Caudata'] }],
-      notes: ['Order inside Salamandroidea is shown but not tested: the mudpuppy sits closer to the red-backed salamander than either does to the newt (Hime et al. 2021).', 'Midwife toad (discoglossid) is closer to tree frogs than _Ascaphus_ is.']
+      notes: ['Order inside Salamandroidea is shown for context: the mudpuppy sits closer to the red-backed salamander than either does to the newt (Hime et al. 2021).', 'Midwife toad (discoglossid) is closer to tree frogs than _Ascaphus_ is.']
     }),
 
     K.models('models', '3D models', { notes: ['Every model from the deck. Click one to turn and zoom it live (needs the network). For students afterwards; skip in class.'] }),
 
-    K.practiceTips({ lines: ['Order inside Salamandroidea: shown, not tested'] })
+    K.practiceTips({ lines: ['Order inside Salamandroidea: shown for context'] })
   ];
 
   window.DECK = { title: 'Caudata', session: 50, minutes: 75, segments };

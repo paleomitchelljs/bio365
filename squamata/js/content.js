@@ -73,7 +73,7 @@ Squamata
       panels: [I('ph_Podarcis.jpg', '_Podarcis siculus_ · Jakob Fahr · iNaturalist · CC BY-NC', { label: 'Italian wall lizard' })],
       foot: [{ text: '1971: 5 pairs moved' }, { text: '~36 years later', at: 1 }, { text: 'eats plants: bigger heads, harder bites', at: 2 }, { text: 'new valves in the gut', at: 3 }],
       notes: [
-        '2018 exam 4 asked about them. Five pairs put on an Adriatic islet in 1971.',
+        'Five pairs put on an Adriatic islet in 1971.',
         'Within ~36 years: bigger heads, stronger bites, and cecal valves, a new gut structure for fermenting plants, never seen in the genus (Herrel et al. 2008, _PNAS_).',
         'Squamate anatomy changes fast. That is today\'s theme.'
       ]
@@ -112,7 +112,7 @@ Squamata
         'Ask the room first: which ones are salamanders? The colors are what get people. Look at the red-headed agamas and the red newts.',
         'My read of the photos (check against your key): salamanders A, C, D, F, G, I; lizards B, E, H, J. A, a bumpy dark newt; C, green salamander (_Aneides_); D, red-bellied newt (_Taricha_); F, a red eft; G, a big stream salamander; I, a plethodontid. B, a girdled lizard; E and H, agamas; J, an iguanian.',
         'This goes back to last lecture: scales and claws are keratin, and keratin in the skin is an amniote thing. Lizards also have an ear hole. Salamanders have four fingers; lizards have five.',
-        '⚑ Photo sources not recorded (your exam-question composite; one panel has a Gary Nafis credit, one Pierson Hill).'
+        '⚑ Photo sources not recorded (your photo composite; one panel has a Gary Nafis credit, one Pierson Hill).'
       ]
     }),
 
@@ -202,7 +202,7 @@ Squamata
       foot: [{ text: 'tegu: seasonal endothermy' }, { text: 'whiptails: parthenogenesis', at: 1 }, { text: '_Dracaena_: crushing teeth', at: 2 }],
       notes: [
         'Tegus (_Salvator_) warm themselves to ~10 °C above ambient at night in the breeding season (Tattersall et al. 2016, _Sci Adv_).',
-        'Whiptails (_Aspidoscelis_): all-female hybrid species. 2018 exam 4 included a whiptail.',
+        'Whiptails (_Aspidoscelis_): all-female hybrid species.',
         'Caiman lizard (_Dracaena_): molariform crushing teeth. Your `salvator_skull.png` fits here.'
       ]
     }),
@@ -496,7 +496,7 @@ Squamata
     }),
 
     /* ------------------------------------------------------------ review */
-    K.clues('test', 'If I tell you on a test…', {
+    K.clues('giveaway', 'What gives it away', {
       min: 4, px: 23,
       rows: [
         { c: ['diapsid', 'no lower temporal bar', 'streptostylic quadrate', 'hemipenes'], a: 'Squamata' },
@@ -511,7 +511,7 @@ Squamata
 
     K.plate('practice', 'Practice tree', {
       min: 1,
-      head: { name: 'Practice tree', facts: '2018 exam 4 · 11 tips' },
+      head: { name: 'Practice tree', facts: '11 tips · 10 nodes' },
       panels: [],
       foot: ['gecko', 'tegu', 'monitor lizard', 'cobra', 'coral snake', 'rattlesnake', 'cottonmouth', 'racer', 'skink', 'amphisbaenian', 'whiptail'].map((text) => ({ text }))
     }),

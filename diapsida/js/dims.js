@@ -16,7 +16,6 @@ window.DIMS = {
   "Cook2017_Fig10_foramen-of-Panizza.jpg": [647, 653],
   "Cook2017_Fig13_three-arterial-trunks.jpg": [1331, 686],
   "Cook2017_Fig15_outflow-cartilages.jpg": [1332, 1372],
-  "D02_turtle_neck_retraction.gif": [760, 184],
   "D03_matamata_suction.gif": [760, 228],
   "D04_croc_hepatic_piston.gif": [760, 231],
   "F3_alligator_forelimb.gif": [680, 439],
@@ -54,5 +53,8 @@ window.DIMS = {
   "turtle-breathing-in.svg": [1240, 640],
   "turtle-breathing-out.svg": [1240, 640],
   "turtle-breathing-pulm.svg": [1240, 640],
-  "turtle-breathing-rest.svg": [1240, 640]
+  "turtle-breathing-rest.svg": [1240, 640],
+  "turtle-neck-both.svg": [1240, 600],
+  "turtle-neck-crypto.svg": [1240, 600],
+  "turtle-neck-out.svg": [1240, 600]
 };

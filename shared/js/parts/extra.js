@@ -1,7 +1,7 @@
 /* Parts written for the BIO 365 decks.
  *
  *   cover   (replaces intro.js's) title, a picture, an optional small sub line and credit.
- *   clues   "If I tell you on a test…": rows of clue chips, every row on screen at once,
+ *   clues   "What gives it away": rows of clue chips, every row on screen at once,
  *           one answer revealed per build. A row with more: true continues the one above.
  *   grid    A small table of key terms. reveal: 'col' or 'row' brings in one column or
  *           row per build after the first (the header row and first column stay up).

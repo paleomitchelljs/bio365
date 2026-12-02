@@ -48,17 +48,17 @@
     [{ kind: 'models', box: BODY, list: K.sf.all.slice() }]);
 
   /* The closing "Practice tips" slide: the same advice in every deck, then the deck's own
-   * lines (def.lines, e.g. what is shown but not tested), and the link to the practice trees. */
+   * lines (def.lines, e.g. what is shown for context only), and the link to the practice trees. */
   K.PHYLO = 'https://jonsmitchell.com/phylo';
   K.practiceTips = (def) => K.tips('tips', 'Practice tips', Object.assign({}, def, {
     lines: [
-      '*n* tips → *n − 1* nodes: each node is a point',
+      '*n* tips → *n − 1* nodes: each node is one claim',
       'Place the outgroups first, then split what is left',
       'Group by shared derived traits, not by looks',
       'Left-to-right order of tips means nothing'
     ].concat(def.lines || []),
     link: { href: K.PHYLO, text: 'Practice trees:' },
-    notes: ['The grading rule from lec16: a tree with X tips has X − 1 nodes, graded node by node.', 'jonsmitchell.com/phylo: the course tree and practice trees, for students on their own.'].concat(def.notes || [])
+    notes: ['A tree with X tips has X − 1 nodes, and each node is its own claim about who is related to whom, so check them one at a time.', 'jonsmitchell.com/phylo: the course tree and practice trees, for students on their own.'].concat(def.notes || [])
   }));
 
   /* Short lines, one per build if def.reveal, and an optional link card (def.link {href, text}). */
@@ -117,7 +117,7 @@
     return seg(id, title, def, range(n), [Object.assign({ kind: 'tree', box: def.box || (def.heading ? [60, 120, 1480, 740] : [60, 40, 1480, 810]) }, def)]);
   };
 
-  /* "If I tell you on a test": rows [{c: [clues], a: answer, more}]; one answer per build. */
+  /* "What gives it away": rows [{c: [clues], a: answer, more}]; one answer per build. */
   K.clues = (id, title, def) => seg(id, title, Object.assign({ heading: title, min: 4 }, def), range(def.rows.length + 1),
     [{ kind: 'clues', box: def.box || BODY, rows: def.rows, px: def.px }]);
 

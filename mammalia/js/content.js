@@ -94,7 +94,7 @@ Gnathostomata
       pic: 'img/ph_Didelphis.jpg', cap: '_Didelphis virginiana_, the Virginia opossum · iNaturalist · CC0',
       notes: [
         'Past runs gave mammals 6–8 lectures. This run has one: organized around the mammal toolkit, with one anatomical hero per clade.',
-        'Tier 2 (L to switch) holds the cuttable blocks. If you can steal minutes from review day, spend them on reproduction: the most-asked mammal topic on past exams.'
+        'Tier 2 (L to switch) holds the cuttable blocks. If there are spare minutes, spend them on reproduction: it\'s where mammals differ most from each other.'
       ]
     }),
 
@@ -192,7 +192,7 @@ Gnathostomata
       notes: [
         '"Mammal milk is just better sweat." Prolactin: in L4 pigeon crop milk used the same hormone.',
         'Marsupials heat by a higher proton leak in mitochondria (Legendre & Davesne 2020). UCP1 list added from Gaudry et al. 2017: that is why newborn piglets shiver.',
-        '2022 exam 4: which organ controls BAT and metamorphosis? The *thyroid* (L1).',
+        'Same gland, the thyroid, that runs salamander metamorphosis (L1).',
         '⚠ The loop of Henle is not "no other vertebrate": birds have loops too (L4).'
       ]
     }),
@@ -226,7 +226,7 @@ Gnathostomata
     K.tree('tree', 'Mammalia', {
       min: 4, src: MAMMALIA, subs: true,
       steps: [{}, { hi: ['Monotremata'] }, { hi: ['Metatheria'] }, { hi: ['Atlantogenata'] }, { hi: ['Boreoeutheria'] }],
-      notes: ['From the 365 phylogeny §12. Four placental superorders.', 'Where Xenarthra goes is debated: test only the four superorders and Boreoeutheria.']
+      notes: ['From the 365 phylogeny §12. Four placental superorders.', 'Where Xenarthra goes is debated: the four superorders and Boreoeutheria are the solid part.']
     }),
 
     K.grid('converge', 'Convergence', {
@@ -304,7 +304,6 @@ Gnathostomata
         ['placenta', 'none', 'yolk-sac, short-lived', 'chorioallantoic']
       ],
       notes: [
-        '2018 exam 4: "explain one group\'s reproductive system in detail."',
         'Monotreme eggs incubated ~10 days (in a pouch in echidnas). Echidna penis four-headed.',
         'Marsupial median birth canal = pseudovaginal canal. Placental uterus duplex → bicornuate → simplex; testicond exceptions.',
         'Your `mammal_female_reproductiveTract.pdf` fits here.'
@@ -513,11 +512,11 @@ Gnathostomata
         ['latissimus dorsi', 'reduced', 'huge'],
         ['birth', 'in water', 'on land']
       ],
-      notes: ['2018 exam 4: "pick a marine mammal lineage and compare it to land relatives." Three independent returns, plus sea otters and the extinct sea sloths.']
+      notes: ['Three independent returns to the sea, plus sea otters and the extinct sea sloths.']
     }),
 
     /* ------------------------------------------------------------ review */
-    K.clues('test', 'If I tell you on a test…', {
+    K.clues('giveaway', 'What gives it away', {
       min: 4, px: 23,
       rows: [
         { c: ['single dentary', '3 ossicles', '2 occipital condyles', 'diaphragm', 'no RBC nuclei'], a: 'Mammalia' },
@@ -534,7 +533,7 @@ Gnathostomata
 
     K.plate('practice', 'Practice tree', {
       min: 1,
-      head: { name: 'Practice tree', facts: '2018 exam 4 · 11 tips' },
+      head: { name: 'Practice tree', facts: '11 tips · 10 nodes' },
       panels: [],
       foot: ['kangaroo', 'echidna', 'porcupine', 'aardvark', 'tree shrew', 'armadillo', 'elephant', 'golden mole', 'mole', 'rhinoceros', 'human'].map((text) => ({ text }))
     }),
@@ -542,12 +541,12 @@ Gnathostomata
     K.tree('practice-a', 'Practice tree: answer', {
       min: 3, src: PRACTICE,
       steps: [{}, { hi: ['Theria'] }, { hi: ['Atlantogenata'] }, { hi: ['Boreoeutheria'] }],
-      notes: ['Afrotheria splits into Afroinsectiphilia (aardvark, golden moles, tenrecs, elephant shrews) and Paenungulata (elephants, sirenians, hyraxes). Shown, not tested.']
+      notes: ['Afrotheria splits into Afroinsectiphilia (aardvark, golden moles, tenrecs, elephant shrews) and Paenungulata (elephants, sirenians, hyraxes). Shown for context.']
     }),
 
     K.plate('practice2', 'Capstone tree', {
       tier: 2, min: 1,
-      head: { name: 'Capstone tree', facts: '2022 exam 4' },
+      head: { name: 'Capstone tree', facts: 'the whole course' },
       panels: [],
       foot: ['anteater', 'kangaroo', 'chameleon', 'opossum', 'dove', 'pangolin', 'echidna', 'lizardfish', 'cobra', 'gecko', 'manatee', 'bat', 'mouse', 'crocodile', 'platypus', 'armadillo', 'great white', '_Sphenodon_', 'human', 'aardvark', 'dolphin'].map((text) => ({ text })),
       notes: ['Label Xenarthra, Squamata, Eutheria, Amniota, Mammalia. Serves as a capstone review for all five lectures.']
@@ -561,7 +560,7 @@ Gnathostomata
 
     K.models('models', '3D models', { notes: ['Every model from the deck. Click one to turn and zoom it live (needs the network). For students afterwards; skip in class.'] }),
 
-    K.practiceTips({ lines: ['Know the 4 placental superorders; order inside Afrotheria is not tested'] })
+    K.practiceTips({ lines: ['The 4 placental superorders are the solid part; order inside Afrotheria is shown for context'] })
   ];
 
   window.DECK = { title: 'Mammalia', session: 50, minutes: 60, segments };

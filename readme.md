@@ -43,6 +43,9 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
 - **Terms:** the plain description with the term ("bones in the skin, osteoderms"; "socket teeth,
   thecodont"), and the root in passing ("osteo is bone, derm is skin"; "acro, like acrobat").
 - **No paper citations in slide headers**; figure captions keep their credits. No subtitles.
+- **No test framing.** Nothing says "on a test", "exam", or "not tested"; say what the fact is useful for
+  (telling a skull, a fossil or a roadkill apart; comparing how two animals solve the same problem).
+  The clue slides are "What gives it away"; what is shown only for context says so.
 
 ## How it is built
 
@@ -54,7 +57,7 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
     synapomorphies on stems. Plates can carry a small wordless tree in the header.
   - `coursetree.js`: the course tree, copied from `phylo/docs/js/course.js`. Re-copy
     with `python3 tools/sync_course_tree.py` when that changes.
-  - `parts/extra.js`: cover, "If I tell you on a test…" clue tables, term grids.
+  - `parts/extra.js`: cover, "What gives it away" clue tables, term grids.
   - `kit.js`: the builders each `content.js` uses.
 - `<deck>/js/content.js`: every word on the slides and in the notes. Edit here.
 - `<deck>/img/`, `<deck>/js/dims.js`: written by `python3 tools/assets.py`, which copies
@@ -105,7 +108,7 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
 - **Trees are fully resolved.** Where students need not know the order inside a clade
   (Salamandroidea, Neoaves, Afroaves, Afrotheria) it is still drawn, from a current
   phylogenomic tree named in the notes (Hime et al. 2021 for salamanders, Stiller et al.
-  2024 for birds), and the notes say it is not tested. L3's practice answer puts the racer
+  2024 for birds), and the notes say it is shown for context. L3's practice answer puts the racer
   with the cobra and coral snake (elapids sister to colubrids), as the outline's own note
   says, not with the vipers as its sketch does.
 - Not used: the course-root files that were still syncing (`turtleMuscles.png`,

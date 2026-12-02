@@ -132,9 +132,9 @@ Aves
       notes: [
         'Condensed from the 2018 Aves I and II decks (Prum et al. 2015-style backbone).',
         'Targets: palaeognaths sister to all other birds; Galloanserae sister to Neoaves.',
-        '⚠ The Neoaves backbone still shifts between genomic studies (Jarvis 2014; Prum 2015; Stiller et al. 2024). Test only the robust nodes.',
+        '⚠ The Neoaves backbone still shifts between genomic studies (Jarvis 2014; Prum 2015; Stiller et al. 2024). Put weight only on the robust nodes.',
         'Neoaves backbone from Stiller et al. 2024 (Nature 629:851; 363 genomes, 63,430 loci): flamingos + grebes (Mirandornithes) first, then Columbaves, then landbirds (Telluraves) vs. Elementaves. Charadriiformes + Gruiformes form Cursorimorphae. Prum 2015\'s "Aequorlitornithes" (waterbirds) does not survive: Mirandornithes, shorebirds and Phaethoquornithes land in different places.',
-        'Least stable in Stiller et al.: Strisores (sister to Telluraves in the concatenated tree, bootstrap 32) and the hoatzin (left off here). Show the whole tree; test only palaeognaths, Galloanserae, Neoaves, Telluraves.'
+        'Least stable in Stiller et al.: Strisores (sister to Telluraves in the concatenated tree, bootstrap 32) and the hoatzin (left off here). Show the whole tree; the parts worth knowing are palaeognaths, Galloanserae, Neoaves, Telluraves.'
       ]
     }),
 
@@ -402,7 +402,7 @@ Aves
     }),
 
     /* ------------------------------------------------------------ review */
-    K.clues('test', 'If I tell you on a test…', {
+    K.clues('giveaway', 'What gives it away', {
       min: 4,
       rows: [
         { c: ['archosaur', 'toothless beak', 'furcula', 'carpometacarpus', 'pygostyle'], a: 'Aves' },
@@ -416,7 +416,7 @@ Aves
 
     K.plate('practice', 'Practice tree', {
       min: 1,
-      head: { name: 'Practice tree', facts: '2018 exam 4 · 11 tips' },
+      head: { name: 'Practice tree', facts: '11 tips · 10 nodes' },
       panels: [],
       foot: ['ostrich', 'chicken', 'loon', 'peacock', 'mallard', 'parrot', 'goose', 'pelican', 'kookaburra', 'crow', 'tyrant flycatcher'].map((text) => ({ text }))
     }),
@@ -429,7 +429,7 @@ Aves
 
     K.models('models', '3D models', { notes: ['Every model from the deck. Click one to turn and zoom it live (needs the network). For students afterwards; skip in class.'] }),
 
-    K.practiceTips({ lines: ['Order inside Neoaves: shown, not tested'] })
+    K.practiceTips({ lines: ['Order inside Neoaves: shown for context'] })
   ];
 
   window.DECK = { title: 'Aves', session: 50, minutes: 55, segments };
