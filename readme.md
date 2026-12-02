@@ -27,16 +27,21 @@ Esc leaves). The clock's plan is scaled to each outline's own timing
 
 ## Voice
 
-Words on slides and in the notes are written the way the lectures are actually given (the 440 and 365
-transcripts, and the old PowerPoints), not as textbook prose:
+Words on slides and in the notes come from the comparative course itself: the 365 and 440
+lecture transcripts and the 440 PowerPoints. Nothing from other courses' style guides.
 
-- **Plain words first, the term after:** "bones in the skin (osteoderms)", "belly ribs", "socket teeth
-  (thecodont)", "teeth on top of the jaw", "one hole … two holes", "three sacs around the embryo".
-- **Chips are short fragments**, the way the old slides were: "Ribs used to breathe", "Scapula sits deep
-  to ribs", "Keratin in skin (+ claws)". Titles can be playful ("Breathing in a box").
-- **Notes read like the lecture:** "So…", "The weird thing is…", "That's not the weird thing", "The trick
-  is…", "not a big deal", "Nobody's really sure", "This goes back to…", "If I tell you on a test…".
-  Etymology in passing ("osteo, bone; derm, skin"; "acro like acrobat").
+- **Slides read like the old 440 slides:** capitalized fragments ("Ribs used to breathe", "Scapula
+  sits deep to ribs", "Keratin in skin (+ claws)"), "!" on the diagnostic feature ("Foramen of
+  Panizza!", "Osteoderms!", "Hard palate!"), and titles as "Clade: Subclade (~N sp)" or a plain
+  phrase ("Breathing in a box", "Amniotes: Temporal Opening").
+- **Notes read like the lectures.** What is actually said most (per 10,000 words in 365 lec01–25):
+  "basically" (18), "kind of" (15), "weird" as an adjective (15), "a bunch of" (10), "fun" (10),
+  "remember" (5), "for the most part" (3), "the big thing" (2), "I want you to know", "you don't have to
+  worry about", "if I give you", "which means", "really, really", "humongous", and anatomy told in
+  the future tense ("they're going to have…"). Rare, so use sparingly: "the weird thing is" and
+  "this goes back to" (0.1 each).
+- **Terms:** the plain description with the term ("bones in the skin, osteoderms"; "socket teeth,
+  thecodont"), and the root in passing ("osteo is bone, derm is skin"; "acro, like acrobat").
 - **No paper citations in slide headers**; figure captions keep their credits. No subtitles.
 
 ## How it is built
