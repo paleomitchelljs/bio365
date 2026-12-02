@@ -193,6 +193,64 @@ Diapsida
       ]
     }),
 
+    K.plate('egg-layers', 'Egg membranes', {
+      min: 1.5,
+      head: { name: 'Amniote Egg', facts: 'Membranes from two sheets of tissue' },
+      panels: [I('fig_amnion-layers.jpg', 'Neal & Rand 1936 · public domain')],
+      foot: [
+        { text: 'Somatopleure (ectoderm + mesoderm): amnion + chorion', at: 1 },
+        { text: 'Splanchnopleure (endoderm + mesoderm): yolk sac + allantois', at: 2 },
+        { text: 'Amniotic folds meet over the embryo', at: 3 }
+      ],
+      side: true,
+      notes: [
+        "Lateral plate mesoderm splits into two layers; the extraembryonic coelom lies between them",
+        [
+          "Somatic mesoderm + ectoderm = somatopleure",
+          "Splanchnic mesoderm + endoderm = splanchnopleure"
+        ],
+        "Somatopleure → amnion and chorion (serosa)",
+        [
+          "Amniotic folds (head, tail, lateral) rise over the embryo and fuse above it",
+          "Inner layer of each fold: amnion; outer layer: chorion",
+          "Ectoderm faces the amniotic cavity; ectoderm of the chorion faces the shell"
+        ],
+        "Splanchnopleure → yolk sac and allantois",
+        [
+          "Yolk sac: spreads over the yolk; vitelline blood vessels",
+          "Allantois: outgrowth of the hindgut into the extraembryonic coelom"
+        ],
+        "Allantois meets the chorion: splanchnic + somatic mesoderm fuse as the chorioallantois",
+        [
+          "Vascularized by allantoic vessels; gas exchange under the shell",
+          "Therians: chorioallantoic placenta (panel B: \"foetal placenta\")"
+        ],
+        "A: cross section, folds rising; B: longitudinal section, amnion closed, allantois grown",
+        "Figure: Neal & Rand 1936, _Comparative Anatomy_, Fig. 84 · Wikimedia Commons · public domain"
+      ]
+    }),
+
+    K.plate('egg-folds', 'Membrane folding', {
+      tier: 2, min: 1,
+      head: { name: 'Amniote Egg', facts: 'Folding in sequence' },
+      panels: [I('fig_amnion-folds.jpg', 'Prentiss 1915, after Gegenbaur · public domain')],
+      foot: [
+        { text: 'Af: amnion folds' },
+        { text: 'Am: amniotic cavity', at: 1 },
+        { text: 'Al: allantois', at: 2 },
+        { text: 'Ds: yolk sac', at: 3 }
+      ],
+      side: true,
+      notes: [
+        "A: amnion folds rise; allantois a small bud from the hindgut",
+        "B: folds fused above the embryo; amnion closed",
+        "C: allantois enlarges into the extraembryonic coelom",
+        "D: allantois fills the space under the chorion; yolk sac shrinks",
+        "Lines: ectoderm, mesoderm, endoderm drawn differently (heavy, light, dotted in the original legend)",
+        "Figure: Prentiss 1915, _A Laboratory Manual and Text-book of Embryology_, Fig. 67 (after Gegenbaur) · Wikimedia Commons · public domain"
+      ]
+    }),
+
     K.grid('amniote-traits', 'Amniotes', {
       min: 2, reveal: 'row',
       head: ['', 'Amniotes', 'Lissamphibians'],
@@ -498,6 +556,39 @@ Diapsida
         ],
         "Jaw-adductor trochlea (pulley): otic region in cryptodires, pterygoid in pleurodires; not homologous",
         "Drawn for this deck (tools/draw_turtle_necks.py): 8 cervical vertebrae along one curve"
+      ]
+    }),
+
+    K.plate('neck-c8', 'Eighth cervical', {
+      min: 1.5,
+      head: { name: 'Cryptodira: eighth cervical', facts: 'the hinge at the base of the neck' },
+      panels: [
+        I('fig_Emys-neck.jpg', '_Emys_ skeleton · Triplett 1885 · public domain; vertebrae: _Platysternon_ · Böhmer & Werneburg 2017 · CC BY 4.0', { swap: [{ src: 'BohmerWerneburg2017_Fig2_cryptodire-cervical-vertebrae.jpg', at: 2 }] })
+      ],
+      foot: [
+        { text: 'C8–T1 joint: neck base folds back ~180°', at: 1 },
+        { text: 'Whole neck swings inside the shell', at: 1 },
+        { text: 'Hinge joints between C6, C7, C8', at: 2 },
+        { text: 'Pleurodira: C8–T1 joint barely changed', at: 3 }
+      ],
+      notes: [
+        "Cryptodira: eighth cervical (C8) and its joint with the first thoracic (T1) heavily modified",
+        [
+          "C8 flexed ~180° relative to the ancestral condition when the neck is retracted",
+          "The whole neck swings into the body in a vertical S"
+        ],
+        "_Emys_ skeleton: neck retracted; C8 meets T1 under the front of the carapace",
+        "Böhmer & Werneburg 2017, Fig. 2 c–h (_Platysternon_, a cryptodire)",
+        [
+          "c–e: C7, doubled procoelous articulations front and back",
+          "f: C6, doubled convex articulation",
+          "g: C8, simple convex articulation; typical cryptodire posterior zygapophyses",
+          "h: C7 of _Phrynops_ (pleurodire), simple procoelous, for contrast"
+        ],
+        "Doubled (saddle-like) central articulations act as hinges: flexion in one plane",
+        "Pleurodira: C8–T1 joint little changed from stem turtles; the middle third of the neck carries the change",
+        "Red dots: landmarks from the original study",
+        "Figures: Triplett 1885 via Wikimedia Commons, public domain; Böhmer & Werneburg 2017, _Sci. Rep._ 7:8939, CC BY 4.0 (panels a–b cropped)"
       ]
     }),
 
@@ -893,11 +984,21 @@ Diapsida
       ]
     }),
 
-    K.grid('gastralia', 'Gastralia!', {
-      min: 1, reveal: 'col',
-      head: ['', 'Kept', 'Fused into the plastron', 'Lost'],
-      rows: [['Gastralia', 'Crocodylians · _Sphenodon_', 'Turtles', 'Squamates · birds · mammals']],
+    K.plate('gastralia', 'Gastralia!', {
+      min: 1.5,
+      head: { name: 'Gastralia!', facts: 'belly ribs' },
+      panels: [
+        I('fig_croc-gastralia.jpg', 'Crocodile skeleton, gastralia from below · Lydekker · public domain; _Sphenodon_ · Auckland Museum · CC BY 4.0', { swap: [{ src: 'fig_Sphenodon-gastralia.jpg', at: 1 }] })
+      ],
+      foot: [
+        { text: 'Kept: crocodylians' },
+        { text: 'Kept: _Sphenodon_ (+ uncinate processes)', at: 1 },
+        { text: 'Fused into the plastron: turtles', at: 2 },
+        { text: 'Lost: squamates · birds · mammals', at: 2 }
+      ],
       notes: [
+        "Crocodile (Lydekker): side view, then ventral view of the trunk; gastralia in rows between sternum and pubis",
+        "_Sphenodon_ (Auckland Museum LH288): gastralia as chevrons under the ribs; uncinate processes on the ribs",
         "Gastralia: dermal bones in the ventral body wall",
         [
           "Kept: crocodylians, _Sphenodon_",
@@ -906,7 +1007,8 @@ Diapsida
         ],
         "Anchor abdominal muscles (obliques, rectus abdominis)",
         "_Sphenodon_ also: uncinate processes on the ribs",
-        "Intromittent organs: turtles and crocodylians one phallus; _Sphenodon_ none; squamates paired hemipenes"
+        "Intromittent organs: turtles and crocodylians one phallus; _Sphenodon_ none; squamates paired hemipenes",
+        "Figures: Lydekker, _Royal Natural History_ vol. 5, via Wikimedia Commons, public domain; Auckland War Memorial Museum (LH288) via Wikimedia Commons, CC BY 4.0 (cropped)"
       ]
     }),
 
