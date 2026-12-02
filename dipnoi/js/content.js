@@ -173,7 +173,7 @@ Osteichthyes
     }),
 
     K.plate('jaws', 'Lungfish jaws', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Dipnoi: Lower jaws' },
       panels: [I('fig_lungfish-jaws.jpg', 'Lungfish lower jaws')],
       foot: [{ text: 'Tooth plates on the prearticulars' }],
@@ -284,7 +284,7 @@ Osteichthyes
     }),
 
     K.plate('hearts-tree', 'Hearts on the tree', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Heart and circuits on the tree' },
       panels: [
         I('fig_hearts-on-tree.jpg', 'Circulation across vertebrates'),
@@ -301,7 +301,7 @@ Osteichthyes
     }),
 
     K.plate('arches', 'Aortic arches', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Dipnoi: Aortic arches' },
       panels: [I('fig_lungfish-aortic-arches.jpg', '_Protopterus_ and _Neoceratodus_, after Jollie 1962')],
       foot: [{ text: 'Pulmonary artery from the 6th arch' }],
@@ -315,7 +315,7 @@ Osteichthyes
     }),
 
     K.plate('kidney', 'Kidney and ducts', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Dipnoi: Urogenital', facts: '_Protopterus_' },
       panels: [I('fig_Protopterus-urogenital.jpg', '_Protopterus_ female (A), male (B)')],
       foot: [
@@ -338,7 +338,7 @@ Osteichthyes
     }),
 
     K.plate('brain', 'Brain', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Dipnoi: Brain' },
       panels: [
         I('fig_Neoceratodus-brain.jpg', '_Neoceratodus_ brain', { label: 'forebrain · midbrain · hindbrain' }),
@@ -380,7 +380,7 @@ Osteichthyes
     }),
 
     K.plate('sequence', 'How the masses split', {
-      tier: 2, min: 2,
+      min: 2,
       head: { name: 'Fins to limbs: Muscle splitting' },
       panels: [I('Molnar2018_Fig12_fin-to-limb-muscle-sequence.jpg', 'Molnar et al. 2018')],
       side: true,
@@ -414,7 +414,7 @@ Osteichthyes
     }),
 
     K.plate('head-muscles', 'Head muscles', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Head muscles', facts: 'bichir · lungfish' },
       panels: [I('fig_head-muscles-Polypterus-Lepidosiren.jpg', 'Diogo 2008, after Lauder 1980 and Bemis & Lauder 1986')],
       foot: [
@@ -467,7 +467,7 @@ Osteichthyes
     }),
 
     K.plate('models3d', 'Lungfish models', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Dipnoi: Skeletons' },
       panels: [
         M('3c0e32d2b3784c1080ce79d495f844d5', SF('African Lungfish - Protopterus annectens', 'MTSUichthyology', 'CC BY 4.0'), { label: '_Protopterus_', short: '_Protopterus_', aspect: 2.4 }),

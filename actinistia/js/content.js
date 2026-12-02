@@ -255,7 +255,7 @@ Vertebrata
     }),
 
     K.plate('ij', 'Intracranial joint', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Actinistia: Intracranial joint' },
       panels: [I('Fritzsch2023_Fig9_Latimeria-intracranial-joint.jpg', 'Fritzsch et al. 2023')],
       foot: [
@@ -276,7 +276,7 @@ Vertebrata
     }),
 
     K.plate('fin-muscles', 'Fin muscles', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Pectoral fin muscles', facts: 'coelacanth · lungfish · salamander' },
       panels: [
         I('fig_fin-muscles-Diogo2016.jpg', 'Diogo et al. 2016'),
@@ -296,7 +296,7 @@ Vertebrata
     }),
 
     K.tips('biggest', 'The biggest were never all alive at once', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       lines: [
         'Coelacanths: biggest in the Cretaceous',
         'Diapsids: titanosaurs, Cretaceous',

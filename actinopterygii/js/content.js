@@ -77,7 +77,7 @@ Actinopterygii
     }),
 
     K.plate('counts', 'Who has the species', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Actinopterygii', facts: 'species per group' },
       panels: [I('fig_actinopt-tree-counts.jpg', 'Ray-finned fish groups and species counts')],
       side: true,
@@ -316,7 +316,7 @@ Actinopterygii
     }),
 
     K.plate('osteoglosso', 'Bony-tongues', {
-      tier: 2, min: 1.5, mini: act('Osteoglossomorpha'),
+      min: 1.5, mini: act('Osteoglossomorpha'),
       head: { name: 'Teleosts: Osteoglossomorpha (~250 sp)', facts: 'bony-tongues' },
       panels: [
         I('ph_arowana.jpg', 'Arowana', { label: 'arowana' }),
@@ -405,7 +405,7 @@ Actinopterygii
     }),
 
     K.plate('eel-life', 'Eel life cycle', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'True eels (_Anguilla_)' },
       panels: [I('fig_eel-lifecycle.jpg', '_Anguilla_ life cycle')],
       side: true,
@@ -443,7 +443,7 @@ Actinopterygii
     }),
 
     K.plate('catfish', 'Catfish', {
-      tier: 2, min: 1.5, mini: act('Ostariophysi'),
+      min: 1.5, mini: act('Ostariophysi'),
       head: { name: 'Ostariophysi: Siluriformes (catfish)' },
       panels: [
         I('ph_catfish.jpg', 'Catfish'),
@@ -491,7 +491,7 @@ Actinopterygii
     }),
 
     K.plate('eeel', 'Electric eel', {
-      tier: 2, min: 1.5, mini: act('Ostariophysi'),
+      min: 1.5, mini: act('Ostariophysi'),
       head: { name: 'Gymnotiformes: _Electrophorus_', facts: 'not an eel' },
       panels: [
         I('ph_electric-eel.jpg', '_Electrophorus_'),
@@ -539,7 +539,7 @@ Actinopterygii
     }),
 
     K.plate('protacanth', 'Odd fishes', {
-      tier: 2, min: 2, mini: act('Protacanthopterygii'),
+      min: 2, mini: act('Protacanthopterygii'),
       head: { name: 'Euteleosts: a neck, a mirror eye' },
       panels: [
         I('ph_Lepidogalaxias.jpg', '_Lepidogalaxias salamandroides_', { label: 'salamanderfish: a neck' }),
@@ -730,7 +730,7 @@ Actinopterygii
     }),
 
     K.plate('opah', 'Warm fish', {
-      tier: 2, min: 1, mini: act('Acanthomorpha'),
+      min: 1, mini: act('Acanthomorpha'),
       head: { name: 'Lampriformes: Opah', facts: 'a warm-bodied ray-fin' },
       panels: [I('ph_opah.jpg', '_Lampris_'), I('fig_opah-rete.jpg', 'Wegner et al. 2015', { at: 1 })],
       notes: [
@@ -741,7 +741,7 @@ Actinopterygii
     }),
 
     K.plate('angler', 'Anglerfish', {
-      tier: 2, min: 1, mini: act('Acanthomorpha'),
+      min: 1, mini: act('Acanthomorpha'),
       head: { name: 'Lophiiformes: Anglerfish' },
       panels: [I('ph_anglerfish.jpg', 'Rebikoff Foundation'), I('fig_anglerfish-male.jpg', 'Fused male (circled)', { at: 1 })],
       notes: [
@@ -753,7 +753,7 @@ Actinopterygii
     }),
 
     K.plate('mola', 'Odd shapes', {
-      tier: 2, min: 1, mini: act('Acanthomorpha'),
+      min: 1, mini: act('Acanthomorpha'),
       head: { name: 'Beloniformes · Tetraodontiformes' },
       panels: [I('ph_flyingfish.jpg', 'Flying fish', { label: 'flying fish: pelvic fins back' }), I('ph_mola.jpg', '_Mola_', { label: 'ocean sunfish', at: 1 })],
       notes: [

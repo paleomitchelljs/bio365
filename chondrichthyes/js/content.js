@@ -153,7 +153,7 @@ Gnathostomata
     }),
 
     K.plate('chimaera-muscles', 'Chimaera jaw muscles', {
-      tier: 2, min: 1.5, mini: ch('Holocephali'),
+      min: 1.5, mini: ch('Holocephali'),
       head: { name: 'Holocephali: Jaw muscles', facts: '_Hydrolagus_' },
       panels: [I('fig_Hydrolagus-jaw-muscles.jpg', 'Didier 1987')],
       foot: [{ text: 'Keep every jaw-opening connection' }],
@@ -359,7 +359,7 @@ Gnathostomata
     }),
 
     K.plate('cookie', 'Cookiecutter', {
-      tier: 2, min: 1.5, mini: shark('Squaliformes'),
+      min: 1.5, mini: shark('Squaliformes'),
       head: { name: 'Squaliformes: Cookiecutter shark' },
       panels: [
         I('ph_cookiecutter-mouth.jpg', '_Isistius_', { label: 'lower teeth: one row' }),
@@ -374,7 +374,7 @@ Gnathostomata
     }),
 
     K.plate('frilled', 'Frilled shark', {
-      tier: 2, min: 1, mini: shark('Hexanchiformes'),
+      min: 1, mini: shark('Hexanchiformes'),
       head: { name: 'Hexanchiformes: Frilled shark' },
       panels: [I('ph_frilled-shark.jpg', '_Chlamydoselachus_'), I('fig_filter-feeders.jpg', 'Filter-feeding sharks to scale', { at: 1 })],
       notes: [
@@ -384,7 +384,7 @@ Gnathostomata
     }),
 
     K.plate('lamniforms', 'Odd lamniforms', {
-      tier: 2, min: 1.5, mini: shark('Lamniformes'),
+      min: 1.5, mini: shark('Lamniformes'),
       head: { name: 'Lamniformes & co.', facts: 'jaws thrown far forward' },
       panels: [
         I('ph_goblin-shark.jpg', '_Mitsukurina_', { label: 'goblin shark' }),
@@ -400,7 +400,7 @@ Gnathostomata
     }),
 
     K.plate('warm', 'Warm sharks', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Fish circulation: warm-blooded!' },
       panels: [I('fig_endothermy.jpg', 'Endothermy in fishes')],
       side: true,
@@ -474,7 +474,7 @@ Gnathostomata
     }),
 
     K.plate('vivi', 'Live birth', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Live birth is common' },
       panels: [I('fig_viviparity-origins.jpg', 'Origins of viviparity')],
       side: true,
@@ -621,7 +621,7 @@ Gnathostomata
     }),
 
     K.plate('guitar', 'Guitarfish', {
-      tier: 2, min: 1, mini: ch('Batoidea'),
+      min: 1, mini: ch('Batoidea'),
       head: { name: 'Rhinobatidae: Guitarfish', facts: 'rays doing a shark impression' },
       panels: [I('ph_guitarfish.jpg', 'Guitarfish')],
       foot: [{ text: 'Swim with the tail' }, { text: 'Gills still ventral' }],
@@ -629,7 +629,7 @@ Gnathostomata
     }),
 
     K.plate('electro-tree', 'Electroreception on the tree', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Electroreception: gained and lost' },
       panels: [I('fig_electroreception-tree.jpg', 'Electroreception across vertebrates')],
       side: true,

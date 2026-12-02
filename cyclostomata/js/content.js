@@ -377,7 +377,7 @@ Chordata
     }),
 
     K.plate('gill', 'Gill pouches', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Gill pouch', facts: 'counter-current' },
       panels: [I('fig_hagfish-gill.jpg', 'Hagfish gill pouch')],
       side: true,
@@ -388,7 +388,7 @@ Chordata
     }),
 
     K.plate('lamprey-heart', 'Lamprey heart', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Lamprey: Heart and gut' },
       panels: [I('fig_lamprey-heart.jpg', '_Petromyzon_ heart, after Jollie'), I('fig_lamprey-gut.jpg', 'Lamprey gut', { at: 1 })],
       notes: [
@@ -399,7 +399,7 @@ Chordata
     }),
 
     K.plate('nerves', 'Lamprey cranial nerves', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Lamprey: Brain + cranial nerves' },
       panels: [I('Pombal2019_Fig1_lamprey-cranial-nerves.jpg', 'Pombal & Megías 2019'), I('fig_lamprey-brain.jpg', 'Lamprey brain', { at: 1 })],
       notes: [
