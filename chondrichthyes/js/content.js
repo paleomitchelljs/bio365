@@ -157,7 +157,7 @@ Gnathostomata
       panels: [I('fig_chimaera-timetree.jpg', 'Chondrichthyan time tree')],
       side: true,
       foot: [
-        { text: 'A few dozen living species' },
+        { text: '~55 living species' },
         { text: 'Callorhinchidae + Rhinochimaeridae + Chimaeridae', at: 1 }
       ],
       notes: [
@@ -982,7 +982,7 @@ Gnathostomata
 
     K.plate('ground', 'Ground sharks', {
       min: 1.5, mini: shark('Carcharhiniformes'),
-      head: { name: 'Carcharhiniforms: Ground sharks (270 sp)' },
+      head: { name: 'Carcharhiniforms: Ground sharks (~290 sp)' },
       panels: [
         I('ph_carcharhinid.jpg', 'Requiem shark'),
         I('ph_catshark.jpg', 'Catshark'),
