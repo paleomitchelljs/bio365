@@ -100,7 +100,7 @@ Gnathostomata
 
     K.plate('trunk-hook', 'The elephant trunk', {
       min: 3,
-      head: { name: 'The trunk is a face', facts: 'Sprinz 1951' },
+      head: { name: 'The trunk is a face' },
       panels: [
         I('ph_Loxodonta.jpg', '_Loxodonta cyclotis_ · pfaucher · iNaturalist · CC BY-NC', { label: 'forest elephant' }),
         M('d982240ed37d429bbcf5953f0212cf70', SF('African Forest Elephant skull', 'University of Dundee Museum Collections'), { label: 'skull: where is the trunk?', short: 'Forest elephant skull', aspect: 4 / 3 })
@@ -141,7 +141,7 @@ Gnathostomata
 
     K.plate('braincase', 'Braincase', {
       min: 3,
-      head: { name: 'A braincase wall built twice', facts: 'Crompton et al. 2018' },
+      head: { name: 'A braincase wall built twice' },
       panels: [
         I('Crompton2018_Fig1_braincase-sidewalls.jpg', 'Crompton et al. 2018'),
         I('Crompton2018_Fig7_platypus-braincase-juv-adult.jpg', 'Platypus · Crompton et al. 2018', { at: 2 })
@@ -199,7 +199,7 @@ Gnathostomata
 
     K.plate('posture', 'Posture', {
       min: 3,
-      head: { name: 'Posture', facts: 'Bishop & Pierce 2024 · Fahn-Lai et al. 2020' },
+      head: { name: 'Posture' },
       panels: [
         I('BishopPierce2024_Fig1_synapsid-hindlimb-models.jpg', 'Bishop & Pierce 2024'),
         I('FahnLai2020_Fig1_tegu-Massetognathus-opossum.jpg', 'Fahn-Lai, Biewener & Pierce 2020', { at: 2 })
@@ -241,7 +241,7 @@ Gnathostomata
 
     K.plate('mono-shoulder', 'Monotreme shoulder', {
       min: 4, mini: mm('Monotremata'),
-      head: { name: 'A cynodont shoulder', facts: 'Gambaryan et al. 2015 · Regnault & Pierce 2018' },
+      head: { name: 'A cynodont shoulder' },
       panels: [
         I('ph_Tachyglossus.jpg', '_Tachyglossus aculeatus_ · John Sear · iNaturalist · CC BY-NC', { label: 'short-beaked echidna' }),
         M('5d6bb0834d934fcdb7c61f84640e6b44', SF('Echidna (Tachyglossus Aculeatus)', 'The University of Edinburgh Open.Ed'), { label: 'echidna skeleton', short: 'Echidna skeleton', aspect: 4 / 3 }),
@@ -259,14 +259,14 @@ Gnathostomata
 
     K.plate('mono-girdle', 'Echidna girdle', {
       tier: 2, min: 1, mini: mm('Monotremata'),
-      head: { name: 'Echidna pectoral girdle', facts: 'Griffiths 1989' },
+      head: { name: 'Echidna pectoral girdle' },
       panels: [I('Griffiths1989_Fig15.5_echidna-pectoral-girdle.jpg', 'Griffiths 1989')],
       notes: []
     }),
 
     K.plate('echidna-feed', 'Echidna feeding', {
       min: 2.5, mini: mm('Monotremata'),
-      head: { name: 'Echidna feeding', facts: 'Griffiths 1989' },
+      head: { name: 'Echidna feeding' },
       panels: [
         I('Griffiths1989_Fig15.6_echidna-sternoglossus.jpg', 'Griffiths 1989', { label: 'sternoglossus: reels the tongue in', m: 'hb' }),
         I('Griffiths1989_Fig15.4_echidna-skull.jpg', 'Griffiths 1989', { at: 2 })
@@ -313,7 +313,7 @@ Gnathostomata
 
     K.plate('epipubic', 'Epipubic bones', {
       min: 2.5,
-      head: { name: 'Epipubic bones', facts: 'Reilly & White 2003' },
+      head: { name: 'Epipubic bones' },
       panels: [
         I('ReillyWhite2003_Fig1_epipubic-cross-couplet.jpg', 'Reilly & White 2003'),
         I('D11_epipubic_cross_couplet.gif', 'Schematic after Reilly & White 2003', { at: 1 })
@@ -328,7 +328,7 @@ Gnathostomata
 
     K.plate('placenta', 'Placenta', {
       min: 3,
-      head: { name: 'Placenta as repurposing', facts: 'Griffith & Wagner 2017' },
+      head: { name: 'Placenta as repurposing' },
       panels: [
         I('GriffithWagner2017_Fig2_viviparity-origins.jpg', 'Griffith & Wagner 2017'),
         I('GriffithWagner2017_Fig3_placenta-tissues.jpg', 'Griffith & Wagner 2017', { at: 2 })
@@ -390,7 +390,7 @@ Gnathostomata
 
     K.plate('goldenmole', 'Golden moles', {
       min: 2.5, mini: mm('Afrotheria'),
-      head: { name: 'Golden moles', facts: 'Mason 2003' },
+      head: { name: 'Golden moles' },
       panels: [
         I('ph_Eremitalpa.jpg', '_Eremitalpa granti_ · iNaturalist · CC0', { label: 'Grant\'s golden mole' }),
         I('Mason2003_Fig1_golden-mole-ossicles.jpg', 'Mason 2003')
@@ -406,7 +406,7 @@ Gnathostomata
 
     K.plate('elephant', 'Elephants', {
       min: 2.5, mini: mm('Afrotheria'),
-      head: { name: 'Elephants', facts: 'Shoshani et al. 2006' },
+      head: { name: 'Elephants' },
       panels: [
         I('ph_Loxodonta.jpg', '_Loxodonta cyclotis_ · pfaucher · iNaturalist · CC BY-NC'),
         I('Shoshani2006_Fig2_elephant-brain.jpg', 'Shoshani et al. 2006')
@@ -433,7 +433,7 @@ Gnathostomata
 
     K.plate('bats', 'Bats', {
       min: 3, mini: mm('Laurasiatheria'),
-      head: { name: 'Bats', facts: 'Santana 2018' },
+      head: { name: 'Bats' },
       rows: 1,
       panels: [
         I('ph_Pteropus.jpg', '_Pteropus medius_ · 360pixual · iNaturalist · CC BY-NC', { label: 'flying fox' }),
@@ -564,5 +564,5 @@ Gnathostomata
     K.practiceTips({ lines: ['Know the 4 placental superorders; order inside Afrotheria is not tested'] })
   ];
 
-  window.DECK = { title: 'Mammalia', session: 80, minutes: 60, segments };
+  window.DECK = { title: 'Mammalia', session: 50, minutes: 60, segments };
 })();

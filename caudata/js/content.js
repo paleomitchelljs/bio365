@@ -294,7 +294,7 @@ Gnathostomata
 
     K.plate('schoch', 'Fewer bones', {
       min: 3,
-      head: { name: 'Temnospondyl → batrachian', facts: 'Schoch 2014' },
+      head: { name: 'Temnospondyl → batrachian' },
       panels: [
         I('Schoch2014_Fig1_temnospondyl-to-batrachian-skull.jpg', 'Schoch 2014'),
         I('Schoch2014_Fig4_jaw-muscles-open-skull.jpg', 'Schoch 2014', { at: 3 })
@@ -361,7 +361,7 @@ Gnathostomata
 
     K.plate('desmog', '_Desmognathus_', {
       min: 3.5,
-      head: { name: '_Desmognathus_', facts: 'Deban & Richardson 2017' },
+      head: { name: '_Desmognathus_' },
       panels: [
         I('ph_Desmognathus.jpg', '_D. amphileucus_ · Zach Lim · iNaturalist · CC BY-NC'),
         I('Deban2017_Fig1_desmognathus-QP-muscle.jpg', 'Deban & Richardson 2017', { label: 'interhyoideus → quadratopectoralis', m: 'a2', at: 1 }),
@@ -395,7 +395,7 @@ Gnathostomata
 
     K.plate('paedo', 'Paedomorphic jaws', {
       min: 3,
-      head: { name: 'Paedomorphic jaws', facts: 'Iordansky 2001' },
+      head: { name: 'Paedomorphic jaws' },
       panels: [
         I('Iordansky2001_Fig3_axolotl-jaw-muscles.jpg', 'Iordansky 2001', { label: 'axolotl' }),
         I('Iordansky2001_Fig2_Amphiuma-jaw-muscles.jpg', 'Iordansky 2001', { label: '_Amphiuma_', at: 1 })
@@ -453,7 +453,7 @@ Gnathostomata
 
     K.plate('septum', 'Atrial septum', {
       min: 4,
-      head: { name: 'Lungs and the atrial septum', facts: 'Lewis & Hanken 2017' },
+      head: { name: 'Lungs and the atrial septum' },
       panels: [
         I('LewisHanken2017_Fig1_atrial-septum-schematic.jpg', 'Lewis & Hanken 2017', { label: 'AS1 · AS2' }),
         I('LewisHanken2017_Fig5_lunged-vs-lungless-atrium.jpg', 'Lewis & Hanken 2017', { label: 'lunged vs. lungless', at: 1 })
@@ -470,7 +470,7 @@ Gnathostomata
 
     K.plate('boundary', 'Head–trunk boundary', {
       tier: 2, min: 3,
-      head: { name: 'Head–trunk boundary', facts: 'Sefton et al. 2016' },
+      head: { name: 'Head–trunk boundary' },
       panels: [I('Sefton2016_Fig6_head-trunk-boundary.jpg', 'Sefton, Bhullar, Mohaddes & Hanken 2016')],
       foot: [{ text: 'cucullaris → trapezius', m: 'a3' }, { text: 'from beside somites 1–3', at: 1 }],
       side: true,
@@ -497,7 +497,7 @@ Gnathostomata
 
     K.plate('brain', 'Brain', {
       tier: 2, min: 2,
-      head: { name: 'Axolotl brain', facts: 'Lazcano et al. 2021' },
+      head: { name: 'Axolotl brain' },
       panels: [
         SF('1a668bb1f4bf49cc9cf93ae6c13c0e83', '"Brain of Ambystoma mexicanum" · GigaScience · Sketchfab · CC BY', { short: 'Axolotl brain', aspect: 16 / 10 }),
         I('ph_axolotl.jpg', '_A. mexicanum_, wild type · Juan Cruzado Cortés · iNaturalist · CC BY-SA')
@@ -601,5 +601,5 @@ Gnathostomata
     K.practiceTips({ lines: ['Order inside Salamandroidea: shown, not tested'] })
   ];
 
-  window.DECK = { title: 'Caudata', session: 80, minutes: 75, segments };
+  window.DECK = { title: 'Caudata', session: 50, minutes: 75, segments };
 })();

@@ -92,7 +92,7 @@ Aves
 
     K.plate('moa', 'The moa', {
       min: 3,
-      head: { name: 'Moa', facts: 'Huynen et al. 2014' },
+      head: { name: 'Moa' },
       panels: [
         M('66cc3c69552346a289698511ad5c7386', SF('Moa nunui / South Island giant moa skeleton', 'Auckland Museum', 'CC BY-SA 4.0'), { label: '_Dinornis_: no wing bones', short: 'Giant moa skeleton', aspect: 4 / 3 }),
         I('Huynen2014_Fig1_moa-wing-and-tbx5-network.jpg', 'Huynen et al. 2014', { at: 1 }),
@@ -158,7 +158,7 @@ Aves
     /* ------------------------------------------------------------ feathers */
     K.plate('feathers', 'Feathers', {
       min: 4,
-      head: { name: 'Feathers', facts: 'Chang et al. 2009' },
+      head: { name: 'Feathers' },
       panels: [I('Chang2009_Fig1_reptile-scale-types.jpg', 'Chang et al. 2009')],
       foot: [
         { text: 'follicle' },
@@ -180,7 +180,7 @@ Aves
 
     K.plate('bone', 'Wing bones', {
       min: 2.5,
-      head: { name: 'Light bones', facts: 'Chin et al. 2017' },
+      head: { name: 'Light bones' },
       panels: [I('Chin2017_Fig2_wing-bone-loading.jpg', 'Chin et al. 2017')],
       foot: [{ text: 'air sacs inside the bone' }, { text: 'thin walls, wide tubes', at: 1 }, { text: 'laminar bone resists twisting', at: 2 }],
       side: true,
@@ -193,7 +193,7 @@ Aves
 
     K.plate('shoulder', 'Shoulder', {
       min: 4,
-      head: { name: 'Shoulder and keel', facts: 'Suzuki et al. 2014' },
+      head: { name: 'Shoulder and keel' },
       panels: [
         I('ph_Tinamus.jpg', '_Tinamus major_ · pkondrashov · iNaturalist · CC BY-NC', { label: 'great tinamou' }),
         I('Suzuki2014_Fig4_tinamou-sternum-keel.jpg', 'Tinamou · Suzuki et al. 2014'),
@@ -222,7 +222,7 @@ Aves
 
     K.plate('coupling', 'Automatic wrist', {
       min: 4,
-      head: { name: 'Elbow and wrist move together', facts: 'Chin et al. 2017' },
+      head: { name: 'Elbow and wrist move together' },
       panels: [
         I('F4_bird_wing_coupling.gif', '_Larus brachyrhynchus_ · KU Birds 67424 · MorphoSource 000476291'),
         I('Chin2017_Fig3_wing-muscles-EMG.jpg', 'Chin et al. 2017', { at: 2 })
@@ -238,7 +238,7 @@ Aves
 
     K.plate('flight-tree', 'Flight, three times', {
       tier: 2, min: 1.5,
-      head: { name: 'Birds and bats', facts: 'Chin et al. 2017' },
+      head: { name: 'Birds and bats' },
       panels: [I('Chin2017_Fig1_bird-bat-flight-phylogeny.jpg', 'Chin et al. 2017')],
       notes: []
     }),
@@ -304,7 +304,7 @@ Aves
 
     K.plate('hyoid', 'Tongue skeleton', {
       min: 4,
-      head: { name: 'Tongue skeleton', facts: 'Johnston 2014' },
+      head: { name: 'Tongue skeleton' },
       panels: [
         I('Johnston2014_Fig2_chicken-hyoid.jpg', 'Chicken · Johnston 2014'),
         I('Johnston2014_Fig3_swan-hyoid-horns.jpg', 'Swan · Johnston 2014', { at: 2 }),
@@ -432,5 +432,5 @@ Aves
     K.practiceTips({ lines: ['Order inside Neoaves: shown, not tested'] })
   ];
 
-  window.DECK = { title: 'Aves', session: 80, minutes: 55, segments };
+  window.DECK = { title: 'Aves', session: 50, minutes: 55, segments };
 })();
