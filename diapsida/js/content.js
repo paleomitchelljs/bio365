@@ -94,21 +94,45 @@ Diapsida
       ]
     }),
 
-    K.plate('hook', 'Two diapsids', {
-      min: 1,
-      head: { name: 'Two diapsids', facts: '_Sphenodon_ · _Chelydra_' },
-      panels: [I('WerneburgPreuschoft2024_Fig1_Sphenodon-Chelydra-temporal-terms.jpg', 'Werneburg & Preuschoft 2024')],
-      foot: [{ text: 'Two temporal fenestrae' }, { text: 'No temporal fenestrae', at: 1 }, { text: 'Both diapsids?', at: 2 }],
-      side: true,
+    K.sort('hook', 'Amniote skulls', {
+      min: 3,
+      groups: [
+        { key: 'ana', label: 'Anapsid: no openings', short: 'no openings', color: '#8c6d4f' },
+        { key: 'syn', label: 'Synapsid: one opening', short: 'one opening', color: '#2f6fd0' },
+        { key: 'di', label: 'Diapsid: two openings', short: 'two openings', color: '#23945a' },
+        { key: 'mod', label: 'Diapsid: bars lost', short: 'bars lost', color: '#9b4fb8' }
+      ],
+      items: [
+        Object.assign(I('sk_Dimetrodon.jpg'), { name: '_Dimetrodon_', group: 'syn' }),
+        Object.assign(I('sk_Caenolestes.jpg'), { name: '_Caenolestes_', gloss: '(shrew opossum)', group: 'syn' }),
+        Object.assign(I('sk_Elginia.jpg'), { name: '_Elginia_', gloss: '(pareiasaur)', group: 'ana' }),
+        Object.assign(I('sk_Sphenodon.jpg'), { name: '_Sphenodon_', gloss: '(tuatara)', group: 'di' }),
+        Object.assign(I('sk_Chamaeleo.jpg'), { name: '_Chamaeleo_', gloss: '(chameleon)', group: 'mod' }),
+        Object.assign(I('sk_Testudo.jpg'), { name: '_Testudo_', gloss: '(tortoise)', group: 'ana' }),
+        Object.assign(I('sk_Euparkeria.jpg'), { name: '_Euparkeria_', group: 'di' }),
+        Object.assign(I('sk_Corvus.jpg'), { name: '_Corvus_', gloss: '(raven)', group: 'mod' })
+      ],
+      mix: [3, 1, 5, 7, 0, 6, 2, 4],
+      tree: { n: 'Amniota', c: [
+        { n: 'Synapsida', c: [0, 1] },
+        { n: 'Reptilia', c: [2, { n: 'Diapsida', c: [
+          { n: 'Lepidosauria', c: [3, 4] },
+          { n: 'Archelosauria', c: [5, { n: 'Archosauria', c: [6, 7] }] }
+        ] }] }
+      ] },
       notes: [
-        "Werneburg & Preuschoft 2024, Fig. 1: same temporal-region bones labeled on both skulls",
+        "Sorted by temporal openings: anapsid (none), synapsid (one, lower), diapsid (two), diapsid with bars lost",
+        "On the tree: openings do not sort skulls into clades",
         [
-          "premaxilla, maxilla, jugal, quadratojugal, squamosal, postorbital, parietal, frontal, prefrontal, quadrate"
+          "Turtles: no openings, but nested in Diapsida (closed secondarily)",
+          "Squamates: lower bar lost; birds: postorbital bar reduced, openings merged with the orbit",
+          "Mammals: opening merged with the orbit; zygomatic arch = its lower border",
+          "Pareiasaurs (_Elginia_): parareptiles; no openings"
         ],
-        "_Sphenodon_: upper + lower temporal fenestrae; both bars complete",
-        "_Chelydra_: no temporal fenestrae; skull roof emarginated from behind",
-        "Both are diapsids: turtle fenestrae closed secondarily",
-        "Temporal openings outside amniotes: salamandrids (frontosquamosal arch, Caudata)"
+        "Turtles sister to archosaurs (Archelosauria; molecular data)",
+        "Temporal openings outside amniotes: salamandrids (frontosquamosal arch, Caudata)",
+        "Skulls: _Dimetrodon_, _Elginia_, _Euparkeria_: Abel 1919 · _Testudo_, _Chamaeleo_, _Caenolestes_: Encyclopaedia Britannica 1911 · all public domain",
+        "_Sphenodon_: Lizardperson, Wikimedia Commons, CC BY-SA 3.0 · _Corvus_: Eric Polk, Wikimedia Commons, CC BY-SA 4.0 (both mirrored)"
       ]
     }),
 
@@ -815,12 +839,11 @@ Diapsida
       min: 3,
       head: { name: 'Crocodilian heart', facts: '4 chambers (crocs are weird)' },
       panels: [
-        I('Cook2017_Fig13_three-arterial-trunks.jpg', 'Cook et al. 2017', { label: 'two aortas' }),
-        I('Cook2017_Fig10_foramen-of-Panizza.jpg', 'Cook et al. 2017', { label: 'foramen of Panizza', at: 1 })
+        I('fig_croc-heart.jpg', 'LittleJerry · Wikimedia Commons · CC BY-SA 4.0')
       ],
       foot: [{ text: 'Right & left aortic arches' }, { text: 'Foramen of Panizza!', at: 1 }, { text: 'Cog-teeth: right-to-left shunt', at: 2 }],
       notes: [
-        "Cook et al. 2017: _Crocodylus niloticus_",
+        "Figure: normal breathing vs. underwater (right-to-left shunt through the left aortic arch)",
         "Heart chambers",
         [
           "Turtles, _Sphenodon_, squamates: two atria, one ventricle (partly divided)",

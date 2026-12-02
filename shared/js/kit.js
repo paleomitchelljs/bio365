@@ -122,6 +122,12 @@
   K.clues = (id, title, def) => seg(id, title, Object.assign({ heading: title, min: 4 }, def), range(def.rows.length + 1),
     [{ kind: 'clues', box: def.box || BODY, rows: def.rows, px: def.px }]);
 
+  /* Pictures sorted into boxes, then put on a tree: build 0 mixed, 1 boxes, 2 tree.
+   * items [I(...) + {name, gloss, group}] in tree order; groups [{key, label, short, color}];
+   * tree {n, c: [index | subtree]}; mix: the jumbled order. */
+  K.sort = (id, title, def) => seg(id, title, Object.assign({ heading: title }, def), range(3),
+    [{ kind: 'sort', box: def.box || BODY, items: def.items, groups: def.groups, tree: def.tree, mix: def.mix }]);
+
   /* A table of terms. reveal 'col' | 'row' adds one per build. */
   K.grid = function (id, title, def) {
     const n = def.reveal === 'col' ? def.head.length - 1 : def.reveal === 'row' ? def.rows.length : 0;

@@ -10,6 +10,9 @@
  *           the live Sketchfab viewer replaces the GIF there, to turn and zoom; leaving the
  *           slide drops the viewers. For students going through the deck on their own.
  *   tips    Short lines (one per build if reveal) and an optional link card.
+ *   sort    Pictures that move between three layouts, one per build: mixed up; sorted
+ *           into labeled boxes (def.groups) by def.items[i].group; then lined up along the
+ *           top of a tree (def.tree), each still edged in its box's color.
  *
  * Plates (plate.js) also take def.mini, a wordless tree in the header with one clade lit,
  * and def.legend, a short key under the pictures. GIF panels restart when their slide
@@ -104,6 +107,85 @@
     return {
       show() {},
       hide() { tiles.forEach((t) => { const f = t.querySelector('iframe'); if (f) f.remove(); t.classList.remove('live'); }); }
+    };
+  };
+
+  D.parts.sort = function (def, host) {
+    const W = def.box[2], H = def.box[3], items = def.items, groups = def.groups;
+    const root = D.el('div', 'so', host);
+    const color = (g) => groups.find((x) => x.key === g).color;
+    const svgNS = 'http://www.w3.org/2000/svg';
+
+    /* boxes, drawn under the pictures */
+    const bw = (W - 20 * (groups.length + 1)) / groups.length;
+    const boxes = groups.map((g, k) => {
+      const e = D.el('div', 'so-box', root, `<div class="so-box-h">${D.fmt(g.label)}</div>`);
+      e.style.cssText = `left:${20 + k * (bw + 20)}px;top:0;width:${bw}px;height:${H - 6}px;--c:${g.color};`;
+      return e;
+    });
+
+    /* the tree, from the tips (in items order) down to the root */
+    const n = items.length, slot = W / n, tipH = 150, top = tipH + 18, legendH = def.legend === false ? 0 : 56;
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('class', 'so-tree'); svg.setAttribute('width', W); svg.setAttribute('height', H);
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`); root.appendChild(svg);
+    const height = (t) => typeof t === 'number' ? 0 : 1 + Math.max(...t.c.map(height));
+    const rootH = height(def.tree), step = (H - legendH - top - 20) / rootH;
+    const line = (x1, y1, x2, y2) => { const l = document.createElementNS(svgNS, 'line'); [['x1', x1], ['y1', y1], ['x2', x2], ['y2', y2]].forEach(([k, v]) => l.setAttribute(k, v)); svg.appendChild(l); };
+    const draw = (t) => {
+      if (typeof t === 'number') return { x: slot * (t + 0.5), y: top };
+      const kids = t.c.map(draw), y = top + height(t) * step;
+      const x = (kids[0].x + kids[kids.length - 1].x) / 2;
+      kids.forEach((k) => line(k.x, k.y, k.x, y));
+      line(kids[0].x, y, kids[kids.length - 1].x, y);
+      if (t.n) {
+        const tx = document.createElementNS(svgNS, 'text');
+        tx.setAttribute('x', x); tx.setAttribute('y', y + 30); tx.setAttribute('text-anchor', 'middle');
+        tx.textContent = t.n; svg.appendChild(tx);
+      }
+      return { x, y };
+    };
+    const r = draw(def.tree);
+    line(r.x, r.y, r.x, r.y + 14);
+    if (legendH) {
+      const lg = D.el('div', 'so-legend', root);
+      lg.style.cssText = `top:${H - legendH + 8}px;`;
+      groups.forEach((g) => D.el('span', '', lg, D.fmt(g.short || g.label)).style.setProperty('--c', g.color));
+    }
+
+    /* the pictures and where each sits in each layout */
+    const tiles = items.map((it) => {
+      const e = D.el('div', 'so-tile', root);
+      e.style.setProperty('--c', color(it.group));
+      const pic = D.el('div', 'so-pic', e);
+      const im = D.el('img', '', pic); im.src = it.src; im.alt = ''; im.draggable = false;
+      D.el('div', 'so-name', e, `<span class="so-g">${D.fmt(it.name)}</span>` + (it.gloss ? `<span class="so-gl"> ${D.fmt(it.gloss)}</span>` : ''));
+      return e;
+    });
+    const mix = def.mix || items.map((_, i) => i), cols = Math.ceil(n / 2);
+    const place = { 0: [], 1: [], 2: [] };
+    mix.forEach((i, k) => {
+      const cw = W / cols, ch = H / 2;
+      place[0][i] = { x: (k % cols) * cw + 14, y: Math.floor(k / cols) * ch + 10, w: cw - 28, h: ch - 26, f: 26 };
+    });
+    groups.forEach((g, k) => {
+      const mine = items.map((it, i) => it.group === g.key ? i : -1).filter((i) => i >= 0);
+      const ih = (H - 6 - 64 - 14 * (mine.length + 1)) / mine.length;
+      mine.forEach((i, j) => { place[1][i] = { x: 20 + k * (bw + 20) + 14, y: 64 + 14 + j * (ih + 14), w: bw - 28, h: ih, f: 24 }; });
+    });
+    items.forEach((_, i) => { place[2][i] = { x: slot * i + 6, y: 4, w: slot - 12, h: tipH, f: 21 }; });
+
+    return {
+      show(b) {
+        const st = Math.min(b, 2);
+        tiles.forEach((e, i) => {
+          const p = place[st][i];
+          e.style.cssText += `;left:${p.x}px;top:${p.y}px;width:${p.w}px;height:${p.h}px;font-size:${p.f}px;`;
+        });
+        root.classList.toggle('so-sorted', st >= 1);
+        root.classList.toggle('so-treed', st >= 2);
+        boxes.forEach((x) => x.classList.toggle('on', st === 1));
+      }
     };
   };
 

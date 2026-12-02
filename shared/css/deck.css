@@ -351,3 +351,24 @@ i { font-style: italic; }
 .tp-list em { font-style: normal; color: var(--accent-ink); }
 .tp-link { align-self: flex-start; display: flex; align-items: baseline; gap: 18px; padding: 14px 30px; border-radius: 36px; text-decoration: none; font: 600 30px var(--font-ui); color: var(--ink); background: var(--accent-soft); border: 3px solid var(--accent-ink); }
 .tp-link b { color: var(--accent-ink); }
+
+/* sort: pictures that move from a jumble, into boxes, onto a tree */
+.so { position: absolute; inset: 0; }
+.so-box { position: absolute; border: 3px solid var(--c); border-radius: 18px; background: var(--card); opacity: 0; transition: opacity 0.5s; }
+.so-box.on { opacity: 1; }
+.so-box-h { height: 64px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 10px; font: 700 26px/1.05 var(--font-ui); color: var(--ink); border-bottom: 3px solid var(--c); }
+.so-tile { position: absolute; display: flex; flex-direction: column; border: 3px solid var(--rule); border-radius: 12px; background: #fff; overflow: hidden;
+  transition: left 0.9s ease-in-out, top 0.9s ease-in-out, width 0.9s ease-in-out, height 0.9s ease-in-out, font-size 0.9s, border-color 0.5s; }
+.so-sorted .so-tile { border-color: var(--c); border-width: 4px; }
+.so-pic { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 6px; }
+.so-pic img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.so-name { flex: none; padding: 2px 8px 6px; text-align: center; font-weight: 600; line-height: 1.1; color: #17211d; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.so-treed .so-gl { display: none; }
+.so-tree { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 0.6s 0.6s; }
+.so-treed .so-tree { opacity: 1; }
+.so-tree line { stroke: var(--ink-2); stroke-width: 4; stroke-linecap: round; }
+.so-tree text { font: 700 24px var(--font-ui); fill: var(--ink); paint-order: stroke; stroke: var(--board); stroke-width: 8px; }
+.so-legend { position: absolute; left: 0; right: 0; display: flex; justify-content: center; gap: 26px; opacity: 0; transition: opacity 0.6s 0.6s; font: 600 22px var(--font-ui); color: var(--ink-2); }
+.so-treed .so-legend { opacity: 1; }
+.so-legend span::before { content: ''; display: inline-block; width: 18px; height: 18px; margin-right: 8px; vertical-align: -2px; border-radius: 4px; border: 4px solid var(--c); background: #fff; }
+.so-credit { position: absolute; right: 8px; bottom: -30px; font: 400 16px var(--font-ui); color: var(--muted); }
