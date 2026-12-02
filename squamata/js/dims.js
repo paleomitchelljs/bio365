@@ -48,5 +48,6 @@ window.DIMS = {
   "ph_Salvator.jpg": [1800, 1199],
   "ph_Tiliqua.jpg": [1800, 1350],
   "ph_Uromastyx.jpg": [1800, 1200],
-  "ph_Varanus-komodoensis.jpg": [1800, 1199]
+  "ph_Varanus-komodoensis.jpg": [1800, 1199],
+  "q11_lizsal.jpg": [1195, 776]
 };

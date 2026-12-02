@@ -102,6 +102,20 @@ Squamata
       ]
     }),
 
+    K.plate('lizsal', 'Salamander or lizard?', {
+      min: 2,
+      head: { name: 'Salamander or lizard?' },
+      panels: [I('q11_lizsal.jpg', '')],
+      foot: [{ text: 'scales or bare, moist skin', at: 1 }, { text: 'claws or none', at: 2 }, { text: 'ear opening', at: 3 }, { text: 'four fingers or five', at: 3 }],
+      side: true,
+      notes: [
+        'Ask the room first: which are salamanders? Colour and body shape are what fool people (the red-headed agamas and the red newts).',
+        'Answers, by my reading of the photos (check against your key): salamanders A, C, D, F, G, I; lizards B, E, H, J. A a bumpy dark newt; C green salamander (_Aneides_); D red-bellied newt (_Taricha_); F red eft; G a large stream salamander; I a plethodontid. B a girdled lizard (cordylid); E, H agamas; J an iguanian.',
+        'The cues are amniote traits from lecture 2: keratinized scales, claws; plus the lizard ear opening. Salamanders have four fingers, lizards five.',
+        '⚑ Photo sources not recorded (your exam-question composite; one panel carries a Gary Nafis credit, one Pierson Hill).'
+      ]
+    }),
+
     K.tree('tree', 'Squamata', {
       min: 4, src: SQUAMATA, subs: true,
       steps: [{}, { hi: ['Gekkota'] }, { hi: ['Toxicofera'] }, { hi: ['Serpentes'] }],
@@ -231,7 +245,7 @@ Squamata
 
     K.plate('postorbital', 'Postorbital bar', {
       min: 4,
-      head: { name: 'Tegu vs. monitor', facts: 'Dutel et al. 2021' },
+      head: { name: 'Tegu vs. monitor' },
       panels: [
         I('Dutel2021_Fig1_tegu-vs-monitor-skull.jpg', 'Dutel et al. 2021', { label: 'bar vs. ligament' }),
         I('Dutel2021_Fig3_postorbital-bar-strain.jpg', 'Dutel et al. 2021', { at: 2 })
@@ -246,7 +260,7 @@ Squamata
 
     K.plate('adductors', 'Snake jaw muscles', {
       min: 3,
-      head: { name: 'Lizard muscles, reorganized', facts: 'Johnston 2014' },
+      head: { name: 'Lizard muscles, reorganized' },
       panels: [I('Johnston2014_Fig2_lizard-vs-python-adductors.jpg', '_Ctenosaura_ vs. _Python_ · Johnston 2014')],
       foot: [{ text: 'same adductors, rearranged', m: 'a1' }, { text: 'lose the bone, lose its muscle', m: 'a1', at: 1 }, { text: 'closes', m: 'a1', at: 2 }, { text: 'opens', m: 'a2', at: 2 }],
       side: true,
@@ -259,7 +273,7 @@ Squamata
 
     K.plate('uromastyx', '_Uromastyx_', {
       tier: 2, min: 2,
-      head: { name: '_Uromastyx_', facts: 'Herrel & De Vree 2009' },
+      head: { name: '_Uromastyx_' },
       panels: [
         I('ph_Uromastyx.jpg', '_Uromastyx dispar_ · Rodrigo Bustos Gil · iNaturalist · CC BY-NC', { label: 'spiny-tailed lizard' }),
         I('HerrelDeVree2009_Fig1_Uromastyx-jaw-muscles.jpg', 'Herrel & De Vree 2009')
@@ -272,7 +286,7 @@ Squamata
     /* ------------------------------------------------------------ tongues */
     K.plate('chameleon', 'Chameleon tongue', {
       min: 4,
-      head: { name: 'Projectile tongue', facts: 'Herrel et al. 2001' },
+      head: { name: 'Projectile tongue' },
       panels: [
         I('ph_Chamaeleo.jpg', '_Chamaeleo calyptratus_ · Bobby Bok · iNaturalist · CC BY-NC', { label: 'veiled chameleon' }),
         I('D07_chameleon_tongue.gif', 'Schematic after Herrel et al. 2001'),
@@ -290,7 +304,7 @@ Squamata
 
     K.plate('chameleon2', 'Chameleon tongue muscles', {
       tier: 2, min: 1.5,
-      head: { name: 'Tongue muscles', facts: 'Herrel et al. 2001' },
+      head: { name: 'Tongue muscles' },
       panels: [
         I('Herrel2001_Fig2_chameleon-tongue-muscles.jpg', 'Herrel et al. 2001'),
         M('b91eed53c39a4b348049d87f5665ee18', '"Tongue muscles of adult female veiled chameleon" · The Leavey Lab · Sketchfab', { label: 'the same muscles in 3D', short: 'Chameleon tongue muscles', aspect: 1 })
@@ -304,7 +318,7 @@ Squamata
 
     K.plate('cham-limbs', 'Chameleon feet', {
       min: 3,
-      head: { name: 'Zygodactyl feet', facts: 'Molnar et al. 2017' },
+      head: { name: 'Zygodactyl feet' },
       panels: [
         I('Molnar2017_Fig1_chameleon-forelimb-skeleton.jpg', 'Molnar et al. 2017'),
         I('Molnar2017_Fig3_chameleon-hindlimb-skeleton.jpg', 'Molnar et al. 2017', { at: 1 })
@@ -319,7 +333,7 @@ Squamata
 
     K.plate('varanid', 'Big monitors', {
       min: 3,
-      head: { name: 'Staying sprawled', facts: 'Dick & Clemente 2016' },
+      head: { name: 'Staying sprawled' },
       panels: [
         I('DickClemente2016_Fig2_varanid-hindlimb-muscles.jpg', 'Dick & Clemente 2016'),
         I('D09_sprawl_to_erect.gif', 'Schematic', { at: 2 })
@@ -334,7 +348,7 @@ Squamata
 
     K.plate('komodo', 'Komodo forelimb', {
       min: 2.5,
-      head: { name: '_Varanus komodoensis_', facts: 'Kepa et al. 2023' },
+      head: { name: '_Varanus komodoensis_' },
       panels: [
         I('Kepa2023_Fig1_Komodo-forelimb-xray.jpg', 'Kepa et al. 2023'),
         I('Kepa2023_Fig4_Komodo-forelimb-muscles.jpg', 'Kepa et al. 2023', { at: 1 })
@@ -348,7 +362,7 @@ Squamata
 
     K.plate('shoulder', 'Shoulder', {
       min: 3,
-      head: { name: 'Tegu and opossum', facts: 'Fahn-Lai, Biewener & Pierce 2020' },
+      head: { name: 'Tegu and opossum' },
       panels: [
         I('FahnLai2020_Fig2_tegu-vs-opossum-shoulder.jpg', 'Fahn-Lai, Biewener & Pierce 2020'),
         I('F2_lizard_forelimb.gif', '_Varanus prasinus_ · UF Herp 71411 · oVert · MorphoSource 000600648', { at: 2 })
@@ -360,7 +374,7 @@ Squamata
 
     K.plate('plexus', 'Brachial plexus', {
       tier: 2, min: 1,
-      head: { name: 'Brachial plexus', facts: 'Navarro et al. 2023' },
+      head: { name: 'Brachial plexus' },
       panels: [I('Navarro2023_Fig1_Liolaemus-brachial-plexus.jpg', '_Liolaemus_ · Navarro et al. 2023')],
       foot: [{ text: 'limb nerves: spinal nerves ~6–10' }],
       side: true,
@@ -419,7 +433,7 @@ Squamata
 
     K.plate('bitis', 'Supranasal sac', {
       min: 2,
-      head: { name: '_Bitis_ supranasal sac', facts: 'York, Silver & Smith 1998' },
+      head: { name: '_Bitis_ supranasal sac' },
       panels: [
         I('ph_Bitis.jpg', '_Bitis gabonica_ · Heinrich Human · iNaturalist · CC BY-NC', { label: 'Gaboon viper' }),
         I('York1998_Fig1_Bitis-supranasal-sac.jpg', 'York, Silver & Smith 1998')
@@ -513,5 +527,5 @@ Squamata
     K.practiceTips({ lines: ['Snakes and amphisbaenians sit *inside* lizards'] })
   ];
 
-  window.DECK = { title: 'Squamata', session: 80, minutes: 68, segments };
+  window.DECK = { title: 'Squamata', session: 50, minutes: 68, segments };
 })();
