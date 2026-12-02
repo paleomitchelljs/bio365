@@ -189,7 +189,7 @@ Gnathostomata
     K.plate('trunk', 'Trunk', {
       min: 3,
       head: { name: 'Trunk' },
-      panels: [I('D10_spine_flexion.gif', 'Schematic')],
+      panels: [I('D10_spine_flexion.gif', '')],
       foot: [{ text: 'muscular diaphragm', m: 'hypax' }, { text: 'nerve from the neck: C3–C5', at: 1 }, { text: 'no lumbar ribs: back bends', at: 2 }, { text: '7 neck vertebrae', at: 3 }],
       side: true,
       legend: SHORTEN,
@@ -249,7 +249,7 @@ Gnathostomata
       head: { name: 'Mammal forelimb' },
       panels: [
         I('F5_mammal_forelimb.gif', '_Lenothrix canus_ · AMNH M-240359 · MorphoSource 000602402'),
-        I('D09_sprawl_to_erect.gif', 'Schematic', { at: 1 })
+        I('D09_sprawl_to_erect.gif', '', { at: 1 })
       ],
       legend: SHORTEN,
       notes: [

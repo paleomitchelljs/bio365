@@ -324,7 +324,7 @@ Aves
     K.plate('air', 'Air sacs', {
       min: 5,
       head: { name: 'A lung that doesn\'t move' },
-      panels: [I('D08_bird_air_sacs.gif', 'Schematic')],
+      panels: [I('D08_bird_air_sacs.gif', '')],
       foot: [{ text: 'air sacs: bellows' }, { text: 'one breath takes two cycles', at: 1 }, { text: 'blood crosses the airflow', at: 2 }, { text: 'one-way flow: also alligators, monitors', at: 3 }],
       side: true,
       notes: [

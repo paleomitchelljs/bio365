@@ -260,7 +260,7 @@ Diapsida
         ['Skin', 'Keratin in skin', 'Thin: cutaneous respiration'],
         ['Digits', 'Claws', 'No claws'],
         ['Breathing', 'Ribs used to breathe (costal)', 'Buccal pump'],
-        ['Kidneys', 'Metanephric', 'Opisthonephric']
+        ['Kidneys', 'Metanephric', 'Mesonephric (opisthonephric)']
       ],
       notes: [
         "Keratinized (cornified) epidermis: keratin + keratin-associated proteins; reduces water loss",
@@ -466,7 +466,7 @@ Diapsida
       min: 2.5,
       head: { name: 'Breathing in a box' },
       panels: [
-        I('turtle-breathing-rest.svg', 'Schematic after Lyson et al. 2014', { swap: [{ src: 'turtle-breathing-out.svg', at: 1 }, { src: 'turtle-breathing-in.svg', at: 2 }, { src: 'turtle-breathing-pulm.svg', at: 3 }] })
+        I('turtle-breathing-rest.svg', '', { swap: [{ src: 'turtle-breathing-out.svg', at: 1 }, { src: 'turtle-breathing-in.svg', at: 2 }, { src: 'turtle-breathing-pulm.svg', at: 3 }] })
       ],
       foot: [
         { text: 'Out: transversus squeezes', m: 'hypax', at: 1 },
@@ -490,7 +490,7 @@ Diapsida
         "Pulmonalis: sheet around the lung; function unresolved",
         "Hypaxials: spinal nerves",
         "Aquatic turtles: cloacal bursae for gas exchange",
-        "Schematic drawn for this deck after Lyson et al. 2014 (tools/draw_turtle_breathing.py); red = active muscle"
+        "Red = active muscle (after Lyson et al. 2014)"
       ]
     }),
 
@@ -560,7 +560,7 @@ Diapsida
       min: 2,
       head: { name: 'Pleurodira vs. Cryptodira', facts: 'hiding the head' },
       panels: [
-        I('turtle-neck-out.svg', 'Drawn for this deck', { swap: [{ src: 'turtle-neck-crypto.svg', at: 1 }, { src: 'turtle-neck-both.svg', at: 2 }] })
+        I('turtle-neck-out.svg', '', { swap: [{ src: 'turtle-neck-crypto.svg', at: 1 }, { src: 'turtle-neck-both.svg', at: 2 }] })
       ],
       foot: [
         { text: 'Akinetic skull, braced two ways', at: 3 },
@@ -584,8 +584,7 @@ Diapsida
           "Cryptodira: epipterygoid (= mammalian alisphenoid) braces the braincase wall",
           "Pleurodira: descending flange of the parietal"
         ],
-        "Jaw-adductor trochlea (pulley): otic region in cryptodires, pterygoid in pleurodires; not homologous",
-        "Drawn for this deck (tools/draw_turtle_necks.py): 8 cervical vertebrae along one curve"
+        "Jaw-adductor trochlea (pulley): otic region in cryptodires, pterygoid in pleurodires; not homologous"
       ]
     }),
 

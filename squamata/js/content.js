@@ -343,7 +343,7 @@ Squamata
       head: { name: 'Projectile tongue' },
       panels: [
         I('ph_Chamaeleo.jpg', '_Chamaeleo calyptratus_ · Bobby Bok · iNaturalist · CC BY-NC', { label: 'veiled chameleon' }),
-        I('D07_chameleon_tongue.gif', 'Schematic after Herrel et al. 2001'),
+        I('D07_chameleon_tongue.gif', ''),
         I('Herrel2001_Fig1_chameleon-hyolingual.jpg', 'Herrel et al. 2001', { at: 1 })
       ],
       foot: [{ text: 'rides a spike of the hyoid', at: 1 }, { text: 'accelerator: squeezes it off', m: 'hb', at: 2 }, { text: 'collagen spring', at: 2 }, { text: 'hyoglossus: reels it back', m: 'hb', at: 3 }],
@@ -401,7 +401,7 @@ Squamata
       head: { name: 'Staying sprawled' },
       panels: [
         I('DickClemente2016_Fig2_varanid-hindlimb-muscles.jpg', 'Dick & Clemente 2016'),
-        I('D09_sprawl_to_erect.gif', 'Schematic', { at: 2 })
+        I('D09_sprawl_to_erect.gif', '', { at: 2 })
       ],
       foot: [{ text: '~5,000× mass range, still sprawled' }, { text: 'big ones: disproportionately more muscle', m: 'limb', at: 1 }],
       notes: [
@@ -477,7 +477,7 @@ Squamata
       min: 3, mini: sn('Serpentes'),
       head: { name: 'Swallowing by ratchet' },
       panels: [
-        I('D06_snake_pterygoid_walk.gif', 'Schematic'),
+        I('D06_snake_pterygoid_walk.gif', ''),
         M('10e2cf546ee143a0b640efe07ef53690', SF('Skull of Python regius (ball python)', 'GigaScience'), { label: 'ball python skull', short: 'Ball python skull', at: 1, aspect: 16 / 10 })
       ],
       foot: [{ text: 'jaw halves unjoined at the chin', at: 1 }, { text: 'quadrate swings', at: 1 }, { text: 'left, right, left: "pterygoid walk"', at: 2 }],
@@ -549,7 +549,7 @@ Squamata
       head: { name: 'Fangs' },
       panels: [
         I('ph_Crotalus.jpg', '_Crotalus atrox_ · el_gallo · iNaturalist · CC BY-NC', { label: 'western diamondback' }),
-        I('D05_viper_fang_erection.gif', 'Schematic'),
+        I('D05_viper_fang_erection.gif', ''),
         M('44184573b60c483fbae54b6e4db56d10', '"Mexican Small Headed Rattlesnake Skull Anatomy" · Blackburn Lab · Sketchfab', { label: 'rattlesnake skull, bones colored', short: 'Rattlesnake skull', at: 1, aspect: 16 / 10 })
       ],
       foot: [{ text: 'maxilla rotates the fang forward' }, { text: 'hollow, hinged fangs (solenoglyph)', at: 1 }],

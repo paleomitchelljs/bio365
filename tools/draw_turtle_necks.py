@@ -60,7 +60,6 @@ def neck(knots, scale=1.0):
     ang = math.degrees(math.atan2(yb - ya, xb - xa))
     o.append(f'<g transform="translate({xb:.1f},{yb:.1f}) rotate({ang:.1f}) scale({scale})">'
              f'<ellipse cx="26" cy="0" rx="36" ry="22" fill="{SKIN}" stroke="{SKIN_EDGE}" stroke-width="2.5"/>'
-             f'<path d="M50,-8 L66,2 L50,10" fill="none" stroke="{SKIN_EDGE}" stroke-width="3" stroke-linejoin="round"/>'
              f'<circle cx="36" cy="-7" r="4.5" fill="{INK}"/></g>')
     return ''.join(o)
 
@@ -86,7 +85,6 @@ def cryptodire(retracted):
     o.append(f'<path d="M222,402 C232,190 548,170 580,402 Z" fill="{SHELL}" fill-opacity="{0.55 if retracted else 1}" stroke="{SHELL_EDGE}" stroke-width="3"/>')
     o.append(f'<rect x="230" y="402" width="344" height="18" rx="4" fill="{SHELL}" stroke="{SHELL_EDGE}" stroke-width="2.5"/>')
     if retracted:
-        o.append(f'<text x="400" y="230" text-anchor="middle" font-size="22" fill="{SHELL_EDGE}">shell see-through</text>')
         o.append(f'<text x="420" y="520" text-anchor="middle" font-size="26" font-weight="700" fill="{RED}">S-bend in the vertical plane</text>')
     return ''.join(o)
 
