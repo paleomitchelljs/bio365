@@ -381,7 +381,7 @@ Gnathostomata
       head: { name: 'Epipubic bones' },
       panels: [
         I('ReillyWhite2003_Fig1_epipubic-cross-couplet.jpg', 'Reilly & White 2003'),
-        I('D11_epipubic_cross_couplet.gif', 'Schematic after Reilly & White 2003', { at: 1 })
+        I('D11_epipubic_cross_couplet.gif', '', { at: 1 })
       ],
       foot: [{ text: 'both sexes have them' }, { text: 'brace the trunk when walking', m: 'hypax', at: 1 }, { text: 'not pouch bones', at: 2 }],
       notes: [

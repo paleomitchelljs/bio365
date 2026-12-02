@@ -642,7 +642,7 @@ Diapsida
       head: { name: 'Testudines: Pleurodira', facts: '_Chelus_, the matamata' },
       panels: [
         I('ph_Chelus.jpg', '_Chelus fimbriata_ · Maël Dewynter · iNaturalist · CC BY-NC', { label: 'matamata' }),
-        I('D03_matamata_suction.gif', 'Schematic after Lemell et al. 2002', { at: 1 })
+        I('D03_matamata_suction.gif', '', { at: 1 })
       ],
       foot: [{ text: 'Mouth open in 20 ms', at: 1 }, { text: 'Suction feeding!', at: 1 }, { text: 'Huge hyoid, vestigial tongue', at: 2 }],
       notes: [
@@ -856,7 +856,7 @@ Diapsida
     K.plate('piston', 'Hepatic piston', {
       min: 3,
       head: { name: 'Crocodilian lungs', facts: 'unidirectional flow + hepatic piston' },
-      panels: [I('D04_croc_hepatic_piston.gif', 'Schematic after Farmer & Carrier 2000', { label: 'diaphragmaticus' })],
+      panels: [I('D04_croc_hepatic_piston.gif', '', { label: 'diaphragmaticus' })],
       foot: [{ text: 'Pubis + gastralia pull the liver back', at: 1 }, { text: 'Unidirectional flow', at: 2 }],
       legend: SHORTEN,
       side: true,
