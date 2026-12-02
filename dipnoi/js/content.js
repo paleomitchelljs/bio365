@@ -80,7 +80,8 @@ Osteichthyes
       head: { name: 'Dipnoi', facts: '3 genera' },
       panels: [
         I('fig_lungfish-drawings.jpg', 'Encyclopaedia Britannica 2011'),
-        I('ph_Protopterus.jpg', '_Protopterus_', { label: 'African lungfish', at: 1 })
+        I('ph_Protopterus.jpg', '_Protopterus_', { label: 'African lungfish', at: 1 }),
+        I('ph_lungfish-face.jpg', 'Lungfish', { at: 1 })
       ],
       foot: [
         { text: '_Neoceratodus_: proper lobed fins' },
@@ -303,14 +304,14 @@ Osteichthyes
     K.plate('arches', 'Aortic arches', {
       min: 1,
       head: { name: 'Dipnoi: Aortic arches' },
-      panels: [I('fig_lungfish-aortic-arches.jpg', '_Protopterus_ and _Neoceratodus_, after Jollie 1962')],
-      foot: [{ text: 'Pulmonary artery from the 6th arch' }],
-      side: true,
+      panels: [I('fig_lungfish-aortic-arches.jpg', '_Protopterus_ and _Neoceratodus_, after Jollie 1962'), I('fig_Protopterus-veins.jpg', '_Protopterus_ veins, after Parker & Haswell', { at: 1 })],
+      foot: [{ text: 'Pulmonary artery from the 6th arch' }, { text: 'Pulmonary vein back to the heart', at: 1 }],
       notes: [
         "Afferent branchial arteries from the ventral aorta to each arch",
         "Pulmonary artery: from the 6th arch, as in tetrapods",
         "_Protopterus_: gills reduced on arches 3–4; blood bypasses them",
-        "Figure: 2026 BIOL 440 slides (Lec08, slide 22), Fig. 6.41"
+        "Veins: inferior vena cava (new in lungfish and tetrapods) alongside posterior cardinals; hepatic portal and renal portal systems",
+        "Figures: 2026 BIOL 440 slides (Lec08, slide 22), Figs. 6.41–6.42"
       ]
     }),
 
@@ -353,8 +354,79 @@ Osteichthyes
       ]
     }),
 
+    K.plate('head-muscles', 'Head muscles', {
+      min: 1.5,
+      head: { name: 'Head muscles', facts: 'bichir · lungfish' },
+      panels: [
+        I('fig_head-muscles-Polypterus.jpg', '_Polypterus senegalus_'),
+        I('fig_head-muscles-Polypterus-Lepidosiren.jpg', 'Diogo 2008, after Lauder 1980 and Bemis & Lauder 1986', { at: 1 })
+      ],
+      foot: [
+        { text: 'Adductor mandibulae closes', m: 'a1' },
+        { text: 'Depressor mandibulae opens', m: 'a2', at: 1 },
+        { text: 'Sternohyoideus pulls the hyoid back', m: 'hb', at: 2 }
+      ],
+      notes: [
+        "Left: _Polypterus senegalus_; right: _Lepidosiren paradoxa_",
+        "Lungfish: depressor mandibulae (arch 2, CN VII) opens the jaw, as in tetrapods",
+        [
+          "Actinopterygians: levator operculi + hyoid linkage open the jaw"
+        ],
+        "Adductor mandibulae (arch 1, CN V): closes",
+        "Intermandibularis (arch 1), interhyoideus (arch 2)",
+        "Sternohyoideus, coracomandibularis: hypobranchial (spinal nerves)",
+        "Figure: 2026 BIOL 440 slides (Lec08, slide 23)"
+      ]
+    }),
+
+    K.plate('head-muscles-2', 'Head muscles from below', {
+      min: 1.5,
+      head: { name: 'Head muscles', facts: 'zebrafish · coelacanth' },
+      panels: [I('fig_head-muscles-Danio.jpg', '_Danio rerio_, ventral'), I('fig_head-muscles-Latimeria.jpg', '_Latimeria chalumnae_, ventral', { at: 1 })],
+      foot: [{ text: 'Sternohyoideus pulls the hyoid back', m: 'hb' }, { text: 'Coracomandibularis: jaw to chest', m: 'hb', at: 1 }],
+      notes: [
+        "_Danio_: hyohyoidei (arch 2), intermandibularis (arch 1), protractor hyoidei, sternohyoideus (SH)",
+        "_Latimeria_: superficial muscles after removing the gular plate; coracomandibularis (CM) kept, as in lungfish and tetrapods",
+        "The source caption labels _Latimeria_ as Cladistia; it is Actinistia",
+        "Figures: 2026 BIOL 440 slides (Lec08, slide 24); Diogo 2008"
+      ]
+    }),
+
     /* ============================================================ fins to limbs */
     K.part('p-limb', 'Fins to limbs'),
+
+    K.grid('limb-muscles', 'Key tetrapod limb muscles', {
+      min: 3, reveal: 'row', px: 32,
+      head: ['', 'Forelimb', 'Hindlimb'],
+      rows: [
+        ['Retract', 'Latissimus dorsi', 'Caudofemoralis (mammals: gluteals)'],
+        ['Protract', 'Deltoid · Supracoracoideus', 'Puboischiofemoralis internus (PIFI)'],
+        ['Adduct', 'Pectoralis · Coracobrachialis', 'Adductors · PIFE'],
+        ['Extend elbow / knee', 'Triceps', 'Quadriceps'],
+        ['Flex elbow / knee', 'Biceps · Brachialis', 'Hamstrings · Tibialis']
+      ],
+      notes: [
+        "Retractors: power the push; large. Protractors: swing the limb forward; smaller",
+        "Supracoracoideus → supraspinatus + infraspinatus in mammals",
+        "PIFI → iliopsoas in mammals",
+        "PIFE: puboischiofemoralis externus; adductors: pubofemoralis (magnus), pubotibialis (longus)",
+        "Hamstrings: ischioflexorius (semimembranosus), puboischiotibialis (semitendinosus), gracilis, iliofibularis (biceps femoris)",
+        "Mammals lose the caudofemoralis; gluteals retract the hindlimb",
+        "Table: 2026 BIOL 440 slides (Lec08, slide 25)"
+      ]
+    }),
+
+    K.plate('fin-tree', 'Tetrapoda!', {
+      min: 2,
+      head: { name: 'Tetrapoda!', facts: 'fin muscles to limb muscles' },
+      panels: [I('fig_limb-muscles-tree.jpg', 'Fin and limb muscles across sarcopterygians'), I('fig_pectoral-muscles-fish-tetrapod.jpg', 'Pectoral muscles: fish to tetrapod', { at: 1 })],
+      foot: [{ text: 'Few masses in fish' }, { text: 'Many muscles in tetrapods', at: 1 }],
+      notes: [
+        "Muscle groups traced across coelacanth, lungfish, stem tetrapods, salamanders, amniotes: same masses subdivided",
+        "Dorsal (red) and ventral (green) masses in the fin; split into many named muscles in the limb",
+        "Figures: 2026 BIOL 440 slides (Lec08, slides 26–27); sources not recorded"
+      ]
+    }),
 
     K.plate('fin-muscles', 'Fin muscles to limb muscles', {
       min: 3,
@@ -389,49 +461,6 @@ Osteichthyes
         "Four ancestral masses: deep ventral, superficial ventral, deep dorsal, superficial dorsal",
         "Nodes 1–5: Sarcopterygii → Tetrapodomorpha → Elpistostegalia → Tetrapoda → crown Tetrapoda",
         "Most splitting happens at the origin of digits and crown tetrapods"
-      ]
-    }),
-
-    K.grid('limb-muscles', 'Key tetrapod limb muscles', {
-      min: 3, reveal: 'row', px: 32,
-      head: ['', 'Forelimb', 'Hindlimb'],
-      rows: [
-        ['Retract', 'Latissimus dorsi', 'Caudofemoralis (mammals: gluteals)'],
-        ['Protract', 'Deltoid · Supracoracoideus', 'Puboischiofemoralis internus (PIFI)'],
-        ['Adduct', 'Pectoralis · Coracobrachialis', 'Adductors · PIFE'],
-        ['Extend elbow / knee', 'Triceps', 'Quadriceps'],
-        ['Flex elbow / knee', 'Biceps · Brachialis', 'Hamstrings · Tibialis']
-      ],
-      notes: [
-        "Retractors: power the push; large. Protractors: swing the limb forward; smaller",
-        "Supracoracoideus → supraspinatus + infraspinatus in mammals",
-        "PIFI → iliopsoas in mammals",
-        "PIFE: puboischiofemoralis externus; adductors: pubofemoralis (magnus), pubotibialis (longus)",
-        "Hamstrings: ischioflexorius (semimembranosus), puboischiotibialis (semitendinosus), gracilis, iliofibularis (biceps femoris)",
-        "Mammals lose the caudofemoralis; gluteals retract the hindlimb",
-        "Table: 2026 BIOL 440 slides (Lec08, slide 25)"
-      ]
-    }),
-
-    K.plate('head-muscles', 'Head muscles', {
-      min: 1.5,
-      head: { name: 'Head muscles', facts: 'bichir · lungfish' },
-      panels: [I('fig_head-muscles-Polypterus-Lepidosiren.jpg', 'Diogo 2008, after Lauder 1980 and Bemis & Lauder 1986')],
-      foot: [
-        { text: 'Adductor mandibulae closes', m: 'a1' },
-        { text: 'Depressor mandibulae opens', m: 'a2', at: 1 },
-        { text: 'Sternohyoideus pulls the hyoid back', m: 'hb', at: 2 }
-      ],
-      notes: [
-        "Left: _Polypterus senegalus_; right: _Lepidosiren paradoxa_",
-        "Lungfish: depressor mandibulae (arch 2, CN VII) opens the jaw, as in tetrapods",
-        [
-          "Actinopterygians: levator operculi + hyoid linkage open the jaw"
-        ],
-        "Adductor mandibulae (arch 1, CN V): closes",
-        "Intermandibularis (arch 1), interhyoideus (arch 2)",
-        "Sternohyoideus, coracomandibularis: hypobranchial (spinal nerves)",
-        "Figure: 2026 BIOL 440 slides (Lec08, slide 23)"
       ]
     }),
 
@@ -482,5 +511,5 @@ Osteichthyes
     K.models('models', '3D models', { notes: ["All 3D models in the deck, live (Sketchfab; needs the network)"] })
   ];
 
-  window.DECK = { title: 'Dipnoi', session: 50, minutes: 30, segments };
+  window.DECK = { title: 'Dipnoi', session: 50, minutes: 43, segments };
 })();

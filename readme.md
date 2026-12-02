@@ -8,9 +8,9 @@ the lectures and links to the phylogeny practice site (jonsmitchell.com/phylo).
 
 | Folder | Lecture |
 |---|---|
-| [`cyclostomata/`](cyclostomata/) | Hagfish and lampreys |
-| [`chondrichthyes/`](chondrichthyes/) | Chimaeras, sharks and rays (parts of six classes in 2026, condensed to one) |
-| [`actinopterygii/`](actinopterygii/) | Ray-finned fish (four classes in 2026, condensed to one) |
+| [`cyclostomata/`](cyclostomata/) | Hagfish and lampreys, with their anatomy (the 2026 PowerPoint, slide for slide) |
+| [`chondrichthyes/`](chondrichthyes/) | Chimaeras, sharks and rays, with the organ-system slides (the 2026 PowerPoint, slide for slide) |
+| [`actinopterygii/`](actinopterygii/) | Ray-finned fish (the 2026 PowerPoint, slide for slide) |
 | [`actinistia/`](actinistia/) | Sarcopterygii and coelacanths (first part of one class with Dipnoi) |
 | [`dipnoi/`](dipnoi/) | Lungfish (second part of that class) |
 | [`caudata/`](caudata/) | 1. Salamanders |
