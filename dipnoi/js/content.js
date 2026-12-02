@@ -387,7 +387,6 @@ Osteichthyes
       notes: [
         "_Danio_: hyohyoidei (arch 2), intermandibularis (arch 1), protractor hyoidei, sternohyoideus (SH)",
         "_Latimeria_: superficial muscles after removing the gular plate; coracomandibularis (CM) kept, as in lungfish and tetrapods",
-        "The source caption labels _Latimeria_ as Cladistia; it is Actinistia",
         "Figures: 2026 BIOL 440 slides (Lec08, slide 24); Diogo 2008"
       ]
     }),
@@ -446,7 +445,7 @@ Osteichthyes
         "_Neoceratodus_: segmented dorsal (red) and ventral (green) muscle masses along the fin",
         "Dorsal (abductor) mass → extensors and retractors: latissimus dorsi, deltoid, triceps, forearm extensors",
         "Ventral (adductor) mass → flexors and adductors: pectoralis, coracobrachialis, biceps, brachialis, forearm flexors",
-        "Rule: extensors dorsal, flexors ventral (back of the hand vs. palm)",
+        "Extensors dorsal, flexors ventral (back of the hand vs. palm)",
         "Model: _Neoceratodus_ pectoral fin endoskeleton, Tom Stewart (Sketchfab), CC BY-NC 4.0"
       ]
     }),

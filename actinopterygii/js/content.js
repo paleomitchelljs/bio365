@@ -44,7 +44,7 @@ Actinopterygii
       steps: [{}, { hi: ['Osteichthyes'] }, { hi: ['Actinopterygii'] }],
       notes: [
         "Osteichthyes: Actinopterygii + Sarcopterygii",
-        "\"Fish\" to most people = Actinopterygii; sharks and rays are fish only in the sense that we are",
+        "Actinopterygii: most of the animals called fish",
         ">30,000 species, probably >40,000: about half of all vertebrates"
       ]
     }),
@@ -257,7 +257,6 @@ Actinopterygii
         "Inner ear: hair cells in the semicircular canals, utricle, saccule, lagena; vestibulocochlear nerve (CN VIII)",
         "Otolith organs: a mineral mass on a membrane over hair cells; gravity and linear acceleration",
         "Three semicircular canals at right angles: rotation in each plane (lampreys two, hagfish one)",
-        "How you know if you're upside-down",
         "Pictures: 2026 BIOL 440 slides (Lec07, slide 15); fish figure from a ResearchGate paper on acoustic conditioning of fish"
       ]
     }),
@@ -492,7 +491,7 @@ Actinopterygii
           "Suction from hyoid depression and pectoral girdle retraction draws prey in as the jaws close",
           "Lateral snap of the long jaws"
         ],
-        "Textbook view: gars are pure ram/snap biters; suction is part of every strike",
+        "Suction is part of every gar strike",
         "Snapping is a tetrapod-like bite; in water a closing jaw pushes water and prey away, so suction offsets it",
         "Sternohyoideus (hypobranchial) depresses the hyoid; opercular expansion continues the flow as the jaws close",
         "GIF: 2026 BIOL 440 slides (Lec07, slide 30); source not recorded"
@@ -600,7 +599,7 @@ Actinopterygii
       foot: [{ text: 'Weakly electric' }, { text: 'Swims with the dorsal fin', at: 1 }],
       notes: [
         "_Gymnarchus niloticus_: one species; African fresh water; to ~1.5 m",
-        "Famous for weak electrical ability: electrolocation",
+        "Weakly electric: electrolocation",
         "Body held straight; undulates the long dorsal fin, forward or backward; no anal or pelvic fins",
         L7(36)
       ]
@@ -647,7 +646,7 @@ Actinopterygii
         ],
         "Passive electrolocation: ampullary receptors sense fields of other animals",
         "Sukhum et al. 2018, Fig. 1: cerebellum enlarged in mormyroids; brain regions coloured (CB red, OB blue, TEL magenta, OT yellow, HB green)",
-        "Play behaviour reported (ball pushing, carrying objects); play builds circuitry for new situations",
+        "Play behaviour reported (ball pushing, carrying objects)",
         "Electric signals for courtship, territory and coordinating schools",
         L7(38)
       ]
@@ -680,7 +679,7 @@ Actinopterygii
       foot: [{ text: 'Leptocephalus larva!', at: 1 }, { text: 'Eels, morays, tarpon, ladyfish', at: 1 }],
       notes: [
         "Synapomorphy: leptocephalus larva: transparent, leaf-shaped, months in the plankton",
-        "Tarpon (_Megalops_): a great gamefish; air-breathing swim bladder; _The Old Man and the Sea_",
+        "Tarpon (_Megalops_): sport fish; air-breathing swim bladder",
         "_Elops_ (ladyfish): names the group",
         "Gulper eels (_Eurypharynx_, _Saccopharynx_): deep sea; huge mouth, tiny eyes",
         "~1,000 species",
@@ -733,9 +732,6 @@ Actinopterygii
         "Pharyngeal jaws: upper (pharyngobranchial) and lower (ceratobranchial 5) tooth plates on the last gill arches",
         "Morays: launched forward into the oral cavity, grip prey, retract it into the oesophagus (Mehta & Wainwright 2007)",
         "Johnson 2019, Fig. 7: _Muraena argus_ in situ; levator internus 1 (LI1) originates in the epaxialis; sternohyoideus (Sph) and pharyngocleithralis (Pcl)",
-        [
-          "Corrects muscle insertions in Mehta & Wainwright's drawing"
-        ],
         "Narrow head, no suction expansion; pharyngeal jaws do the transport",
         "Slide 45 video: moray pharyngeal jaws in action",
         "Pictures: 2026 BIOL 440 slides (Lec07, slides 43–44); sources not recorded"
@@ -949,7 +945,6 @@ Actinopterygii
       panels: [I('ph_catfish-face.jpg', 'Catfish'), I('ph_candiru.jpg', 'Candiru, fed', { at: 1 })],
       notes: [
         "Candiru (_Vandellia_, Trichomycteridae): Amazon; parasitic on the gills of other fish, feeds on blood",
-        "Entry into the human urethra: not documented reliably",
         "Pictures: 2026 BIOL 440 slides (Lec07, slides 63–64)"
       ]
     }),
@@ -1011,7 +1006,7 @@ Actinopterygii
         "Gymnotiformes (American knifefish): ostariophysans, not eels; weakly electric except _Electrophorus_",
         "Three organs: main organ (strong), Hunter's organ, Sachs' organ (weak, electrolocation)",
         "Electrocytes: modified muscle cells; stacked in series like batteries; up to ~860 V (_E. voltai_)",
-        "Electric organs seen so far: mormyrids (tail), torpedo rays (branchiomeric muscle), skates (tail), electric eel (three organs along the body)",
+        "Electric organs: mormyrids (tail), torpedo rays (branchiomeric muscle), skates (tail), electric eel (three organs along the body)",
         "Electroreceptors: much more widespread (acipenseriforms, chimaeras, elasmobranchs, osteoglossomorphs)",
         "_Electrophorus_: obligate air breather; vascularized mouth lining takes up oxygen",
         "Undulates the long anal fin; body held straight",
@@ -1042,7 +1037,7 @@ Actinopterygii
         [
           "Most acanthomorphs; slow changes but no trip to the surface"
         ],
-        "Not clades: conditions that evolve repeatedly, like bipedalism; costs and benefits weighed by ecology",
+        "Physostomy and physoclisty: conditions that evolved repeatedly, not clades",
         L7(75)
       ]
     }),
@@ -1113,7 +1108,7 @@ Actinopterygii
         "Deep scattering layer: lanternfish, bristlemouths, other small fish and invertebrates; gas-filled swim bladders reflect sonar",
         "Read as a false seafloor by WWII sonar",
         "Rises toward the surface at night, descends by day: the largest daily migration on Earth",
-        "Stomiiformes, Aulopiformes and Myctophiformes are neoteleosts outside Protacanthopterygii in current trees; the slides group them with protacanths",
+        "Stomiiformes, Aulopiformes and Myctophiformes are neoteleosts outside Protacanthopterygii in current trees",
         L7(83)
       ]
     }),
@@ -1205,7 +1200,7 @@ Actinopterygii
         "Fin spines: unsegmented, unbranched, solid rays at the front of dorsal and anal fins (\"acanth\" = spine; coelacanth = hollow spine)",
         "Pelvic fins thoracic (under the pectorals); pelvic girdle linked to the cleithrum",
         "Two-thirds of all fish; perch, bass, tuna, cichlids, flatfish, seahorses, anglerfish, pufferfish",
-        "Rule of thumb: ostariophysans ≈ most freshwater fish; acanthomorphs ≈ most marine fish",
+        "Most freshwater fish species: ostariophysans; most marine fish species: acanthomorphs",
         "Also: ctenoid scales, physoclist swim bladder, protrusible premaxilla with ascending process",
         "Pictures: 2026 BIOL 440 slides (Lec07, slides 93–94); source not recorded"
       ]
@@ -1378,11 +1373,11 @@ Actinopterygii
         "Acanthomorphs, not true eels; paired fins lost; gill openings a single ventral slit",
         "_Monopterus_: swamps, rice paddies, wet forest soil; some burrow through soil (_M. rongsaw_, India)",
         "Breathe through vascularized skin and the buccopharynx",
-        "First fully fossorial vertebrate in the course",
+        "Fully fossorial",
         [
           "Convergent skull: robust, reduced, fused bones; small eye; large recurved teeth",
           "Coronoid process on the lower jaw: insertion for jaw adductors",
-          "Will recur in caecilians, amphisbaenians, burrowing snakes"
+          "Same skull traits in caecilians, amphisbaenians, burrowing snakes"
         ],
         "Pictures: 2026 BIOL 440 slides (Lec07, slides 106–108); sources not recorded"
       ]

@@ -179,9 +179,6 @@ Gnathostomata
         "Heterodont: incisors, canines, premolars, molars",
         "Diphyodont: deciduous + permanent sets (one replacement)",
         "Tribosphenic molar: protocone (upper) occludes in the talonid basin (lower)",
-        [
-          "440 notes: \"trigonospheric\": incorrect term"
-        ],
         "Teeth only on premaxilla, maxilla and dentary"
       ]
     }),
@@ -298,9 +295,6 @@ Gnathostomata
       notes: [
         "Gambaryan et al. 2015; Regnault & Pierce 2018",
         "5 monotreme species: platypus, short-beaked echidna, 3 long-beaked echidnas (_Zaglossus_)",
-        [
-          "440 notes: 4 echidna species: incorrect"
-        ],
         "Pectoral girdle: interclavicle, coracoid, epicoracoid (lost in therians)",
         "Coracoid muscles retained: sternocoracoideus, subcoracoideus, supracoracoideus",
         "Scapulocoracoid–clavicle–interclavicle: one hinge, one degree of freedom",
@@ -421,7 +415,7 @@ Gnathostomata
       foot: [{ text: 'jaw angle turned in', at: 1 }, { text: 'holes in the palate', at: 1 }, { text: 'toes II + III fused', at: 3 }, { text: 'hops on toe IV', at: 3 }],
       notes: [
         "Inflected jaw angle; palatal vacuities",
-        "_Didelphis_: 50 teeth, most of any North American land mammal (440 notes: 55)",
+        "_Didelphis_: 50 teeth, most of any North American land mammal",
         "Diprotodontia: two procumbent lower incisors; syndactyly of digits II + III (grooming comb)",
         "Kangaroos: hop on enlarged digit IV; tendon springs; tail as a fifth limb at slow speed"
       ]
@@ -513,9 +507,9 @@ Gnathostomata
         "Pachyostotic, dense bones: ballast",
         "Manatees: molars replaced front to back, indefinitely",
         [
-          "Other mammal with indefinite molar replacement: pygmy rock-wallaby (_Petrogale concinna_); 440 notes: \"rock hyraxes\""
+          "Other mammal with indefinite molar replacement: pygmy rock-wallaby (_Petrogale concinna_)"
         ],
-        "Steller's sea cow: Commander Islands (440 notes: Aleutians); extinct by 1768",
+        "Steller's sea cow: Commander Islands; extinct by 1768",
         "Sea otter → urchin → kelp cascade in its extinction: hypothesis"
       ]
     }),

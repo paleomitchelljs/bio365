@@ -143,8 +143,7 @@ Gnathostomata
         [
           "Cryptobranchoidea: external (hellbender males guard a nest cavity)",
           "Salamandroidea: internal, by spermatophore; no intromittent organ",
-          "Sirenidae: poorly known; no spermatophore found",
-          "440 notes: \"all Caudata internal\" and hynobiid spermatophores: incorrect"
+          "Sirenidae: poorly known; no spermatophore found"
         ],
         "Amphibian fertilization: caecilians internal (phallodeum); frogs external except _Ascaphus_"
       ]
@@ -185,9 +184,6 @@ Gnathostomata
         "~90 species; Asia",
         "External fertilization",
         "Lunged except _Onychodactylus_ (lungless, convergent with plethodontids; Lewis & Hanken 2017)",
-        [
-          "440 notes: \"Hynobiidae lungless\": incorrect"
-        ],
         "_Salamandrella keyserlingii_: freeze tolerant to about −35 °C; glycerol as cryoprotectant",
         "3D model: photogrammetry of a live clouded salamander"
       ]
@@ -227,7 +223,6 @@ Gnathostomata
         "Life cycle: aquatic larva → terrestrial eft → aquatic adult",
         "Frontosquamosal arch: bony bridge over the orbit (Wu, Wang & Hanken 2012)",
         [
-          "Called a \"temporal fenestra\" in the 440 notes",
           "Jugal absent, as in other salamanders"
         ],
         "_Salamandra_ (fire salamander): a salamandrid; \"newt\" in the narrow sense = pleurodelines",
@@ -337,7 +332,7 @@ Gnathostomata
         "Highest diversity: Mexico and Central America; also Appalachia, Amazonia, _Speleomantes_ (Europe), _Karsenia_ (Korea)",
         "Most species: direct development; terrestrial eggs, often guarded by the female",
         "Nasolabial groove: lip to nostril; delivers chemicals to the vomeronasal organ; family synapomorphy",
-        "Cirri: downward extensions of the groove in males of some genera (_Eurycea_); do not contain the vomeronasal organ (440 notes)",
+        "Cirri: downward extensions of the groove in males of some genera (_Eurycea_); do not contain the vomeronasal organ",
         "Courtship: tail-straddling walk; mental (chin) gland pheromone delivered to the female; single spermatophore",
         "Biomass: Hubbard Brook salamander biomass ≈ small mammals and > breeding birds (Burton & Likens 1975)",
         "Cirri and courtship photos: 2022 slides, sources not recorded; egg photo: davehuth.com, licence unknown"

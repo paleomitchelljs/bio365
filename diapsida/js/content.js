@@ -424,7 +424,7 @@ Diapsida
         "Carapace",
         [
           "Broadened dorsal ribs fused to each other",
-          "Ribs fused to the vertebrae via neural plates (not to the spinal cord, as the 440 notes say)",
+          "Ribs fused to the vertebrae via neural plates",
           "Peripheral dermal plates around the margin",
           "Trunk vertebrae elongate"
         ],
@@ -748,9 +748,6 @@ Diapsida
         ],
         "Crocodylidae: most species; _Crocodylus porosus_ >6 m",
         "Gavialidae: _Gavialis_ + _Tomistoma_ (molecular data)",
-        [
-          "440 notes: _Tomistoma_ \"convergently narrow\"; outdated"
-        ],
         "Snout width and diet: narrower = more fish; wider = more turtles; all mainly fish"
       ]
     }),
@@ -1009,7 +1006,7 @@ Diapsida
       notes: [
         "_Sphenodon punctatus_: one species",
         [
-          "_S. guntheri_ synonymized in 2010 (Hay et al. 2010); 440 notes list two"
+          "_S. guntheri_ synonymized in 2010 (Hay et al. 2010)"
         ],
         "Last rhynchocephalian; Mesozoic diversity worldwide, incl. aquatic pleurosaurs",
         "Offshore islands, New Zealand",
@@ -1053,7 +1050,7 @@ Diapsida
           "Pleurodont: on the lingual side of the jaw (most lizards, snakes)",
           "Thecodont: roots in sockets (crocodylians, mammals)"
         ],
-        "Two upper rows: maxillary + palatine (not pterygoid, as the 440 notes say)",
+        "Two upper rows: maxillary + palatine",
         "Dentary row closes between the two upper rows",
         "Propalinal shear: lower jaw slides forward after closing",
         "Teeth worn flat in old adults; front \"incisors\" are premaxillary projections",

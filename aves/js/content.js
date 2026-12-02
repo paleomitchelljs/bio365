@@ -258,7 +258,7 @@ Aves
         [
           "Frame-shift hypothesis (Tamura et al. 2011)"
         ],
-        "Propatagium tensor: multiple developmental origins (Uno et al. 2025, _J. Anat._; not yet read)"
+        "Propatagium tensor: multiple developmental origins (Uno et al. 2025, _J. Anat._)"
       ]
     }),
 
@@ -461,7 +461,6 @@ Aves
         "Avian pallium = mammalian cortex (homologous territory); nuclear organization, not layers",
         "Nidopallium caudolaterale: functional analog of prefrontal cortex",
         "Corvid and parrot forebrains: more neurons per gram than primate cortex (Olkowicz et al. 2016, _PNAS_)",
-        "440 framing \"through the thalamus, not the cerebrum\": incorrect",
         "New Caledonian crows: hook-tool manufacture (lab and wild)",
         "Japanese crows at traffic lights cracking nuts: anecdotal",
         "Cache-protection experiments: western scrub-jays (Emery & Clayton)"

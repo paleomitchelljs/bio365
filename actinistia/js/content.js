@@ -127,7 +127,7 @@ Vertebrata
         "Two living species",
         [
           "_Latimeria chalumnae_: western Indian Ocean (Comoros, South Africa, Mozambique, Tanzania, Madagascar)",
-          "_L. menadoensis_: Sulawesi, Indonesia (described 1999); not only the Indian Ocean"
+          "_L. menadoensis_: Sulawesi, Indonesia (described 1999)"
         ],
         "Up to ~2 m and ~90 kg",
         "Day: rocky caves and overhangs at ~150–250 m; night: drift deeper to feed",
@@ -188,7 +188,7 @@ Vertebrata
         ],
         "Bogs: good for recent history (low pH); little sediment over deep time",
         "Coelacanths: shallow-water and freshwater lineages went extinct; the deep-sea lineage survived with no fossil record",
-        "\"Living fossil\": the body plan changed little; the genome and other traits have not stood still",
+        "Body plan little changed since the Mesozoic; genome and other traits have continued to evolve",
         "Radiograph: 2026 BIOL 440 slides (Lec08, slide 6); source not recorded"
       ]
     }),
@@ -216,7 +216,7 @@ Vertebrata
         "Notochord: fluid-filled, pressurized tube, ~4 cm wide in a 1.5 m adult; persists for life",
         [
           "No vertebral centra; only neural and haemal arches on the notochord",
-          "\"Like a baseball bat\" the same thickness along its length"
+          "Notochord the same thickness along its length"
         ],
         "Lobed fins: pectoral, pelvic, second dorsal, anal; move in alternation like tetrapod limbs (diagonal pairs)",
         "Rostral organ in the snout: electroreception",
@@ -305,9 +305,8 @@ Vertebrata
       ],
       notes: [
         "Each clade's largest member lived at a different time",
-        "Recency bias: the past is lumped together, so everything seems bigger then",
-        "Largest coelacanths: Mawsoniidae (_Mawsonia_, Cretaceous, est. >5 m), Mesozoic rather than Devonian",
-        "_Titanoboa_: Paleocene (~58 Ma), Colombia; not Eocene",
+        "Largest coelacanths: Mawsoniidae (_Mawsonia_, Cretaceous, est. >5 m)",
+        "_Titanoboa_: Paleocene (~58 Ma), Colombia",
         "Blue whale: largest vertebrate known"
       ]
     }),
@@ -323,7 +322,7 @@ Vertebrata
       ],
       notes: [
         "Smallest clade = the most recent common ancestor of the pair",
-        "Coelacanths are not closer to lungfish than to tetrapods"
+        "Lungfish closer to tetrapods than coelacanths are"
       ]
     }),
 

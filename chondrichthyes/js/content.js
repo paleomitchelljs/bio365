@@ -144,7 +144,7 @@ Gnathostomata
         ],
         "Holocephali–Elasmobranchii split ~420 Ma: about four times older than human–cow (~100 Ma)",
         "Selachii (sharks) and Batoidea (rays) are reciprocally monophyletic",
-        "Osteichthyes named for what they kept (bone); Chondrichthyes lost it"
+        "Bone: retained in Osteichthyes, lost in Chondrichthyes"
       ]
     }),
 
@@ -161,7 +161,7 @@ Gnathostomata
         { text: 'Callorhinchidae + Rhinochimaeridae + Chimaeridae', at: 1 }
       ],
       notes: [
-        "The slide says 39 living species; current counts are ~55 (deep water, hard to sample; count uncertain)",
+        "~55 living species; count uncertain (deep water, hard to sample)",
         "Three families: Callorhinchidae (plownose / elephant sharks), Rhinochimaeridae (long-nosed), Chimaeridae (shortnose, ratfish)",
         [
           "\"Rhino\" = nose (rhinoceros, rhinitis)"
@@ -369,7 +369,7 @@ Gnathostomata
       notes: [
         "Front-powered: flap the pectoral fins, like a bird",
         "Foster & Higham 2010: pectoral abductor : adductor mass ratio in ratfish vs. dogfish",
-        "Sharks are the odd ones out: chimaeras and batoids both swim with pectorals, independently",
+        "Pectoral-fin swimming: chimaeras and batoids, evolved independently; sharks swim with the tail",
         "Swimming modes: anguilliform (whole body) → subcarangiform → thunniform (tail only); appendage propulsors (undulatory or oscillatory fins)",
         "Video (slide 31): youtube.com/watch?v=yCsa-YLTQVQ",
         "Pictures: 2026 BIOL 440 slides (Lec06, slide 30); comparativebiomechanics.com"
@@ -388,7 +388,7 @@ Gnathostomata
       notes: [
         "Branchial rays (red) primitively on the hyoid and gill arches of chondrichthyans",
         "Kept in elasmobranchs; lost in living holocephalans",
-        "Elasmobranchii named for a trait they did not lose, as Osteichthyes is for bone",
+        "Elasmobranchii (\"plate gill\"): named for the gill rays, an ancestral trait they retain",
         L6(34)
       ]
     }),
@@ -537,7 +537,7 @@ Gnathostomata
       notes: [
         "Regional endothermy: lamnid sharks, threshers, tuna, billfish (eye and brain heaters); opah whole-body",
         "Counter-current retia mirabilia keep heat made by red muscle from leaving at the gills",
-        "Warm-bloodedness has evolved many times, not only in birds and mammals",
+        "Endothermy evolved many times: birds, mammals, lamnid sharks, tuna, billfish, opah",
         "Pictures: 2026 BIOL 440 slides (Lec06, slides 48–49); retia figures from ResearchGate"
       ]
     }),
@@ -837,7 +837,7 @@ Gnathostomata
       ],
       foot: [{ text: 'External fertilization is ancestral' }, { text: 'Classic chordate egg', at: 1 }],
       notes: [
-        "Does the sperm meet the egg inside a body or outside? External is the ancestral condition",
+        "External fertilization (sperm meets egg outside the body): the ancestral condition",
         "Classic egg: chorion, perivitelline space, yolk, oil globule, embryo",
         "Pictures: 2026 BIOL 440 slides (Lec06, slides 77–78)"
       ]
@@ -920,7 +920,7 @@ Gnathostomata
       min: 2, src: SHARKS, subs: true,
       steps: [{}, { hi: ['Squalomorphi'] }, { hi: ['Galeomorphi'] }, { hi: ['Carcharhiniformes'] }],
       notes: [
-        "Squalomorphi (dogfish sharks): the spiny dogfish in lab; \"weird\" sharks",
+        "Squalomorphi (dogfish sharks): includes the spiny dogfish (lab)",
         "Galeomorphi: most of what people picture as a shark",
         "Carcharhiniformes: a little over half of all sharks (\"shark-shaped sharks\"); nictitating membrane",
         "Order counts: 2026 BIOL 440 slides (Lec06, slide 144); Echinorhiniformes (bramble sharks) omitted"
@@ -951,7 +951,7 @@ Gnathostomata
       notes: [
         "Orectolobiformes (~45): nurse sharks, wobbegongs (ambush on the bottom), whale shark, epaulette sharks",
         "Barbels; small mouths; many suction feeders",
-        "Whale shark: largest fish (~18 m); filter feeder, the ancestral chordate way of life at giant size",
+        "Whale shark: largest fish (~18 m); filter feeder",
         "Pictures: 2026 BIOL 440 slides (Lec06, slide 87); sources not recorded"
       ]
     }),
@@ -1060,7 +1060,7 @@ Gnathostomata
       notes: [
         "_Squatina_: flattened ambush predators buried in sand",
         "Lower lobe of the caudal fin longer than the upper; dorsal fins far back",
-        "Gills lateral: a shark, not a ray",
+        "Gills lateral, as in other sharks; batoid gills ventral",
         L6(99)
       ]
     }),
@@ -1282,7 +1282,7 @@ Gnathostomata
       notes: [
         "Skate vs. stingray: two small dorsal fins on a thick tail; no stinging spine",
         "Oviparous: egg cases (mermaid's purses)",
-        "Bipedal walking: alternating \"punting\" with a modified pelvic fin lobe; first bipedal vertebrates in the course",
+        "Bipedal walking: alternating \"punting\" with a modified pelvic fin lobe",
         [
           "Propulsive phase pushes off the bottom; recovery phase swings forward",
           "Jung et al. 2018 (_Leucoraja erinacea_): same motor-neuron genetic program as tetrapod limbs (NYT, 8 Feb 2018)"
@@ -1299,7 +1299,7 @@ Gnathostomata
       foot: [{ text: 'Modified hypaxial muscle', m: 'hypax' }, { text: 'Weak: communication?', at: 1 }],
       notes: [
         "Tail electric organ: modified hypaxial muscle cells",
-        "Discharges weakly and variably (cells poorly synchronized); not for defense or prey capture; maybe communication",
+        "Discharges weakly and variably (cells poorly synchronized); no role in defense or prey capture; proposed role: communication",
         "Pictures: 2026 BIOL 440 slides (Lec06, slide 127)"
       ]
     }),

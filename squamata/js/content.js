@@ -485,9 +485,6 @@ Squamata
         "No mandibular symphysis: elastic ligament only",
         "Streptostylic quadrate",
         "Pterygoid walk: palatine–pterygoid bars advance alternately left and right; recurved teeth ratchet prey inward",
-        [
-          "440 notes: \"maxillary walk\"; the palatopterygoid bar is the main mover"
-        ]
       ]
     }),
 
@@ -502,9 +499,6 @@ Squamata
         "_Hox_ expression extended: trunk patterned as thorax (Cohn & Tickle 1999)",
         "Left lung reduced or absent",
         "Boas and pythons: pelvic vestige and femur; cloacal spurs, used by males in courtship",
-        [
-          "440 notes: \"no external hind limbs\": incorrect for boids and pythonids"
-        ]
       ]
     }),
 
@@ -574,7 +568,7 @@ Squamata
         "Opisthoglyph: grooved rear fangs (some colubrids)",
         "Proteroglyph: fixed hollow front fangs (elapids)",
         "Solenoglyph: hinged hollow front fangs (vipers)",
-        "440 table: boas and pythons as \"rear fang, mild venom\": incorrect"
+        "Boas and pythons: no fangs; non-venomous constrictors"
       ]
     }),
 

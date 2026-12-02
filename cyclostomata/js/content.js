@@ -92,7 +92,7 @@ Chordata
       notes: [
         "Cyclostome monophyly: molecular data (genes, microRNAs); older morphological trees put lampreys closer to gnathostomes",
         [
-          "Hagfish are not the \"primitive\" vertebrate; many hagfish traits are losses"
+          "Many hagfish traits are secondary losses: eye muscles, lens, vertebrae"
         ],
         "Shared: no jaws; keratinous teeth on a protrusible lingual apparatus; pouch-shaped gills; single median nostril (nasohypophyseal); no paired fins",
         "Seven pharyngeal arches ancestral; hagfish up to 16 gill pouches (derived)"
@@ -109,12 +109,12 @@ Chordata
         { text: 'Rare to fossilize, not rare animals', at: 1 }
       ],
       notes: [
-        "Mazon Creek, Illinois: ~307 Ma (Pennsylvanian); the slide's 280 Ma is too young",
+        "Mazon Creek, Illinois: ~307 Ma (Pennsylvanian)",
         [
           "_Myxinikela siroka_: stem hagfish (Miyashita 2020)",
           "_Mayomyzon pieckoensis_: lamprey"
         ],
-        "Fossil record spotty because preservation conditions are rare, not because the animals were",
+        "Sparse fossil record: soft bodies preserve only under rare conditions",
         L5(7)
       ]
     }),
@@ -153,7 +153,7 @@ Chordata
       ],
       notes: [
         "Notochord for life; hagfish: no neural arches; lampreys: arcualia (small cartilaginous neural arches)",
-        "Rudimentary vertebral elements in the tail of _Eptatretus_ embryos (Ota et al. 2011): vertebrae lost, not never had",
+        "Rudimentary vertebral elements in the tail of _Eptatretus_ embryos (Ota et al. 2011): vertebrae secondarily lost",
         "Head cartilages: many plates whose homology with gnathostome skulls is unclear",
         "Lamprey skeleton labels: a annular cartilage, pi piston, br branchial basket, per pericardial cartilage",
         "Pictures: 2026 BIOL 440 slides (Lec05, slides 9–10); ResearchGate (bovine and lamprey cartilage paper)"
@@ -314,7 +314,6 @@ Chordata
       notes: [
         "_Mayomyzon pieckoensis_: Mazon Creek, Illinois, ~307 Ma",
         "Lampreys: body form little changed since the Devonian; Devonian–Carboniferous lamprey larvae differ from ammocoetes",
-        "It's like playing the fossil lottery",
         L5(30)
       ]
     }),
@@ -336,7 +335,7 @@ Chordata
         "Upstream migration; nest of stones moved with the disc; spawn and die (lampreysurveys.com, brook lamprey spawning)",
         "Ammocoete: 3–7+ years (to ~17) buried in stream sediment; filter feeds with mucus and the endostyle",
         [
-          "Looks like the ancestral chordate: tunicate larva, amphioxus"
+          "Body plan like a tunicate larva or amphioxus: notochord, pharyngeal slits, endostyle, dorsal nerve cord"
         ],
         "Metamorphosis: eyes, oral disc, teeth develop; endostyle becomes the thyroid",
         "Parasitic phase: 12–20 months (sea lamprey); downstream to lake or sea",
@@ -775,8 +774,8 @@ Chordata
       ],
       notes: [
         "Lamprey ocular muscles: dorsal, rostral, ventral, caudal recti; rostral and caudal obliques (Fritzsch et al. 1990)",
-        "Vestibulocochlear (VIII): semicircular canals control balance; how you know if you're upside-down; canals perpendicular",
-        "The slide's phylogeny is outdated: cyclostomes are monophyletic, not paraphyletic",
+        "Vestibulocochlear (VIII): semicircular canals for balance and rotation; canals perpendicular to one another",
+        "Cyclostomes (hagfish + lampreys): monophyletic",
         "Pictures: 2026 BIOL 440 slides (Lec05, slides 79–81)"
       ]
     }),
