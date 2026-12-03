@@ -28,7 +28,7 @@
   };
 
   /* A Sketchfab model. On its slide it is a GIF of the model turning slowly in yaw, pitch and
-   * roll (img/3d_<uid>.gif, made by tools/sf_gifs.py), so nobody has to stand at the computer
+   * roll (img/3d_<uid>.webp, made by tools/sf_gifs.py), so nobody has to stand at the computer
    * to turn it and nothing waits on the network. uid is the 32-character id at the end of the
    * model's URL. Every model a deck uses is also kept, live, for K.models (the "3D models"
    * slide), where students can turn each one themselves. extra.aspect is the frame's shape
@@ -36,7 +36,8 @@
   K.sf = function (uid, cap, extra) {
     const x = Object.assign({}, extra || {});
     const short = x.short; delete x.short; delete x.aspect;
-    const p = K.img('3d_' + uid + '.gif', cap, x);
+    /* the model animations are cropped to the model, so they can be enlarged a little further */
+    const p = K.img('3d_' + uid + '.webp', cap, Object.assign({ up: 2 }, x));
     p.sf = uid;
     if (!K.sf.all.some((m) => m.uid === uid)) K.sf.all.push({ uid, cap: cap || '', name: short || x.label || '', src: p.src, w: p.w, h: p.h });
     return p;
@@ -48,21 +49,6 @@
   K.models = (id, title, def) => seg(id, title, Object.assign({ heading: title, min: 0.5 }, def || {}), [{}],
     [{ kind: 'models', box: BODY, list: K.sf.all.slice() }]);
 
-  /* The closing "Practice tips" slide: the same advice in every deck, then the deck's own
-   * lines (def.lines, e.g. what is shown for context only), and the link to the practice trees. */
-  K.PHYLO = 'https://jonsmitchell.com/phylo';
-  K.practiceTips = (def) => K.tips('tips', 'Practice tips', Object.assign({}, def, {
-    lines: [
-      '*n* tips → *n − 1* nodes: each node is one claim',
-      'Place the outgroups first, then split what is left',
-      'Group by shared derived traits, not by looks',
-      'Left-to-right order of tips means nothing'
-    ].concat(def.lines || []),
-    link: { href: K.PHYLO, text: 'Practice trees:' },
-    notes: ['A fully resolved tree with X tips has X − 1 nodes', 'Each node: one hypothesis of relationship', 'jonsmitchell.com/phylo: the course tree and practice trees'].concat(def.notes || [])
-  }));
-
-  /* Short lines, one per build if def.reveal, and an optional link card (def.link {href, text}). */
   K.tips = (id, title, def) => seg(id, title, Object.assign({ heading: title, min: 1 }, def), range(def.reveal ? def.lines.length : 1),
     [{ kind: 'tips', box: BODY, lines: def.lines, link: def.link, reveal: def.reveal }]);
 

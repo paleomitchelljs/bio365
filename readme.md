@@ -75,23 +75,29 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
   and where it came from (the iNaturalist observation, or the deck and slide), and
   `python3 tools/photos.py` fetches them into `img/` (`ph_*.jpg`, `fig_*.jpg`). Run it
   before `assets.py`.
-- 3D models (`K.sf(uid, caption, {short})` in `content.js`) show on their slide as a GIF of the
-  model turning slowly: a full turn in yaw, then pitch, then roll (`img/3d_<uid>.gif`). So
+- 3D models (`K.sf(uid, caption, {short})` in `content.js`) show on their slide as an animated
+  WebP of the model turning slowly: a full turn in yaw, then pitch, then roll (`img/3d_<uid>.webp`).
+  Before recording, the model is turned through a few poses and the camera moved so everything it
+  sweeps fills the frame; the file is then cropped to what the model covered, so the slide shows the
+  skull rather than a box of background, and it sits on the slide without a frame. So
   nobody has to stand at the computer to turn them, and nothing waits on the network. Each
   deck's **3D models** slide, near the end, gathers them all for students: click a tile and the
-  live Sketchfab viewer loads there, to drag and zoom. Make the GIFs with
-  `python3 tools/sf_gifs.py` (needs Playwright, ffmpeg and the network; see its header) before
-  `assets.py`; it skips GIFs that already exist (`--force` to remake, `--only <uid>` for one).
+  live Sketchfab viewer loads there, to drag and zoom. Make them with
+  `python3 tools/sf_gifs.py` (needs Playwright, ffmpeg, img2webp and the network; see its header)
+  before `assets.py`; it skips files that already exist (`--force` to remake, `--only <uid>` for one).
 - Muscle chips are filed by block, in colour: a chip or picture label with `m: 'epax' | 'hypax' |
   'limb' | 'a1' | 'a2' | 'a3' | 'hb'` gets a coloured tag (epaxial, hypaxial, limb, arch 1 · V,
   arch 2 · VII, arch 3+ · IX–XI, hypobranchial). The chip then says only what is new
   ("interhyoideus → quadratopectoralis", "transversus squeezes"); individual names that students
   need not learn go to the notes. Colours are `--m-*` in `deck.css`, tag words `D.MBLOCK` in
   `plate.js`.
-- Each deck ends: clues, practice tree, its answer, 3D models, **Practice tips** (`K.practiceTips`:
-  the same four tips in every deck, one deck-specific line, and the link to jonsmitchell.com/phylo).
+- Each deck ends: clues, practice tree, its answer, 3D models. No closing "Practice tips" slide.
+- Section cards and titles do not use the word "kit" ("Snakes", "Mammal Characteristics").
 - Plates lay their pictures out themselves: one row, two rows, or a 3D model full height
-  with photos stacked beside it, whichever shows the most. `rows: 1` forces one row;
+  with photos stacked beside it, whichever shows the most. Figures come before words: a plate's
+  chips go under the pictures (sitting right under them, the two centred together) or in a column
+  at the left, whichever shows the pictures bigger. Tables (grids, identification clues) set
+  their type as large as the slide allows. `rows: 1` forces one row;
   `rows: [2, 2]` forces that split (two rows of two).
   A panel with `swap: [{src, at}]` changes picture at those builds (the turtle breathing
   stills, drawn by `python3 tools/draw_turtle_breathing.py`).
@@ -105,12 +111,12 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
   newt, regeneration) were found by web image search and their sources were never
   recorded. Each slide's notes list these as "source not recorded".
   `tools/photos.tsv` says where each came from.
-- **3D models in class are GIFs**, so they work offline. Only the 3D models slide at the end
-  needs the network. GIFs of models without a CC licence (Blackburn Lab, Florida Museum, and
+- **3D models in class are animations** (WebP), so they work offline. Only the 3D models slide at
+  the end needs the network. Animations of models without a CC licence (Blackburn Lab, Florida Museum, and
   others whose caption names no licence) are screen captures of the public embed, credited
   in the caption; check that is acceptable before posting publicly.
-- **The model GIFs are 560 px wide** and the remaining static 3D renders 450–750 px, so slides
-  never enlarge a picture past 1.6×.
+- **The model animations are recorded 900 px wide** and cropped to the model (about 600 px a side
+  for a skull); slides enlarge them at most 2×, and any other picture at most 1.6×.
 - **Trees are fully resolved.** Where students need not know the order inside a clade
   (Salamandroidea, Neoaves, Afroaves, Afrotheria) it is still drawn, from a current
   phylogenomic tree named in the notes (Hime et al. 2021 for salamanders, Stiller et al.

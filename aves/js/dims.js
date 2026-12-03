@@ -1,10 +1,10 @@
 /* Written by tools/assets.py: [width, height] of each picture in img/. */
 window.DIMS = {
-  "3d_1a4de3fbce9c4dcbbe595abcb9afd49f.gif": [560, 420],
-  "3d_3215f6a2a0a14624838f4a23b41f081c.gif": [560, 316],
-  "3d_66cc3c69552346a289698511ad5c7386.gif": [560, 420],
-  "3d_ea49d0dd500647cbb4b61ad5ca9e659a.gif": [560, 420],
-  "3d_f57a647b00654e4cb12392174c804666.gif": [560, 420],
+  "3d_1a4de3fbce9c4dcbbe595abcb9afd49f.webp": [792, 676],
+  "3d_3215f6a2a0a14624838f4a23b41f081c.webp": [642, 506],
+  "3d_66cc3c69552346a289698511ad5c7386.webp": [854, 676],
+  "3d_ea49d0dd500647cbb4b61ad5ca9e659a.webp": [796, 676],
+  "3d_f57a647b00654e4cb12392174c804666.webp": [726, 676],
   "Chang2009_Fig1_reptile-scale-types.jpg": [1423, 1115],
   "Chin2017_Fig1_bird-bat-flight-phylogeny.jpg": [1084, 681],
   "Chin2017_Fig2_wing-bone-loading.jpg": [1231, 1007],

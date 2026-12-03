@@ -33,6 +33,16 @@
     return {};
   };
 
+  /* Words-only slides set their type as large as the slide allows (up to 1.6 times the base),
+   * so a table does not float small in an empty slide. Measured on first show, when laid out. */
+  function grow(el, base, fits, most) {
+    for (let px = Math.round(base * (most || 1.6)); px > base; px -= 1) {
+      el.style.fontSize = px + 'px';
+      if (fits()) return;
+    }
+    el.style.fontSize = base + 'px';
+  }
+
   D.parts.clues = function (def, host) {
     const root = D.el('div', 'cl', host);
     if (def.px) root.style.fontSize = def.px + 'px';
@@ -45,8 +55,18 @@
       const a = D.el('div', 'cl-ans', e, `<span>${D.fmt(r.a)}</span>`);
       return a;
     });
+    let grown = false;
     return {
       show(b, how) {
+        if (!grown && root.offsetHeight) {
+          grown = true;
+          const H = root.clientHeight - 20, W = root.clientWidth;
+          grow(root, def.px || 25, () => {
+            const rs = root.querySelectorAll('.cl-row');
+            const top = rs[0].offsetTop, end = rs[rs.length - 1].offsetTop + rs[rs.length - 1].offsetHeight;
+            return end - top <= H && Array.from(rs).every((r) => r.scrollWidth <= W);
+          });
+        }
         rows.forEach((a, i) => {
           const on = b >= i + 1, was = a.classList.contains('on');
           a.classList.toggle('on', on);
@@ -68,8 +88,14 @@
         cells.push({ e: td, r, c });
       });
     });
+    let grown = false;
     return {
       show(b) {
+        if (!grown && t.offsetHeight) {
+          grown = true;
+          const W = def.box[2] - 60, H = def.box[3] - 40;
+          grow(t, def.px || 27, () => t.offsetWidth <= W && t.offsetHeight <= H, 2);
+        }
         cells.forEach(({ e, r, c }) => {
           let on = true;
           if (def.reveal === 'col' && c > 0) on = b >= c;
@@ -215,7 +241,7 @@
       D.tree.mini(m, Object.assign({ w: 150, h: 72 }, def.mini));
     }
     if (def.legend) D.el('div', 'pl2-legend', root, D.fmt(def.legend));
-    const gifs = Array.from(root.querySelectorAll('img')).filter((im) => /\.gif$/i.test(im.getAttribute('src')));
+    const gifs = Array.from(root.querySelectorAll('img')).filter((im) => /\.(gif|webp)$/i.test(im.getAttribute('src')));
     let was = false;
     return {
       show(b, how) {

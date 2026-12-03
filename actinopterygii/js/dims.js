@@ -1,10 +1,10 @@
 /* Written by tools/assets.py: [width, height] of each picture in img/. */
 window.DIMS = {
-  "3d_122153e706ae4f18a07ed4da6c0f9dab.gif": [560, 420],
-  "3d_877508e132594bd99a6a3013faae883a.gif": [560, 420],
-  "3d_c352d3a89fd642818ed300106c376c26.gif": [560, 234],
-  "3d_d405ae21389841d9b841c78c2e8e7171.gif": [560, 420],
-  "3d_d77753ac97c14e168f09c18a543f6ed8.gif": [560, 420],
+  "3d_122153e706ae4f18a07ed4da6c0f9dab.webp": [844, 676],
+  "3d_877508e132594bd99a6a3013faae883a.webp": [788, 676],
+  "3d_c352d3a89fd642818ed300106c376c26.webp": [532, 376],
+  "3d_d405ae21389841d9b841c78c2e8e7171.webp": [664, 672],
+  "3d_d77753ac97c14e168f09c18a543f6ed8.webp": [696, 676],
   "Johnson2019_Fig7_moray-pharyngeal-jaw.jpg": [1467, 1224],
   "Lemberg2019_Fig2_gar-strike-sequence.jpg": [901, 1386],
   "Sukhum2018_Fig1_mormyrid-brains.jpg": [1542, 653],

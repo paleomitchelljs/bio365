@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DECKS = ['cyclostomata', 'chondrichthyes', 'actinopterygii', 'actinistia', 'dipnoi', 'caudata', 'diapsida', 'squamata', 'aves', 'mammalia']
 REF = re.compile(r"""['"](?:img/)?([A-Za-z0-9][A-Za-z0-9_.\-]*\.(?:jpg|gif|svg))['"]""")
-# a Sketchfab model (K.sf, named SF or M in content.js) shows as 3d_<uid>.gif, made by tools/sf_gifs.py
+# a Sketchfab model (K.sf, named SF or M in content.js) shows as 3d_<uid>.webp, made by tools/sf_gifs.py
 SFREF = re.compile(r"\b(?:SF|M|K\.sf)\('([0-9a-f]{32})'")
 
 
@@ -32,7 +32,9 @@ def dims(path):
         head = open(path, encoding='utf-8').read(400)
         return [int(float(re.search(r'width="([\d.]+)"', head).group(1))), int(float(re.search(r'height="([\d.]+)"', head).group(1)))]
     with open(path, 'rb') as f:
-        head = f.read(10)
+        head = f.read(30)
+    if head[:4] == b'RIFF' and head[12:16] == b'VP8X':  # animated WebP: the canvas size, 24-bit, minus one
+        return [1 + int.from_bytes(head[24:27], 'little'), 1 + int.from_bytes(head[27:30], 'little')]
     if head[:3] == b'GIF':
         return list(struct.unpack('<HH', head[6:10]))
     out = subprocess.run(['sips', '-g', 'pixelWidth', '-g', 'pixelHeight', path], check=True, capture_output=True, text=True).stdout
@@ -110,7 +112,7 @@ def main(argv):
         if not os.path.exists(content):
             continue
         text = open(content, encoding='utf-8').read()
-        names = sorted(set(REF.findall(text)) | {f'3d_{u}.gif' for u in SFREF.findall(text)})
+        names = sorted(set(REF.findall(text)) | {f'3d_{u}.webp' for u in SFREF.findall(text)})
         img = os.path.join(ROOT, deck, 'img')
         os.makedirs(img, exist_ok=True)
         table = {}

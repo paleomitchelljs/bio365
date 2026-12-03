@@ -255,7 +255,7 @@ Diapsida
     }),
 
     K.plate('egg-folds', 'Membrane folding', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Amniote Egg', facts: 'Folding in sequence' },
       panels: [I('fig_amnion-folds.jpg', 'Prentiss 1915, after Gegenbaur · public domain')],
       foot: [
@@ -333,9 +333,9 @@ Diapsida
       ]
     }),
 
-    K.plate('fenestrae2', 'Where the holes come from', {
-      tier: 2, min: 2,
-      head: { name: 'Front bite, back bite' },
+    K.plate('fenestrae2', 'Temporal fenestra origins', {
+      min: 2,
+      head: { name: 'Anterior vs. posterior bite' },
       panels: [
         I('WerneburgPreuschoft2024_Fig5_anterior-vs-posterior-bite-arcades.jpg', 'Werneburg & Preuschoft 2024'),
         I('WerneburgPreuschoft2024_Fig14_force-inputs-summary.jpg', 'Werneburg & Preuschoft 2024', { at: 2 })
@@ -440,7 +440,7 @@ Diapsida
       ]
     }),
 
-    K.plate('origin', 'Where the shell came from', {
+    K.plate('origin', 'Turtle shell origins', {
       min: 2.5, mini: turtle('Testudines'),
       head: { name: 'Stem turtles', facts: 'Permian – Triassic' },
       panels: [I('Lyson2014_Fig7_turtle-trunk-rigidity-scenario.jpg', 'Lyson et al. 2014')],
@@ -474,7 +474,7 @@ Diapsida
     }),
 
     K.plate('eunotosaurus', '_Eunotosaurus_', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: '_Eunotosaurus_', facts: 'Middle Permian, ~260 Ma' },
       panels: [I('Lyson2014_Fig3_Eunotosaurus-T-ribs.jpg', 'Lyson et al. 2014')],
       foot: [{ text: '9 T-shaped ribs' }, { text: 'No intercostals', m: 'hypax', at: 1 }],
@@ -519,7 +519,7 @@ Diapsida
     }),
 
     K.plate('breathe-ct', 'Ventilation muscles', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Turtle Lungs' },
       panels: [I('Lyson2014_Fig1_turtle-ventilation-muscles-CT.jpg', 'Lyson et al. 2014')],
       notes: [
@@ -529,7 +529,7 @@ Diapsida
     }),
 
     K.plate('diaphragmaticus', '"Diaphragmaticus"', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Turtle & _Sphenodon_ hypaxials' },
       panels: [I('Lyson2014_Fig2_turtle-vs-Sphenodon-hypaxials.jpg', 'Lyson et al. 2014')],
       foot: [{ text: '"Diaphragmaticus" = transversus', m: 'hypax' }],
@@ -541,7 +541,7 @@ Diapsida
     }),
 
     K.plate('zhu', 'Shell reduction', {
-      tier: 2, min: 2, mini: turtle('Americhelydia'),
+      min: 2, mini: turtle('Americhelydia'),
       head: { name: 'Testudines: Cryptodira', facts: 'snapping turtles' },
       panels: [
         I('ph_Chelydra.jpg', '_Chelydra serpentina_ · Joey Santore · iNaturalist · CC BY', { label: 'snapper on land' }),
@@ -559,7 +559,7 @@ Diapsida
     }),
 
     K.plate('accessory', 'Softshells', {
-      tier: 2, min: 1.5, mini: turtle('Trionychia'),
+      min: 1.5, mini: turtle('Trionychia'),
       head: { name: 'Testudines: Cryptodira: Trionychids' },
       panels: [
         I('ph_Apalone.jpg', '_Apalone spinifera_ · salamanderdance · iNaturalist · CC BY-NC', { label: 'snorkel nose' }),
@@ -646,7 +646,7 @@ Diapsida
     }),
 
     K.plate('neck2', 'Akinetic skulls', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Akinetic skulls on the turtle tree' },
       panels: [
         I('ph_Chelodina.jpg', '_Chelodina_ · Dominic Williams · iNaturalist · CC BY', { label: 'side-neck: tucks it sideways' }),
@@ -684,7 +684,7 @@ Diapsida
     }),
 
     K.plate('matamata2', 'Matamata hyoid', {
-      tier: 2, min: 2, mini: turtle('Pleurodira'),
+      min: 2, mini: turtle('Pleurodira'),
       head: { name: '_Chelus_ hyoid & strike' },
       panels: [
         I('Lemell2002_Fig2_matamata-skull-hyoid-CT.jpg', 'Lemell et al. 2002', { label: 'hyoid = floor of the mouth' }),
@@ -717,7 +717,7 @@ Diapsida
     }),
 
     K.plate('leatherback', 'Leatherback', {
-      tier: 2, min: 1, mini: turtle('Americhelydia'),
+      min: 1, mini: turtle('Americhelydia'),
       head: { name: 'Testudines: Cryptodira: Chelonia', facts: '_Dermochelys_, leatherback' },
       panels: [
         I('ph_Dermochelys.jpg', '_Dermochelys coriacea_ · azure27014 · iNaturalist · CC BY-NC'),
@@ -819,7 +819,7 @@ Diapsida
     }),
 
     K.plate('croc-id', 'Snouts', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Snouts' },
       panels: [
         M('47e21ba8ab594048a5e6174938a46665', SF('Alligator Skull', 'RISD Nature Lab'), { label: '_Alligator_', short: '_Alligator_ skull', aspect: 16 / 10 }),
@@ -862,7 +862,7 @@ Diapsida
     }),
 
     K.plate('heart2', 'Outflow cartilages', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Outflow cartilages' },
       panels: [I('Cook2017_Fig15_outflow-cartilages.jpg', 'Cook et al. 2017')],
       foot: [{ text: 'Two cartilages, not one' }],
@@ -898,7 +898,7 @@ Diapsida
     }),
 
     K.plate('gut', 'Stomach', {
-      tier: 2, min: 2,
+      min: 2,
       head: { name: 'Crocodilian stomach', facts: '_Crocodylus niloticus_' },
       panels: [
         I('Shaker2021_Fig1_croc-GI-in-situ.jpg', 'Shaker & Ibrahium 2021'),
@@ -919,7 +919,7 @@ Diapsida
     }),
 
     K.plate('jaw', 'Crocodylian jaw', {
-      tier: 2, min: 2,
+      min: 2,
       head: { name: 'Alligator jaw muscles' },
       panels: [
         I('J5_alligator_jaw.gif', '_Alligator mississippiensis_ · OUVC 10389 · Witmer Lab · MorphoSource 000542268'),
@@ -933,8 +933,8 @@ Diapsida
       ]
     }),
 
-    K.plate('limbs', 'Gallop or grip', {
-      tier: 2, min: 2,
+    K.plate('limbs', 'Crocodile vs. alligator limb muscles', {
+      min: 2,
       head: { name: 'Crocodilian muscles', facts: 'crocodiles vs. alligators' },
       panels: [I('Allen2014_Fig1_croc-limb-muscles.jpg', 'Allen et al. 2014')],
       foot: [{ text: 'Crocodiles: long fibers → gallop', m: 'limb' }, { text: 'Alligators: thick muscles → force', m: 'limb', at: 1 }, { text: 'Caudofemoralis: hindlimb retractor', m: 'limb', at: 2 }],
@@ -951,7 +951,7 @@ Diapsida
     }),
 
     K.plate('forelimb', 'Forelimb', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Lizard & Alligator brachial plexus' },
       panels: [
         I('F3_alligator_forelimb.gif', '_Alligator mississippiensis_ · UF Herp 21461 · oVert · MorphoSource 000600642'),
@@ -965,7 +965,7 @@ Diapsida
     }),
 
     K.plate('klink', 'Croc limbs in 3D', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: '_Crocodylus porosus_' },
       panels: [
         I('Klinkhamer2017_Fig5_croc-forelimb-3D.jpg', 'Klinkhamer et al. 2017'),
@@ -980,7 +980,7 @@ Diapsida
     }),
 
     K.plate('iso', 'ISOs', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Integumentary sensory organs' },
       panels: [I('ph_Crocodylus-acutus.jpg', '_Crocodylus acutus_ · jimdaniels · iNaturalist · CC BY-NC', { label: 'the dots on the jaws' })],
       foot: [{ text: 'Dome pressure receptors' }, { text: 'CN V' }, { text: 'More sensitive than a fingertip', at: 1 }],
@@ -1087,7 +1087,7 @@ Diapsida
     }),
 
     K.plate('sph-repro', 'No hemipenes', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: '_Sphenodon_ trunk' },
       panels: [M('d4c51970dac94f39bceb47916b73c717', '_Sphenodon punctatus_ UF 14110 · Blackburn Lab · Sketchfab', { label: 'ribs, uncinates, gastralia', short: '_Sphenodon_ skeleton', aspect: 16 / 9 })],
       foot: [{ text: 'Uncinate processes' }, { text: 'Gastralia', at: 1 }, { text: 'No hemipenes', at: 1 }],
@@ -1099,7 +1099,7 @@ Diapsida
     }),
 
     K.plate('scales', 'Scales', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Scales' },
       panels: [I('Chang2009_Fig1_reptile-scale-types.jpg', 'Chang et al. 2009')],
       foot: [{ text: 'β-keratin' }, { text: 'No follicle', at: 1 }],

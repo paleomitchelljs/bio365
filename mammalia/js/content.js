@@ -1,5 +1,5 @@
 /* Lecture 5 of 5: Mammalia. From lectures/outlines/L5_Mammalia.md in the comparative repo.
- * One lecture for all mammals: the toolkit (jaw–ear–teeth, trunk, reproduction, heat), then one
+ * One lecture for all mammals: mammal characteristics (jaw–ear–teeth, trunk, reproduction, heat), then one
  * anatomical hero per clade. Tier 2 holds the outline's cuttable (⏩) blocks.
  * On screen: clade names, anatomy, a few numbers. Everything else is in notes (S). */
 (function () {
@@ -93,14 +93,14 @@ Gnathostomata
       sub: 'mammals',
       pic: 'img/ph_Didelphis.jpg', cap: '_Didelphis virginiana_, the Virginia opossum · iNaturalist · CC0',
       notes: [
-        "Sections: mammal toolkit (jaw and ear, braincase, teeth, trunk, skin and heat, posture) · Monotremata · reproduction · Metatheria · Eutheria",
+        "Sections: mammal characteristics (jaw and ear, braincase, teeth, trunk, skin and heat, posture) · Monotremata · reproduction · Metatheria · Eutheria",
         "Level 2: additional clade slides"
       ]
     }),
 
     K.plate('trunk-hook', 'The elephant trunk', {
       min: 3,
-      head: { name: 'The trunk is a face' },
+      head: { name: 'Elephant trunk: nose and upper lip' },
       panels: [
         I('ph_Loxodonta.jpg', '_Loxodonta cyclotis_ · pfaucher · iNaturalist · CC BY-NC', { label: 'forest elephant' }),
         M('d982240ed37d429bbcf5953f0212cf70', SF('African Forest Elephant skull', 'University of Dundee Museum Collections'), { label: 'skull: where is the trunk?', short: 'Forest elephant skull', aspect: 4 / 3 })
@@ -131,8 +131,8 @@ Gnathostomata
       ]
     }),
 
-    /* ------------------------------------------------------------ toolkit */
-    K.part('p-kit', 'The mammal toolkit'),
+    /* ------------------------------------------------------------ mammal characteristics */
+    K.part('p-traits', 'Mammal Characteristics'),
 
     K.plate('jaw', 'Jaw and ear', {
       min: 3,
@@ -242,7 +242,7 @@ Gnathostomata
     }),
 
     K.plate('forelimb', 'Forelimb', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: 'Mammal forelimb' },
       panels: [
         I('F5_mammal_forelimb.gif', '_Lenothrix canus_ · AMNH M-240359 · MorphoSource 000602402'),
@@ -303,7 +303,7 @@ Gnathostomata
     }),
 
     K.plate('mono-girdle', 'Echidna girdle', {
-      tier: 2, min: 1, mini: mm('Monotremata'),
+      min: 1, mini: mm('Monotremata'),
       head: { name: 'Echidna pectoral girdle' },
       panels: [I('Griffiths1989_Fig15.5_echidna-pectoral-girdle.jpg', 'Griffiths 1989')],
       notes: [
@@ -351,7 +351,7 @@ Gnathostomata
     }),
 
     /* ------------------------------------------------------------ reproduction */
-    K.part('p-repro', 'Three ways to reproduce'),
+    K.part('p-repro', 'Mammal reproductive modes'),
 
     K.grid('repro', 'Reproduction', {
       min: 4, reveal: 'col', px: 24,
@@ -389,7 +389,7 @@ Gnathostomata
 
     K.plate('placenta', 'Placenta', {
       min: 3,
-      head: { name: 'Placenta as repurposing' },
+      head: { name: 'Placenta origins' },
       panels: [
         I('GriffithWagner2017_Fig2_viviparity-origins.jpg', 'Griffith & Wagner 2017'),
         I('GriffithWagner2017_Fig3_placenta-tissues.jpg', 'Griffith & Wagner 2017', { at: 2 })
@@ -422,7 +422,7 @@ Gnathostomata
     }),
 
     K.plate('wombat', 'Wombats and koalas', {
-      tier: 2, min: 2, mini: mm('Metatheria'),
+      min: 2, mini: mm('Metatheria'),
       head: { name: 'More marsupials' },
       panels: [I('ph_Vombatus.jpg', '_Vombatus ursinus_ · Simon Grove · iNaturalist · CC BY-NC', { label: 'wombats' }), I('ph_Phascolarctos.jpg', '_Phascolarctos cinereus_ · KBarnes87 · iNaturalist · CC BY-NC', { label: 'koala', at: 1 })],
       foot: [{ text: 'wombat: backward pouch · cube feces' }, { text: 'koala: velar vocal folds', at: 1 }, { text: 'marsupial moles', at: 1 }, { text: 'thylacine: 1936', at: 2 }, { text: 'devil facial tumor: ~1986', at: 2 }],
@@ -436,7 +436,7 @@ Gnathostomata
     }),
 
     /* ------------------------------------------------------------ eutherians */
-    K.part('p-eu', 'Eutheria: one hero each'),
+    K.part('p-eu', 'Eutheria: one example per superorder'),
 
     K.plate('xenarthra', 'Xenarthra', {
       min: 2, mini: mm('Xenarthra'),
@@ -568,7 +568,7 @@ Gnathostomata
     }),
 
     K.plate('laura-rest', 'Other laurasiatherians', {
-      tier: 2, min: 1.5, mini: mm('Laurasiatheria'),
+      min: 1.5, mini: mm('Laurasiatheria'),
       head: { name: 'Laurasiatheria' },
       panels: [I('ph_Condylura.jpg', '_Condylura cristata_ · ginebigkwe · iNaturalist · CC BY-NC', { label: 'star-nosed mole' })],
       foot: [{ text: 'cows ferment in front, horses behind' }, { text: 'carnivores: shearing carnassials', at: 1 }, { text: 'star-nosed mole: touch', at: 2 }],
@@ -606,7 +606,7 @@ Gnathostomata
       ]
     }),
 
-    K.grid('sea', 'Back to the sea', {
+    K.grid('sea', 'Marine mammals', {
       min: 2, reveal: 'col',
       head: ['', 'tail-swimmers', 'flipper-swimmers'],
       rows: [
@@ -659,7 +659,7 @@ Gnathostomata
     }),
 
     K.plate('practice2', 'Capstone tree', {
-      tier: 2, min: 1,
+      min: 1,
       head: { name: 'Capstone tree', facts: 'the whole course' },
       panels: [],
       foot: ['anteater', 'kangaroo', 'chameleon', 'opossum', 'dove', 'pangolin', 'echidna', 'lizardfish', 'cobra', 'gecko', 'manatee', 'bat', 'mouse', 'crocodile', 'platypus', 'armadillo', 'great white', '_Sphenodon_', 'human', 'aardvark', 'dolphin'].map((text) => ({ text })),
@@ -670,16 +670,14 @@ Gnathostomata
     }),
 
     K.tree('practice2-a', 'Capstone tree: answer', {
-      tier: 2, min: 4, src: PRACTICE2,
+      min: 4, src: PRACTICE2,
       steps: [{}, { hi: ['Amniota'] }, { hi: ['Mammalia'] }, { hi: ['Eutheria'] }, { hi: ['Xenarthra'] }, { hi: ['Squamata'] }],
-      notes: []
+      notes: ['The 4 placental superorders are the solid part; order inside Afrotheria is shown for context']
     }),
 
     K.models('models', '3D models', { notes: [
                                     "All 3D models in the deck, live (Sketchfab; needs the network)"
-                                  ] }),
-
-    K.practiceTips({ lines: ['The 4 placental superorders are the solid part; order inside Afrotheria is shown for context'] })
+                                  ] })
   ];
 
   window.DECK = { title: 'Mammalia', session: 50, minutes: 60, segments };

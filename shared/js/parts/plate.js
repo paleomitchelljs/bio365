@@ -79,7 +79,8 @@
       const e = D.el('div', 'pl2-p pl2-x', root);
       e.style.cssText = `left:${Math.round(vertical ? box[0] : x)}px;top:${Math.round(y)}px;width:${Math.round(sl)}px;height:${Math.round(sh + ex)}px;`;
       let swaps = null;
-      const fr = D.el('div', 'pl2-img' + (p.embed ? ' pl2-3d' : ''), e);
+      /* a model animation (K.sf) is cropped to the model on the slide's own colour: no frame */
+      const fr = D.el('div', 'pl2-img' + (p.embed ? ' pl2-3d' : '') + (p.sf ? ' pl2-anim' : ''), e);
       const off = Math.round((sl - sw) / 2);
       fr.style.cssText = `left:${off}px;top:0;width:${Math.round(sw)}px;height:${Math.round(sh)}px;`;
       if (p.embed) {
@@ -130,6 +131,9 @@
       top = 96;
     }
     let chipW = 0;
+    /* where the chips go is chosen below (under the pictures or in a column at the left), unless
+     * a key, a tall column or a card between the figures fixes the layout */
+    const auto = def.foot && def.foot.length && !def.key && !def.tall && !def.between && def.panels.length;
     if (def.foot && def.foot.length) {
       const f = foot = D.el('div', 'pl2-foot', root);
       def.foot.forEach((c) => {
@@ -138,7 +142,7 @@
       });
       /* chips wrap: guess how many rows of them there are from their length */
       chipW = def.foot.reduce((t, c) => t + (String(c.text).replace(/[_*]/g, '').length + (c.m && D.MBLOCK[c.m] ? D.MBLOCK[c.m].length * 0.8 + 2 : 0)) * 14 + 70, 0);
-      if (def.side) { f.classList.add('side'); right = 1070; } else bottom = H - 84 * Math.ceil(chipW / 1480);
+      if (def.side && !auto) { f.classList.add('side'); right = 1070; } else bottom = H - 84 * Math.ceil(chipW / 1480);
     }
     if (def.key) {
       const k = D.el('div', 'pl2-key', root);
@@ -159,9 +163,48 @@
         if (!def.side) bottom = H - 84 * Math.ceil(chipW / (right - 120));
       }
     }
-    els = els.concat(def.between || def.rows === 1
-      ? D.plateRow(root, def.panels, [40, top + 8, right - 40, bottom - top - 8], 'row', { gap: def.between ? MIDGAP : 0 })
-      : rows(root, def.panels, [40, top + 8, right - 40, bottom - top - 8], Array.isArray(def.rows) ? def.rows : null));
+    /* the pictures in a box: one row, or the best of rows() */
+    const place = (layer, box) => def.between || def.rows === 1
+      ? D.plateRow(layer, def.panels, box, 'row', { gap: def.between ? MIDGAP : 0 })
+      : rows(layer, def.panels, box, Array.isArray(def.rows) ? def.rows : null);
+    if (!auto) els = els.concat(place(root, [40, top + 8, right - 40, bottom - top - 8]));
+    else {
+      /* Chips under the pictures, or in a column at the left: whichever shows the pictures
+       * bigger. Figures come first; the words go where they cost the figures least. */
+      const longest = Math.max(...def.foot.map((c) => (String(c.text).replace(/[_*]/g, '').length + (c.m && D.MBLOCK[c.m] ? D.MBLOCK[c.m].length * 0.8 + 2 : 0)) * 14 + 70));
+      const colW = Math.round(Math.min(440, Math.max(280, longest)));
+      // each chip in the column: a line per colW of text, 34px a line, plus its padding and the gap
+      const colH = def.foot.reduce((t, c) => t + 30 + 34 * Math.ceil(((String(c.text).length + (c.m ? 12 : 0)) * 14 + 70) / colW) + 22, 0);
+      const size = (out) => out.reduce((a, o) => a + Math.sqrt(o.iw * o.h), 0);
+      const under = D.el('div', 'pl2', root);
+      const uOut = place(under, [40, top + 8, right - 40, bottom - top - 8]);
+      let side = null;
+      if (colH <= H - top - 16) {
+        side = D.el('div', 'pl2', root);
+        const x = 40 + colW + GAP;
+        side = { layer: side, out: place(side, [x, top + 8, right - x, H - top - 8]) };
+      }
+      if (side && size(side.out) > size(uOut) * 1.06) {
+        under.remove();
+        els = els.concat(side.out);
+        foot.classList.add('side', 'left');
+        foot.style.width = colW + 'px';
+        foot.style.top = (top + 8) + 'px';
+      } else {
+        if (side) side.layer.remove();
+        els = els.concat(uOut);
+        /* the chips sit just under the pictures, and the two are centred together in the slide */
+        const ps = Array.from(under.querySelectorAll('.pl2-p'));
+        const y0 = Math.min(...ps.map((e) => parseFloat(e.style.top)));
+        const y1 = Math.max(...ps.map((e) => parseFloat(e.style.top) + parseFloat(e.style.height)));
+        const footH = H - bottom;
+        const dy = Math.round(Math.max(0, (H - top - 8 - (y1 - y0) - 18 - footH) / 2) + top + 8 - y0);
+        ps.forEach((e) => { e.style.top = (parseFloat(e.style.top) + dy) + 'px'; });
+        els.forEach((k) => { k.y += dy; });
+        foot.style.top = Math.round(y1 + dy + 18) + 'px';
+        foot.style.bottom = 'auto';
+      }
+    }
     if (def.between) {
       const a = els[0], b = els[1], m = def.between;
       const card = D.el('div', 'pl2-lab big pl2-x pl2-mid' + (m.role ? ' r-' + m.role : ''), root, ROLE(m.role) + `<span>${D.fmt(m.text)}</span>`);

@@ -214,7 +214,7 @@ Aves
 
     K.plate('bone', 'Wing bones', {
       min: 2.5,
-      head: { name: 'Light bones' },
+      head: { name: 'Pneumatic bones' },
       panels: [I('Chin2017_Fig2_wing-bone-loading.jpg', 'Chin et al. 2017')],
       foot: [{ text: 'air sacs inside the bone' }, { text: 'thin walls, wide tubes', at: 1 }, { text: 'laminar bone resists twisting', at: 2 }],
       side: true,
@@ -262,9 +262,9 @@ Aves
       ]
     }),
 
-    K.plate('coupling', 'Automatic wrist', {
+    K.plate('coupling', 'Wing coupling', {
       min: 4,
-      head: { name: 'Elbow and wrist move together' },
+      head: { name: 'Linked elbow and wrist' },
       panels: [
         I('F4_bird_wing_coupling.gif', '_Larus brachyrhynchus_ · KU Birds 67424 · MorphoSource 000476291'),
         I('Chin2017_Fig3_wing-muscles-EMG.jpg', 'Chin et al. 2017', { at: 2 })
@@ -279,8 +279,8 @@ Aves
       ]
     }),
 
-    K.plate('flight-tree', 'Flight, three times', {
-      tier: 2, min: 1.5,
+    K.plate('flight-tree', 'Three origins of flight', {
+      min: 1.5,
       head: { name: 'Birds and bats' },
       panels: [I('Chin2017_Fig1_bird-bat-flight-phylogeny.jpg', 'Chin et al. 2017')],
       notes: [
@@ -364,7 +364,7 @@ Aves
     }),
 
     /* ------------------------------------------------------------ feeding */
-    K.part('p-feed', 'Feeding without teeth'),
+    K.part('p-feed', 'Beak and tongue'),
 
     K.plate('hyoid', 'Tongue skeleton', {
       min: 4,
@@ -406,7 +406,7 @@ Aves
 
     K.plate('kinesis', 'Skull kinesis', {
       min: 2,
-      head: { name: 'The upper bill moves' },
+      head: { name: 'Cranial kinesis' },
       panels: [
         I('J6_ostrich_cranial_kinesis.gif', '_Struthio camelus_ · OUVC 10636 · Witmer Lab · MorphoSource 000542253'),
         M('ea49d0dd500647cbb4b61ad5ca9e659a', SF('Mallard duck skull joints', 'Holliday Lab'), { label: 'mallard skull joints', short: 'Mallard skull joints', at: 1, aspect: 4 / 3 })
@@ -517,15 +517,14 @@ Aves
       steps: [{}, { hi: ['Galloanserae'] }, { hi: ['Neoaves'] }],
       notes: [
         "Loon + pelican (Phaethoquornithes); kookaburra with parrots + passerines (Telluraves) (Stiller et al. 2024)",
-        "Course tree (jonsmitchell.com/phylo) leaves Neoaves unresolved"
+        "Course tree (jonsmitchell.com/phylo) leaves Neoaves unresolved",
+        "Order inside Neoaves: shown for context"
       ]
     }),
 
     K.models('models', '3D models', { notes: [
                                     "All 3D models in the deck, live (Sketchfab; needs the network)"
-                                  ] }),
-
-    K.practiceTips({ lines: ['Order inside Neoaves: shown for context'] })
+                                  ] })
   ];
 
   window.DECK = { title: 'Aves', session: 50, minutes: 55, segments };

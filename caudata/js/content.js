@@ -115,7 +115,7 @@ Gnathostomata
 
     K.plate('waves', 'Swim and walk', {
       min: 2.5,
-      head: { name: 'Water and land' },
+      head: { name: 'Swimming vs. walking' },
       panels: [
         I('A1_salamander_swim_traveling.gif', '_Cryptobranchus_, dorsal · ' + MS('UF Herp 88726', '000036424'), { label: 'traveling wave' }),
         I('A1_salamander_walk_standing.gif', '_Cryptobranchus_, dorsal · ' + MS('UF Herp 88726', '000036424'), { label: 'standing wave', at: 1 })
@@ -255,7 +255,7 @@ Gnathostomata
     }),
 
     K.plate('dicampto', 'Dicamptodontidae', {
-      tier: 2, min: 0.5, mini: at('Dicamptodontidae'),
+      min: 0.5, mini: at('Dicamptodontidae'),
       head: { name: 'Dicamptodontidae', facts: 'Pacific giant salamanders' },
       panels: [I('ph_Dicamptodon.jpg', '_D. tenebrosus_ · Tony Iwane · iNaturalist · CC BY-NC'), I('ph_Dicamptodon-stream.jpg', '_Dicamptodon_ larva · Todd Pierson')],
       foot: [{ text: 'facultative paedomorphs' }],
@@ -286,7 +286,7 @@ Gnathostomata
     }),
 
     K.plate('rhyaco', 'Rhyacotritonidae', {
-      tier: 2, min: 0.5, mini: at('Rhyacotritonidae'),
+      min: 0.5, mini: at('Rhyacotritonidae'),
       head: { name: 'Rhyacotritonidae', facts: 'Pacific Northwest' },
       panels: [I('ph_Rhyacotriton.jpg', '_R. kezeri_ · corndog · iNaturalist · CC BY-NC'), I('ph_Rhyacotriton-b.jpg', '_R. variegatus_ · spencer_riffle · iNaturalist · CC BY-NC')],
       foot: [{ text: '4 species' }, { text: 'no paedomorphs' }],
@@ -341,7 +341,7 @@ Gnathostomata
 
     K.part('p-skull', 'Skull'),
 
-    K.plate('schoch', 'Fewer bones', {
+    K.plate('schoch', 'Skull bone loss', {
       min: 3,
       head: { name: 'Temnospondyl → batrachian' },
       panels: [
@@ -389,7 +389,7 @@ Gnathostomata
     }),
 
     K.plate('eurycea', '_Eurycea rathbuni_', {
-      tier: 2, min: 1.5,
+      min: 1.5,
       head: { name: '_Eurycea rathbuni_', facts: 'Texas blind salamander' },
       panels: [I('Clemen2009_Fig1_Eurycea-rathbuni-skull.jpg', 'Clemen, Sever & Greven 2009')],
       foot: [{ text: 'no maxillae' }, { text: '47–49 premaxillary teeth' }, { text: '~85 dentary teeth' }],
@@ -444,9 +444,9 @@ Gnathostomata
       ]
     }),
 
-    K.plate('bite', 'Biting with the neck', {
+    K.plate('bite', 'Head-flexion biting', {
       min: 2.5,
-      head: { name: 'Biting with the neck', facts: '_Desmognathus_' },
+      head: { name: 'Head-flexion biting', facts: '_Desmognathus_' },
       panels: [
         I('J2_desmognathine_head_flexion_bite.gif', 'Schematic on _Plethodon glutinosus_ · ' + MS('UF Herp 3183', '000116731')),
         I('Deban2017_Fig7_bite-force-traces.jpg', 'Deban & Richardson 2017', { at: 1 })
@@ -480,7 +480,7 @@ Gnathostomata
     }),
 
     K.grid('paedo-t', 'Larval, adult, specialized', {
-      tier: 2, min: 2, reveal: 'row',
+      min: 2, reveal: 'row',
       head: ['', 'larval', 'adult', 'specialized'],
       rows: [['_Siren_', '18', '8', '9'], ['_Amphiuma_', '6', '21', '9'], ['_Andrias_', '3', '23', '3'], ['axolotl', '12', '10', '*0*']],
       notes: [
@@ -562,7 +562,7 @@ Gnathostomata
     }),
 
     K.plate('boundary', 'Head–trunk boundary', {
-      tier: 2, min: 3,
+      min: 3,
       head: { name: 'Head–trunk boundary' },
       panels: [I('Sefton2016_Fig6_head-trunk-boundary.jpg', 'Sefton, Bhullar, Mohaddes & Hanken 2016')],
       foot: [{ text: 'cucullaris → trapezius', m: 'a3' }, { text: 'from beside somites 1–3', at: 1 }],
@@ -591,7 +591,7 @@ Gnathostomata
     }),
 
     K.plate('brain', 'Brain', {
-      tier: 2, min: 2,
+      min: 2,
       head: { name: 'Axolotl brain' },
       panels: [
         SF('1a668bb1f4bf49cc9cf93ae6c13c0e83', '"Brain of Ambystoma mexicanum" · GigaScience · Sketchfab · CC BY', { short: 'Axolotl brain', aspect: 16 / 10 }),
@@ -705,15 +705,14 @@ Gnathostomata
       steps: [{}, { hi: ['Batrachia'] }, { hi: ['Caudata'] }],
       notes: [
         "Order inside Salamandroidea: mudpuppy closer to red-backed salamander than either is to the newt (Hime et al. 2021)",
-        "Midwife toad (Alytidae) closer to tree frogs than _Ascaphus_ is"
+        "Midwife toad (Alytidae) closer to tree frogs than _Ascaphus_ is",
+        "Order inside Salamandroidea: shown for context"
       ]
     }),
 
     K.models('models', '3D models', { notes: [
                                     "All 3D models in the deck, live (Sketchfab; needs the network)"
-                                  ] }),
-
-    K.practiceTips({ lines: ['Order inside Salamandroidea: shown for context'] })
+                                  ] })
   ];
 
   window.DECK = { title: 'Caudata', session: 50, minutes: 75, segments };

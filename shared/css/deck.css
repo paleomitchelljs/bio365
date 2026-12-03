@@ -218,6 +218,8 @@ i { font-style: italic; }
 .pl2-p { position: absolute; }
 .pl2-img { position: absolute; overflow: hidden; border-radius: 10px; background: #fff; box-shadow: 0 0 0 2px var(--rule); }
 .pl2-img img { position: absolute; max-width: none; user-select: none; -webkit-user-drag: none; }
+/* a model animation: no frame, it sits on the slide (its background is the board colour) */
+.pl2-img.pl2-anim { background: #f9fbfa; box-shadow: none; }
 /* a live Sketchfab model (K.sf): a dark well whatever the theme, so bone and skin read */
 .pl2-3d { background: radial-gradient(ellipse at 50% 40%, #4a4a50, #1c1c1f 75%); }
 .pl2-3d iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
@@ -241,15 +243,17 @@ i { font-style: italic; }
 .fg-img.pick { cursor: pointer; }
 .pl2-foot.side { left: auto; right: 40px; top: 120px; bottom: 20px; width: 440px; flex-direction: column; justify-content: center; align-items: stretch; gap: 22px; }
 .pl2-foot.side .pl2-lab.big { width: auto; max-width: none; border-radius: 30px; }
+/* chips in a column at the left (plate picks this when it shows the pictures bigger) */
+.pl2-foot.side.left { left: 40px; right: auto; bottom: 8px; justify-content: center; }
 
 /* ===================================================================
  * BIO 365 additions: cover, trees, clues, grid, plate extras.
  * =================================================================== */
-.cover { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 80px 90px 40px; }
+.cover { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 44px 90px 16px; }
 .cv-title { font: 700 112px/1.02 var(--font-ui); letter-spacing: -0.01em; }
 .cv-sub { margin: 18px 0 0 6px; font: 600 34px var(--font-ui); color: var(--muted); }
-.cv-fig { flex: 1 1 auto; min-height: 0; margin: 24px 0 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
-.cv-fig img { flex: 0 1 auto; min-height: 0; max-width: 100%; object-fit: contain; border-radius: 18px; background: #fff; padding: 10px 24px; user-select: none; }
+.cv-fig { flex: 1 1 auto; min-height: 0; margin: 12px 0 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+.cv-fig img { flex: 0 1 auto; min-height: 0; max-width: 100%; object-fit: contain; border-radius: 18px; background: #fff; padding: 0; user-select: none; }
 .cv-fig figcaption { flex: none; font: 400 19px var(--font-ui); color: var(--muted); }
 
 /* part cards: a section title in big type */
@@ -301,7 +305,7 @@ i { font-style: italic; }
 .cl-ans em { color: inherit; }
 
 /* grid: small tables of terms */
-.gd { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); border-collapse: separate; border-spacing: 8px; font-size: 27px; max-width: 1540px; }
+.gd { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); border-collapse: separate; border-spacing: 8px; font-size: 27px; width: max-content; max-width: 1540px; }
 .gd th, .gd td { padding: 10px 20px; line-height: 1.15; text-align: center; border-radius: 14px; transition: opacity 0.35s; }
 .gd td { font-weight: 600; background: var(--card); border: 2px solid var(--rule); color: var(--ink); }
 .gd th { font-weight: 700; color: var(--ink-2); }
