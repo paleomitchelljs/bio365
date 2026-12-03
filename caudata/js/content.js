@@ -67,7 +67,7 @@ Gnathostomata
         I('ph_Andrias-holotype.jpg', 'The holotype, Teylers Museum · Ghedoghedo · Wikimedia Commons · CC BY-SA 4.0'),
         I('ph_Andrias.jpg', '_Andrias japonicus_ · Lada Malek · iNaturalist · CC BY-NC', { label: '_Andrias_ today', at: 2 })
       ],
-      foot: [{ text: '1726: "a man drowned in the Flood"', at: 0 }, { text: 'c. 1811: Cuvier says giant salamander', at: 1 }, { text: '_Andrias_, still alive', at: 2 }],
+      foot: [{ text: '1726: described as a man who drowned in Noah\'s flood', at: 0 }, { text: 'c. 1811: Cuvier shows it is a giant salamander', at: 1 }, { text: '_Andrias_ is still alive: up to 5½ feet and 50 pounds', at: 2 }],
       notes: [
         "1726: Scheuchzer, _Homo diluvii testis_ (\"man, witness of the Flood\"); Miocene slab from Öhningen, Germany",
         "c. 1811: Cuvier identifies it as a giant salamander",
@@ -97,9 +97,9 @@ Gnathostomata
         SF('1484d32a04374e3d9cd718c0625d622f', '"Muscles of an adult Ambystoma mexicanum" · GigaScience · Sketchfab · CC BY', { label: 'axolotl: head muscles', short: 'Axolotl head muscles', at: 1 })
       ],
       foot: [
-        { text: 'above the septum · dorsal rami', m: 'epax' },
-        { text: 'below the septum: 3 layers · ventral rami', m: 'hypax', at: 1 },
-        { text: 'new job on land: resist twisting', m: 'hypax', at: 2 }
+        { text: 'Epaxials: above the horizontal septum, nerves from the dorsal rami', m: 'epax' },
+        { text: 'Hypaxials: below the septum, in 3 layers, nerves from the ventral rami', m: 'hypax', at: 1 },
+        { text: 'On land, the hypaxials keep the trunk from twisting', m: 'hypax', at: 2 }
       ],
       notes: [
         "Generalized tetrapod body: sprawling limbs, lateral undulation, cutaneous respiration",
@@ -158,7 +158,7 @@ Gnathostomata
         I('ph_Cryptobranchus-hand.jpg', '_Cryptobranchus alleganiensis_ · Jance S Carter · iNaturalist · CC BY-NC', { label: 'hellbender: skin folds' }),
         SF('879fc03673e84b00a788290ca835ae4e', '_Andrias japonicus_ FMNH 31356 · Blackburn Lab · Sketchfab', { label: '_Andrias_ skeleton', short: '_Andrias_ skeleton', at: 1, aspect: 16 / 10 })
       ],
-      foot: [{ text: 'adults keep 1 pair of gill slits' }, { text: 'disjunct: E Asia + E North America', at: 1 }],
+      foot: [{ text: 'Adults keep one pair of gill slits (cryptobranch: "hidden gills")' }, { text: 'Only in China and Japan, and the Appalachians and Ozarks', at: 1 }],
       notes: [
         "_kryptos_ hidden + _branchia_ gill",
         "_Andrias_: to ~1.8 m; several species (_A. sligoi_, 2019); wild populations largely farm-admixed",
@@ -177,9 +177,9 @@ Gnathostomata
       panels: [
         SF('31cd72d784ae4190b1b05f2cf0a72613', '_Hynobius nebulosus_, live scan · ffish.asia / floraZia · Sketchfab · CC0', { label: '_Hynobius_', short: '_Hynobius_, live scan', aspect: 16 / 10 }),
         I('ph_Onychodactylus.jpg', '_O. fischeri_ · Alexander A. Fomichev · iNaturalist · CC BY', { label: '_Onychodactylus_: lungless', at: 1 }),
-        I('ph_Salamandrella.jpg', '_Salamandrella keyserlingii_ · Ilya Filippov · iNaturalist · CC BY', { label: '_Salamandrella_: freezes', at: 2 })
+        I('ph_Salamandrella.jpg', '_Salamandrella keyserlingii_ · Ilya Filippov · iNaturalist · CC BY', { label: '_Salamandrella_: freezes solid and survives', at: 2 })
       ],
-      foot: [{ text: 'external fertilization' }, { text: 'lungs, except _Onychodactylus_' }],
+      foot: [{ text: 'External fertilization' }, { text: 'Lungs, except _Onychodactylus_: it breathes only through its skin' }],
       notes: [
         "~90 species; Asia",
         "External fertilization",
@@ -196,7 +196,7 @@ Gnathostomata
         I('ph_Siren.jpg', '_Siren reticulata_ · Daniel Folds · iNaturalist · CC BY-NC', { label: 'external gills, forelimbs only' }),
         SF('f258d5a50e8d448ab1ccb6830ae28cf0', '"Lesser Siren Skeleton" · Blackburn Lab · Sketchfab', { label: 'no hind limbs, no pelvis', short: '_Siren_ skeleton', aspect: 16 / 10 })
       ],
-      foot: [{ text: 'horny beak' }, { text: '3 pairs of gill slits' }, { text: 'no hind limbs', at: 1 }],
+      foot: [{ text: 'Keratin (horny) beak' }, { text: 'Three pairs of gill slits' }, { text: 'Front legs only: no hind legs, no pelvis', at: 1 }],
       notes: [
         "SE US (lesser siren to the Great Lakes and NE Mexico); permanently gilled",
         "Keratinous beak on a toothless premaxilla (Iordansky 2001)",
@@ -217,7 +217,7 @@ Gnathostomata
         I('Wu2012_Fig5_Pachytriton-skull-frontosquamosal-arch.jpg', 'Wu, Wang & Hanken 2012', { label: 'frontosquamosal arch', at: 1 }),
         I('ph_newt-larva.jpg', 'eastern newt larva · Brian Gratwicke · iNaturalist · CC BY', { label: 'larva', at: 2 })
       ],
-      foot: [{ text: 'larva → eft → adult', at: 2 }],
+      foot: [{ text: 'Three stages: larva in the water → eft on land → adult back in the water', at: 2 }],
       notes: [
         "Keratinized, rough skin; desiccation-resistant",
         "Life cycle: aquatic larva → terrestrial eft → aquatic adult",
@@ -241,7 +241,7 @@ Gnathostomata
         I('ph_axolotl.jpg', '_A. mexicanum_, wild type · Juan Cruzado Cortés · iNaturalist · CC BY-SA', { label: 'axolotl' }),
         I('ph_Ambystoma-laterale.jpg', '_A. laterale_ · Nick Tepper · iNaturalist · CC BY-NC', { label: 'blue-spotted', at: 1 })
       ],
-      foot: [{ text: 'vernal pools' }, { text: 'unisexual _Ambystoma_', at: 1 }, { text: 'kleptogenesis', at: 1 }],
+      foot: [{ text: 'Lay eggs in vernal pools, which have no fish' }, { text: 'Unisexual _Ambystoma_: all-female hybrids', at: 1 }, { text: 'Kleptogenesis: they use sperm from other species, and usually throw the genes away', at: 1 }],
       notes: [
         "Ambystomatidae: North America; mole salamanders; fossorial adults",
         "Breed in vernal pools; early breeding vs. freezing risk; late breeding vs. predation by earlier larvae and odonates",
@@ -258,7 +258,7 @@ Gnathostomata
       min: 0.5, mini: at('Dicamptodontidae'),
       head: { name: 'Dicamptodontidae', facts: 'Pacific giant salamanders' },
       panels: [I('ph_Dicamptodon.jpg', '_D. tenebrosus_ · Tony Iwane · iNaturalist · CC BY-NC'), I('ph_Dicamptodon-stream.jpg', '_Dicamptodon_ larva · Todd Pierson')],
-      foot: [{ text: 'facultative paedomorphs' }],
+      foot: [{ text: 'Some metamorphose, some stay paedomorphic, depending on the stream (facultative paedomorphs)' }],
       notes: [
         "_Dicamptodon_: Pacific Northwest; adults to ~35 cm; vocalize",
         "Facultative paedomorphosis in some species"
@@ -274,7 +274,7 @@ Gnathostomata
         SF('c04e618ff93b4af18b0113f159503ed7', '"Necturus Skull (Labeled)" by jdb56 · Sketchfab · CC BY', { short: '_Necturus_ skull', at: 1, aspect: 1 }),
         I('Bauer1997_Fig3_Necturus-depressors.jpg', 'Bauer 1997', { label: 'ceratomandibularis: a jaw opener', m: 'a2', at: 2 })
       ],
-      foot: [{ text: '2 pairs of gill slits' }, { text: '3 ceratobranchials' }],
+      foot: [{ text: 'Two pairs of gill slits' }, { text: 'Three ceratobranchials' }],
       notes: [
         "_Necturus_ (mudpuppy): eastern North America; _Proteus_ (olm): Dinaric karst caves, SE Europe",
         "Two pairs of gill slits; three ceratobranchials",
@@ -289,7 +289,7 @@ Gnathostomata
       min: 0.5, mini: at('Rhyacotritonidae'),
       head: { name: 'Rhyacotritonidae', facts: 'Pacific Northwest' },
       panels: [I('ph_Rhyacotriton.jpg', '_R. kezeri_ · corndog · iNaturalist · CC BY-NC'), I('ph_Rhyacotriton-b.jpg', '_R. variegatus_ · spencer_riffle · iNaturalist · CC BY-NC')],
-      foot: [{ text: '4 species' }, { text: 'no paedomorphs' }],
+      foot: [{ text: 'Four species, Pacific Northwest' }, { text: 'Never paedomorphic' }],
       notes: [
         "Rhyacotritonidae (torrent salamanders): 4 species; Pacific Northwest",
         "Cold seeps and splash zones of small streams",
@@ -305,7 +305,7 @@ Gnathostomata
         SF('95e31f7b5cc14c8fbcc71cecd6e18ac8', '"Two-Toed Amphiuma, Amphiumidae" · Florida Museum · Sketchfab', { short: '_Amphiuma_', aspect: 16 / 10 }),
         I('Iordansky2001_Fig1_Amphiuma-skull.jpg', 'Iordansky 2001', { label: 'temporal crest', at: 1 })
       ],
-      foot: [{ text: 'species by toe count: 1, 2 or 3' }, { text: 'larval ceratomandibularis kept', m: 'a2', at: 2 }],
+      foot: [{ text: 'Tell the species apart by toe count: 1, 2 or 3' }, { text: 'Adults keep the larval jaw opener (ceratomandibularis)', m: 'a2', at: 2 }],
       notes: [
         "Three species, SE US; to ~1.2 m",
         [
@@ -323,9 +323,9 @@ Gnathostomata
       head: { name: 'Plethodontidae', facts: 'lungless salamanders' },
       panels: [
         I('ph_Plethodon-yonahlossee.jpg', '_Plethodon yonahlossee_ · Ty Smith · iNaturalist · CC BY-NC', { label: 'no lungs' }),
-        I('ph_Eurycea-cirri.jpg', '_Eurycea_, males', { label: 'nasolabial groove · cirri', at: 1 }),
-        I('ph_Plethodon-courtship.jpg', '_Plethodon_ courtship', { label: 'mental gland', at: 1 }),
-        I('ph_Plethodon-eggs.jpg', '_Plethodon_ · davehuth.com', { label: 'direct development', at: 2 })
+        I('ph_Eurycea-cirri.jpg', '_Eurycea_, males', { label: 'nasolabial grooves and cirri: smell the trail', at: 1 }),
+        I('ph_Plethodon-courtship.jpg', '_Plethodon_ courtship', { label: 'mental gland: courtship scent', at: 1 }),
+        I('ph_Plethodon-eggs.jpg', '_Plethodon_ · davehuth.com', { label: 'direct development: hatch as tiny adults', at: 2 })
       ],
       notes: [
         "Plethodontidae: most species-rich salamander family; lungless",
@@ -349,9 +349,9 @@ Gnathostomata
         I('Schoch2014_Fig4_jaw-muscles-open-skull.jpg', 'Schoch 2014', { at: 3 })
       ],
       foot: [
-        { text: 'keeps 19 of 41 dermal bones' },
-        { text: 'never forms: the last bones to ossify (jugal…)', at: 1 },
-        { text: 'some fuse instead of vanishing', at: 2 }
+        { text: 'Salamanders keep 19 of the 41 dermal skull bones' },
+        { text: 'The bones that ossified last (jugal…) never form', at: 1 },
+        { text: 'Some bones fuse instead of disappearing', at: 2 }
       ],
       side: true,
       notes: [
@@ -377,7 +377,7 @@ Gnathostomata
         SF('d1f2a430dd8c45ce8708d3debcbe0ba8', '"Spotted Salamander Skull Anatomy" · Blackburn Lab · Sketchfab', { label: 'bones coloured', short: 'Spotted salamander skull', aspect: 16 / 10 }),
         I('CT_Dicamptodon-skull.jpg', '_Dicamptodon ensatus_ · DigiMorph', { at: 1 })
       ],
-      foot: [{ text: 'no jugal' }, { text: 'open cheek' }, { text: '2 occipital condyles', at: 1 }, { text: 'pedicellate teeth', at: 2 }, { text: 'vomerine teeth', at: 2 }, { text: 'big hyobranchials', at: 3 }],
+      foot: [{ text: 'No jugal' }, { text: 'Open cheek: no bone joins the maxilla and squamosal' }, { text: 'Two occipital condyles', at: 1 }, { text: 'Pedicellate teeth', at: 2 }, { text: 'Teeth on the vomer', at: 2 }, { text: 'Huge hyoid (hyobranchial) bones', at: 3 }],
       notes: [
         "No jugal; cheek open into the orbit",
         "Two occipital condyles (also mammals)",
@@ -392,7 +392,7 @@ Gnathostomata
       min: 1.5,
       head: { name: '_Eurycea rathbuni_', facts: 'Texas blind salamander' },
       panels: [I('Clemen2009_Fig1_Eurycea-rathbuni-skull.jpg', 'Clemen, Sever & Greven 2009')],
-      foot: [{ text: 'no maxillae' }, { text: '47–49 premaxillary teeth' }, { text: '~85 dentary teeth' }],
+      foot: [{ text: 'No maxillae' }, { text: '47–49 teeth on the premaxilla' }, { text: '~85 teeth on the dentary' }],
       side: true,
       notes: [
         "_Eurycea rathbuni_ (Texas blind salamander): broad, flat skull",
@@ -411,7 +411,7 @@ Gnathostomata
         I('J1_salamander_jaw.gif', '_Plethodon glutinosus_ · ' + MS('UF Herp 3183', '000116731')),
         I('Bauer1997_Fig1_Triturus-larva-depressors.jpg', 'Larval _Triturus_ · Bauer 1997', { at: 2 })
       ],
-      foot: [{ text: 'adductor mandibulae: closes', m: 'a1' }, { text: 'depressor mandibulae: opens', m: 'a2', at: 1 }, { text: 'ceratomandibularis: opens too', m: 'a2', at: 2 }],
+      foot: [{ text: 'Adductor mandibulae closes the jaw', m: 'a1' }, { text: 'Depressor mandibulae opens it', m: 'a2', at: 1 }, { text: 'Ceratomandibularis opens it too', m: 'a2', at: 2 }],
       legend: SHORTEN,
       notes: [
         "Adductor mandibulae (arch 1, CN V3): inserts in front of the jaw joint; closes",
@@ -427,10 +427,10 @@ Gnathostomata
       head: { name: '_Desmognathus_' },
       panels: [
         I('ph_Desmognathus.jpg', '_D. amphileucus_ · Zach Lim · iNaturalist · CC BY-NC'),
-        I('Deban2017_Fig1_desmognathus-QP-muscle.jpg', 'Deban & Richardson 2017', { label: 'interhyoideus → quadratopectoralis', m: 'a2', at: 1 }),
-        I('Deban2017_Fig4_head-flexion-AM-ligament.jpg', 'Deban & Richardson 2017', { label: 'ligament: atlas → lower jaw', at: 2 })
+        I('Deban2017_Fig1_desmognathus-QP-muscle.jpg', 'Deban & Richardson 2017', { label: 'quadratopectoralis: a piece split off the interhyoideus', m: 'a2', at: 1 }),
+        I('Deban2017_Fig4_head-flexion-AM-ligament.jpg', 'Deban & Richardson 2017', { label: 'atlantomandibular ligament: atlas to lower jaw', at: 2 })
       ],
-      foot: [{ text: 'stalked occipital condyles', at: 3 }],
+      foot: [{ text: 'Stalked occipital condyles: the head lifts without moving the neck', at: 3 }],
       notes: [
         "_Desmognathus_ (dusky salamanders): stream-side plethodontids; wedge under rocks; thick neck",
         "Opens the mouth by raising the skull",
@@ -451,7 +451,7 @@ Gnathostomata
         I('J2_desmognathine_head_flexion_bite.gif', 'Schematic on _Plethodon glutinosus_ · ' + MS('UF Herp 3183', '000116731')),
         I('Deban2017_Fig7_bite-force-traces.jpg', 'Deban & Richardson 2017', { at: 1 })
       ],
-      foot: [{ text: 'quadratopectoralis: 73–85% of the bite', m: 'a2', at: 1 }, { text: 'bite ~13× a same-size _Pseudotriton_', at: 2 }, { text: 'caecilians close the jaw the same way', m: 'a2', at: 3 }],
+      foot: [{ text: 'Quadratopectoralis supplies 73–85% of the bite force', m: 'a2', at: 1 }, { text: 'Bites ~13× harder than a _Pseudotriton_ the same size', at: 2 }, { text: 'Caecilians also close the jaw with a 2nd-arch muscle', m: 'a2', at: 3 }],
       legend: SHORTEN,
       notes: [
         "QP: 73% of bite moment at rest, 85% with head flexed",
@@ -503,7 +503,7 @@ Gnathostomata
       min: 2.5,
       head: { name: '_Pachytriton_', facts: 'suction feeding' },
       panels: [I('Wu2012_Fig9-10_Pachytriton-hyobranchial.jpg', 'Wu, Wang & Hanken 2012')],
-      foot: [{ text: 'ossified basibranchial' }, { text: 'ossified ceratobranchial 2' }, { text: 'bowed epibranchial', at: 1 }],
+      foot: [{ text: 'Basibranchial is bone, not cartilage' }, { text: 'Ceratobranchial 2 is bone, not cartilage' }, { text: 'Bowed epibranchial pulls forward and down to open the throat', at: 1 }],
       side: true,
       notes: [
         "_Pachytriton_ (Chinese stout newts): aquatic suction feeders",
@@ -518,10 +518,10 @@ Gnathostomata
       head: { name: 'Ballistic tongues', facts: 'bolitoglossine plethodontids' },
       panels: [
         I('ph_Bolitoglossa.jpg', '_Bolitoglossa splendida_ · Wouter Beukema · iNaturalist · CC BY', { label: 'bolitoglossine' }),
-        I('fig_tongue-projection.jpg', 'tongue skeleton, 0–6 ms', { label: 'subarcualis rectus: fires it', m: 'a3' }),
-        I('ph_Hydromantes-tongue.jpg', '_Hydromantes_', { label: 'elastic recoil', at: 1 })
+        I('fig_tongue-projection.jpg', 'tongue skeleton, 0–6 ms', { label: 'subarcualis rectus fires the tongue out', m: 'a3' }),
+        I('ph_Hydromantes-tongue.jpg', '_Hydromantes_', { label: 'elastic recoil: the fastest motion of any vertebrate', at: 1 })
       ],
-      foot: [{ text: 'rectus cervicis: reels it back', m: 'hb', at: 2 }],
+      foot: [{ text: 'Rectus cervicis reels the tongue back in', m: 'hb', at: 2 }],
       notes: [
         "Bolitoglossines (_Bolitoglossa_, _Hydromantes_): projectile tongues",
         "Subarcualis rectus (arch 3, CN IX): spirals around the epibranchials; squeezes them forward",
@@ -545,7 +545,7 @@ Gnathostomata
         I('LewisHanken2017_Fig1_atrial-septum-schematic.jpg', 'Lewis & Hanken 2017', { label: 'AS1 · AS2' }),
         I('LewisHanken2017_Fig5_lunged-vs-lungless-atrium.jpg', 'Lewis & Hanken 2017', { label: 'lunged vs. lungless', at: 1 })
       ],
-      foot: [{ text: 'no AS2: plethodontids · _Onychodactylus_', at: 2 }, { text: 'no pulmonary vein', at: 3 }],
+      foot: [{ text: 'Lungless salamanders lose part of the wall between the atria (AS2)', at: 2 }, { text: 'No pulmonary vein: no lungs to drain', at: 3 }],
       notes: [
         "Lungless salamanders: cutaneous + buccopharyngeal gas exchange",
         "Atrial septa (Lewis & Hanken 2017)",
@@ -565,7 +565,7 @@ Gnathostomata
       min: 3,
       head: { name: 'Head–trunk boundary' },
       panels: [I('Sefton2016_Fig6_head-trunk-boundary.jpg', 'Sefton, Bhullar, Mohaddes & Hanken 2016')],
-      foot: [{ text: 'cucullaris → trapezius', m: 'a3' }, { text: 'from beside somites 1–3', at: 1 }],
+      foot: [{ text: 'Cucullaris becomes the trapezius', m: 'a3' }, { text: 'It grows from head mesoderm beside somites 1–3', at: 1 }],
       side: true,
       notes: [
         "Sefton et al. 2016: GFP grafts, axolotl",
@@ -597,7 +597,7 @@ Gnathostomata
         SF('1a668bb1f4bf49cc9cf93ae6c13c0e83', '"Brain of Ambystoma mexicanum" · GigaScience · Sketchfab · CC BY', { short: 'Axolotl brain', aspect: 16 / 10 }),
         I('ph_axolotl.jpg', '_A. mexicanum_, wild type · Juan Cruzado Cortés · iNaturalist · CC BY-SA')
       ],
-      foot: [{ text: 'tiny cerebellum (~0.15 mm³)' }, { text: 'myelin only at the back', at: 1 }, { text: 'huge genome: ~10× ours', at: 2 }],
+      foot: [{ text: 'Tiny cerebellum (~0.15 mm³)' }, { text: 'Myelin only in the back of the brain, none in the forebrain', at: 1 }, { text: 'Huge genome: ~10× the size of ours', at: 2 }],
       notes: [
         "Lazcano et al. 2021: axolotl MRI atlas",
         "Cerebellum ~0.15 mm³",
@@ -615,7 +615,7 @@ Gnathostomata
       panels: [
         I('ph_Taricha.jpg', '_Taricha granulosa_ · Elliot Janca · iNaturalist · CC BY-NC', { label: 'warning belly' }),
         I('ph_Thamnophis-Taricha.jpg', '_Thamnophis sirtalis_ eating _Taricha_', { at: 1 }),
-        I('fig_TTX-matching.jpg', 'Hanifin, Brodie & Brodie 2008', { label: 'toxicity ↔ resistance', at: 2 })
+        I('fig_TTX-matching.jpg', 'Hanifin, Brodie & Brodie 2008', { label: 'more toxic newts where the snakes are more resistant', at: 2 })
       ],
       notes: [
         "_Taricha_: tetrodotoxin (TTX) in the skin",
@@ -631,7 +631,7 @@ Gnathostomata
       head: { name: '_Pleurodeles waltl_', facts: 'Iberian ribbed newt' },
       panels: [
         SF('f64efc8889934a479a1701fa4a8fb2c4', '"Pleurodeles waltl" by 3DVirtualHerp · Sketchfab · CC BY', { short: '_Pleurodeles_', aspect: 16 / 10 }),
-        I('fig_Pleurodeles-ribs-b.jpg', 'Heiss et al. 2010', { label: 'rib tips through the skin', at: 1 }),
+        I('fig_Pleurodeles-ribs-b.jpg', 'Heiss et al. 2010', { label: 'rib tips pushed out through the poison skin', at: 1 }),
         I('fig_Pleurodeles-ribs-CT.jpg', 'Heiss et al. 2010', { label: 'ribs rotate ~65°', at: 1 })
       ],
       notes: [

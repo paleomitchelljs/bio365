@@ -297,7 +297,7 @@ i { font-style: italic; }
 .cl-chip { padding: 4px 16px; font: 600 1em/1.15 var(--font-ui); color: var(--ink-2); background: var(--card); border: 2px solid var(--rule); border-radius: 22px; }
 .cl-plus { font: 700 1.3em var(--font-ui); color: var(--muted); margin-right: 2px; }
 .cl-arrow svg { width: 34px; height: 34px; fill: none; stroke: var(--muted); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-.cl-ans { flex: none; width: 360px; min-height: 54px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px 14px; font: 700 1.2em/1.1 var(--font-ui); border-radius: 27px; border: 3px dashed var(--rule); }
+.cl-ans { flex: none; min-width: 360px; white-space: nowrap; min-height: 54px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px 14px; font: 700 1.2em/1.1 var(--font-ui); border-radius: 27px; border: 3px dashed var(--rule); }
 .cl-ans span { visibility: hidden; }
 .cl-ans.on { background: var(--accent); border: 3px solid var(--outline); color: #1a1405; }
 .cl-ans.on span { visibility: visible; }

@@ -309,7 +309,7 @@ Diapsida
       foot: [
         { text: 'Holes for the adductor mandibulae', m: 'a1' },
         { text: 'Synapsids: one hole · Diapsids: two', at: 1 },
-        { text: 'Turtles: secondarily closed', at: 2 },
+        { text: 'Turtles: closed back up (secondarily)', at: 2 },
         { text: 'Some amphibians figure out this trick too', at: 3 }
       ],
       side: true,
@@ -340,7 +340,7 @@ Diapsida
         I('WerneburgPreuschoft2024_Fig5_anterior-vs-posterior-bite-arcades.jpg', 'Werneburg & Preuschoft 2024'),
         I('WerneburgPreuschoft2024_Fig14_force-inputs-summary.jpg', 'Werneburg & Preuschoft 2024', { at: 2 })
       ],
-      foot: [{ text: 'Front bite → lower bar' }, { text: 'Back bite → upper arch', at: 1 }, { text: 'Both → two holes', at: 2 }],
+      foot: [{ text: 'Biting at the front of the jaw: a lower bar takes the load' }, { text: 'Biting at the back: an upper arch takes it', at: 1 }, { text: 'Bite both ways and you get two openings', at: 2 }],
       side: true,
       notes: [
         "Fig. 5: anterior vs. posterior bite and the bars each produces",
@@ -414,7 +414,7 @@ Diapsida
       ],
       foot: [
         { text: 'Carapace: ribs + vertebrae + osteoderms' },
-        { text: 'Scutes ≠ bones underneath', at: 1 },
+        { text: "Scutes don't line up with the bones underneath", at: 1 },
         { text: 'Plastron: gastralia + clavicles + interclavicle', at: 2 },
         { text: 'Scapula sits deep to ribs', at: 3 },
         { text: 'No intercostals: ribs can\'t move', m: 'hypax', at: 4 }
@@ -448,7 +448,7 @@ Diapsida
         { text: '_Eunotosaurus_ 260 Ma: broad ribs, no intercostals', m: 'hypax', at: 1 },
         { text: '_Odontochelys_ 220 Ma: plastron, still has teeth', at: 2 },
         { text: '_Proganochelys_ 210 Ma: full shell, no teeth', at: 3 },
-        { text: 'Stiff trunk first: digging?', at: 4 }
+        { text: 'The trunk stiffened first, maybe for digging', at: 4 }
       ],
       side: true,
       notes: [
@@ -493,10 +493,10 @@ Diapsida
         I('turtle-breathing-rest.svg', '', { swap: [{ src: 'turtle-breathing-out.svg', at: 1 }, { src: 'turtle-breathing-in.svg', at: 2 }, { src: 'turtle-breathing-pulm.svg', at: 3 }] })
       ],
       foot: [
-        { text: 'Out: transversus squeezes', m: 'hypax', at: 1 },
-        { text: 'In: oblique pulls the flank out', m: 'hypax', at: 2 },
-        { text: 'In: serratus swings the girdle', m: 'limb', at: 2 },
-        { text: '+ Pulmonalis (job unclear)', at: 3 }
+        { text: 'Breathing out: the transversus squeezes the organs against the lungs', m: 'hypax', at: 1 },
+        { text: 'Breathing in: the oblique pulls the flank outward', m: 'hypax', at: 2 },
+        { text: 'Breathing in: the serratus swings the shoulder girdle out', m: 'limb', at: 2 },
+        { text: 'The pulmonalis also wraps the lungs; its job is unclear', at: 3 }
       ],
       notes: [
         "Ribs fused into the carapace: no costal aspiration",
@@ -532,7 +532,7 @@ Diapsida
       min: 1.5,
       head: { name: 'Turtle & _Sphenodon_ hypaxials' },
       panels: [I('Lyson2014_Fig2_turtle-vs-Sphenodon-hypaxials.jpg', 'Lyson et al. 2014')],
-      foot: [{ text: '"Diaphragmaticus" = transversus', m: 'hypax' }],
+      foot: [{ text: 'The turtle "diaphragmaticus" is really the transversus', m: 'hypax' }],
       notes: [
         "Turtle \"diaphragmaticus\" = transversus thoracis",
         "Not homologous with the mammalian diaphragm or the crocodylian diaphragmaticus",
@@ -587,8 +587,8 @@ Diapsida
         I('turtle-neck-out.svg', '', { swap: [{ src: 'turtle-neck-crypto.svg', at: 1 }, { src: 'turtle-neck-both.svg', at: 2 }] })
       ],
       foot: [
-        { text: 'Akinetic skull, braced two ways', at: 3 },
-        { text: 'Jaw-muscle pulley on different bones', m: 'a1', at: 3 }
+        { text: 'Both have an akinetic (rigid) skull, braced in different ways', at: 3 },
+        { text: 'The jaw muscle runs over a pulley on a different bone in each group', m: 'a1', at: 3 }
       ],
       notes: [
         "Cryptodira: dorsoventral flexion",
@@ -723,7 +723,7 @@ Diapsida
         I('ph_Dermochelys.jpg', '_Dermochelys coriacea_ · azure27014 · iNaturalist · CC BY-NC'),
         M('4974c93644a24da280fde68cba74a12d', SF('Model 95A - Adult Leatherback Sea Turtle', 'DigitalLife3D', 'CC BY-NC 4.0'), { short: 'Leatherback', aspect: 16 / 10 })
       ],
-      foot: [{ text: 'Gigantothermy' }, { text: 'Countercurrent flippers' }, { text: 'Insulating fat' }, { text: 'Carapace reduced to ossicles' }],
+      foot: [{ text: 'Partially warm-blooded: humongous, so it holds its heat (gigantothermy)' }, { text: 'Rete mirabile in the flippers: countercurrent heat exchange' }, { text: 'Thick layer of blubber under the skin' }, { text: 'Shell reduced to small bones (ossicles) in leathery skin' }],
       notes: [
         "_Dermochelys coriacea_: largest living turtle (>500 kg)",
         "Gigantothermy: large mass, low surface-to-volume ratio",
@@ -811,7 +811,7 @@ Diapsida
         I('ph_Alligator.jpg', '_Alligator mississippiensis_ · Josiah Smith · iNaturalist · CC BY-NC', { label: '_Alligator_: lower teeth hidden' }),
         I('ph_Crocodylus-niloticus.jpg', '_Crocodylus niloticus_ · Josef Stulz · iNaturalist · CC BY-NC', { label: '_Crocodylus_: 4th tooth sticks up', at: 1 })
       ],
-      foot: [{ text: '4th lower tooth', at: 1 }],
+      foot: [{ text: 'Crocodiles: the 4th lower tooth shows when the mouth is closed', at: 1 }],
       notes: [
         "_Alligator_: broad snout; upper jaw overlaps lower teeth when closed",
         "_Crocodylus_: narrower, pointed snout; 4th dentary tooth exposed in a notch when closed"
@@ -838,7 +838,7 @@ Diapsida
       panels: [
         I('fig_croc-heart.jpg', 'LittleJerry · Wikimedia Commons · CC BY-SA 4.0')
       ],
-      foot: [{ text: 'Right & left aortic arches' }, { text: 'Foramen of Panizza!', at: 1 }, { text: 'Cog-teeth: right-to-left shunt', at: 2 }],
+      foot: [{ text: 'Right & left aortic arches' }, { text: 'Foramen of Panizza!', at: 1 }, { text: 'Cog teeth in the outflow can send blood past the lungs (right-to-left shunt)', at: 2 }],
       notes: [
         "Figure: normal breathing vs. underwater (right-to-left shunt through the left aortic arch)",
         "Heart chambers",
@@ -865,7 +865,7 @@ Diapsida
       min: 1.5,
       head: { name: 'Outflow cartilages' },
       panels: [I('Cook2017_Fig15_outflow-cartilages.jpg', 'Cook et al. 2017')],
-      foot: [{ text: 'Two cartilages, not one' }],
+      foot: [{ text: 'Two outflow cartilages, not the one described in 1956' }],
       side: true,
       notes: [
         "Cook et al. 2017, Fig. 15: two outflow cartilages",
@@ -877,7 +877,7 @@ Diapsida
       min: 3,
       head: { name: 'Crocodilian lungs', facts: 'unidirectional flow + hepatic piston' },
       panels: [I('D04_croc_hepatic_piston.gif', '', { label: 'diaphragmaticus' })],
-      foot: [{ text: 'Pubis + gastralia pull the liver back', at: 1 }, { text: 'Unidirectional flow', at: 2 }],
+      foot: [{ text: 'Pubis + gastralia pull the liver back', at: 1 }, { text: 'Air flows one way through the lungs', at: 2 }],
       legend: SHORTEN,
       side: true,
       notes: [
@@ -937,7 +937,7 @@ Diapsida
       min: 2,
       head: { name: 'Crocodilian muscles', facts: 'crocodiles vs. alligators' },
       panels: [I('Allen2014_Fig1_croc-limb-muscles.jpg', 'Allen et al. 2014')],
-      foot: [{ text: 'Crocodiles: long fibers → gallop', m: 'limb' }, { text: 'Alligators: thick muscles → force', m: 'limb', at: 1 }, { text: 'Caudofemoralis: hindlimb retractor', m: 'limb', at: 2 }],
+      foot: [{ text: 'Crocodiles: long muscle fibers, for speed (some gallop)', m: 'limb' }, { text: 'Alligators: thicker muscles, for force', m: 'limb', at: 1 }, { text: 'Caudofemoralis pulls the hind leg back', m: 'limb', at: 2 }],
       side: true,
       notes: [
         "Allen et al. 2014",
@@ -971,7 +971,7 @@ Diapsida
         I('Klinkhamer2017_Fig5_croc-forelimb-3D.jpg', 'Klinkhamer et al. 2017'),
         I('Klinkhamer2017_Fig12_croc-hindlimb-3D.jpg', 'Klinkhamer et al. 2017', { at: 1 })
       ],
-      foot: [{ text: 'Hindlimb varies the most', m: 'limb', at: 1 }],
+      foot: [{ text: 'Hind-limb muscles differ the most between crocodylians', m: 'limb', at: 1 }],
       notes: [
         "Klinkhamer et al. 2017: _Crocodylus porosus_, digital dissection",
         "Hindlimb most variable among crocodylians",
@@ -983,7 +983,7 @@ Diapsida
       min: 1,
       head: { name: 'Integumentary sensory organs' },
       panels: [I('ph_Crocodylus-acutus.jpg', '_Crocodylus acutus_ · jimdaniels · iNaturalist · CC BY-NC', { label: 'the dots on the jaws' })],
-      foot: [{ text: 'Dome pressure receptors' }, { text: 'CN V' }, { text: 'More sensitive than a fingertip', at: 1 }],
+      foot: [{ text: 'Dome pressure receptors all over the jaws' }, { text: 'Wired to the trigeminal nerve (V)' }, { text: 'More sensitive than a fingertip', at: 1 }],
       notes: [
         "Integumentary sensory organs: dome pressure receptors",
         "Jaws only in alligatorids; whole body in crocodylids",
@@ -1102,7 +1102,7 @@ Diapsida
       min: 1,
       head: { name: 'Scales' },
       panels: [I('Chang2009_Fig1_reptile-scale-types.jpg', 'Chang et al. 2009')],
-      foot: [{ text: 'β-keratin' }, { text: 'No follicle', at: 1 }],
+      foot: [{ text: 'Scales made of β-keratin' }, { text: 'No follicle', at: 1 }],
       side: true,
       notes: [
         "Chang et al. 2009, Fig. 1",

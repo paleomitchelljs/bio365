@@ -98,7 +98,7 @@ Aves
         I('Huynen2014_Fig1_moa-wing-and-tbx5-network.jpg', 'Huynen et al. 2014', { at: 1 }),
         I('Huynen2014_Fig4_moa-tbx5-chick-hindlimb.jpg', 'Huynen et al. 2014', { at: 2 })
       ],
-      foot: [{ text: 'no wing at all' }, { text: 'the wing gene (_Tbx5_) still works', at: 1 }, { text: 'put in a chick: feathered leg', at: 2 }],
+      foot: [{ text: 'Moa have no wing bones at all' }, { text: 'Their wing gene (_Tbx5_) still works', at: 1 }, { text: 'Put the moa gene in a chick leg: the leg grows feathers', at: 2 }],
       notes: [
         "Moa (Dinornithiformes): no forelimb skeleton except a vestigial scapulocoracoid",
         "_Tbx5_ (forelimb identity) recovered from ~600-year-old moa bone: fully functional (Huynen et al. 2014)",
@@ -191,10 +191,10 @@ Aves
       head: { name: 'Feathers' },
       panels: [I('Chang2009_Fig1_reptile-scale-types.jpg', 'Chang et al. 2009')],
       foot: [
-        { text: 'follicle' },
-        { text: 'shaft → barbs → barbules → hooks', at: 1 },
-        { text: 'dermis says where, epidermis what', at: 2 },
-        { text: 'leg scales from feathers', at: 3 }
+        { text: 'Feathers grow from a follicle' },
+        { text: 'Shaft → barbs → barbules → hooks that zip the barbules together', at: 1 },
+        { text: 'The dermis decides where a feather goes; the epidermis decides what it is', at: 2 },
+        { text: 'Bird leg scales evolved from feathers', at: 3 }
       ],
       side: true,
       notes: [
@@ -216,7 +216,7 @@ Aves
       min: 2.5,
       head: { name: 'Pneumatic bones' },
       panels: [I('Chin2017_Fig2_wing-bone-loading.jpg', 'Chin et al. 2017')],
-      foot: [{ text: 'air sacs inside the bone' }, { text: 'thin walls, wide tubes', at: 1 }, { text: 'laminar bone resists twisting', at: 2 }],
+      foot: [{ text: 'Pneumatic foramina: holes that let the air sacs into the bone' }, { text: 'Thin walls, wide tubes', at: 1 }, { text: 'Laminar bone resists twisting', at: 2 }],
       side: true,
       notes: [
         "Chin et al. 2017",
@@ -234,7 +234,7 @@ Aves
         I('Suzuki2014_Fig4_tinamou-sternum-keel.jpg', 'Tinamou · Suzuki et al. 2014'),
         I('Suzuki2014_Fig1_tinamou-scapula-coracoid.jpg', 'Tinamou · Suzuki et al. 2014', { at: 1 })
       ],
-      foot: [{ text: 'coracoid strut', at: 1 }, { text: 'furcula: a spring', at: 1 }, { text: 'pectoralis: downstroke', m: 'limb', at: 2 }, { text: 'supracoracoideus: upstroke, by pulley', m: 'limb', at: 2 }, { text: 'a ligament holds the shoulder', at: 3 }],
+      foot: [{ text: 'Coracoid: a strut from the shoulder to the sternum', at: 1 }, { text: 'Furcula (wishbone): the two clavicles fused, flexing like a spring', at: 1 }, { text: 'Pectoralis pulls the wing down', m: 'limb', at: 2 }, { text: 'Supracoracoideus lifts the wing, its tendon running over a pulley', m: 'limb', at: 2 }, { text: 'A ligament holds the shoulder together', at: 3 }],
       notes: [
         "Suzuki et al. 2014",
         "Coracoid: strut from sternum to shoulder (mammals: coracoid process of the scapula)",
@@ -250,7 +250,7 @@ Aves
       min: 2,
       head: { name: 'Hand' },
       panels: [M('3215f6a2a0a14624838f4a23b41f081c', '"Common Gull Wing Skeleton" · Blackburn Lab · Sketchfab', { label: 'gull wing, bones colored', short: 'Gull wing', aspect: 16 / 9 })],
-      foot: [{ text: 'carpometacarpus: wrist + palm fused' }, { text: 'alula + 2 digits', at: 1 }, { text: 'which 3 fingers? II–IV or I–III', at: 2 }, { text: 'answer: a frame shift', at: 3 }],
+      foot: [{ text: 'Carpometacarpus: wrist and palm bones fused' }, { text: 'Alula plus 2 digits', at: 1 }, { text: 'Fossils say fingers I–III; embryos say II–IV', at: 2 }, { text: 'Answer: a frame shift (positions II–IV grow digits I–III)', at: 3 }],
       notes: [
         "Carpometacarpus: distal carpals + metacarpals fused",
         "Alula + two main digits",
@@ -269,7 +269,7 @@ Aves
         I('F4_bird_wing_coupling.gif', '_Larus brachyrhynchus_ · KU Birds 67424 · MorphoSource 000476291'),
         I('Chin2017_Fig3_wing-muscles-EMG.jpg', 'Chin et al. 2017', { at: 2 })
       ],
-      foot: [{ text: 'radius slides along the ulna', at: 1 }, { text: 'bats lack it', at: 2 }, { text: 'a wrist extensor fires to straighten the elbow', m: 'limb', at: 3 }],
+      foot: [{ text: 'The radius slides along the ulna, so the wrist folds when the elbow folds', at: 1 }, { text: 'Bats lack this link', at: 2 }, { text: 'A wrist extensor fires to straighten the elbow', m: 'limb', at: 3 }],
       legend: SHORTEN,
       notes: [
         "Chin et al. 2017",
@@ -294,10 +294,10 @@ Aves
       head: { name: 'Trunk, hip, leg' },
       panels: [I('H3_bird_ankle.gif', '_Anseranas semipalmata_ · NHMUK 1852.7.22.1 · MorphoSource 000083602')],
       foot: [
-        { text: 'fused back · fused hip · fused tail' },
-        { text: 'ankle bones fused into the shin and foot', at: 1 },
-        { text: 'knee does the work', at: 2 },
-        { text: 'toes: 3 forward 1 back · 2 and 2 · 2', at: 3 }
+        { text: 'Back, hip and tail bones fused (synsacrum, pygostyle)' },
+        { text: 'Ankle bones fused into the shin and foot (tibiotarsus, tarsometatarsus)', at: 1 },
+        { text: 'Femur held nearly horizontal: the knee does the work', at: 2 },
+        { text: 'Toes: 3 forward and 1 back, 2 and 2 (zygodactyl), or just 2 (ostrich)', at: 3 }
       ],
       side: true,
       legend: SHORTEN,
@@ -325,7 +325,7 @@ Aves
       min: 5,
       head: { name: 'A lung that doesn\'t move' },
       panels: [I('D08_bird_air_sacs.gif', '')],
-      foot: [{ text: 'air sacs: bellows' }, { text: 'one breath takes two cycles', at: 1 }, { text: 'blood crosses the airflow', at: 2 }, { text: 'one-way flow: also alligators, monitors', at: 3 }],
+      foot: [{ text: 'Air sacs work as bellows; the lungs barely change size' }, { text: 'Air takes two breaths to pass all the way through', at: 1 }, { text: 'Blood flows across the airflow (crosscurrent exchange)', at: 2 }, { text: 'Air flows one way through the lungs: also in alligators and monitors', at: 3 }],
       side: true,
       notes: [
         "Rigid parabronchial lungs; air sacs act as bellows",
@@ -374,7 +374,7 @@ Aves
         I('Johnston2014_Fig3_swan-hyoid-horns.jpg', 'Swan · Johnston 2014', { at: 2 }),
         I('Johnston2014_Fig4_kestrel-tongue.jpg', 'Kestrel · Johnston 2014', { at: 3 })
       ],
-      foot: [{ text: 'hyoid: up to 9 bones' }, { text: 'parrots: muscles inside the tongue', m: 'hb', at: 1 }, { text: 'hyoid horns wrap the skull', at: 2 }, { text: 'backward spikes grip', at: 3 }],
+      foot: [{ text: 'Hyoid: up to 9 bones' }, { text: 'Parrots: muscles inside the tongue', m: 'hb', at: 1 }, { text: 'Woodpeckers and hummingbirds: hyoid horns wrap around the skull', at: 2 }, { text: 'Backward-pointing spikes on the tongue grip prey', at: 3 }],
       notes: [
         "Johnston 2014 (review; after Gardner 1925, Lucas 1895, Homberger)",
         "Hyoid: paraglossal/entoglossum, basihyale, urohyale, ceratobranchiale, epibranchiale",
@@ -396,7 +396,7 @@ Aves
         I('ph_Archilochus.jpg', '_Archilochus colubris_ · Kent Ross · iNaturalist · CC BY-NC', { label: 'ruby-throated hummingbird' }),
         M('1a4de3fbce9c4dcbbe595abcb9afd49f', SF('Ruby-throated Hummingbird, WY Game and Fish', 'University of Wyoming Libraries'), { label: 'specimen scan', short: 'Ruby-throated hummingbird', aspect: 4 / 3 })
       ],
-      foot: [{ text: 'tongue tip unfurls in nectar' }, { text: 'then springs back: a pump', at: 1 }],
+      foot: [{ text: 'The tongue tip unrolls in the nectar' }, { text: 'Then it springs back and pumps the nectar in', at: 1 }],
       notes: [
         "Forked tongue tip: lamellae unfurl in nectar and trap it by changing shape (Rico-Guevara & Rubega 2011)",
         "Elastic micropump on tongue release (Rico-Guevara et al. 2015)",
@@ -411,6 +411,7 @@ Aves
         I('J6_ostrich_cranial_kinesis.gif', '_Struthio camelus_ · OUVC 10636 · Witmer Lab · MorphoSource 000542253'),
         M('ea49d0dd500647cbb4b61ad5ca9e659a', SF('Mallard duck skull joints', 'Holliday Lab'), { label: 'mallard skull joints', short: 'Mallard skull joints', at: 1, aspect: 4 / 3 })
       ],
+      foot: [{ text: 'The upper bill swings up on a flexible zone at its base, pushed by the quadrate', at: 1 }],
       legend: SHORTEN,
       notes: [
         "Cranial kinesis: upper bill rotates on a flexible zone at its base as the quadrate swings"
@@ -421,7 +422,7 @@ Aves
       min: 2,
       head: { name: 'Gut' },
       panels: [I('ph_Columba.jpg', '_Columba livia_ · Drew T Henderson · iNaturalist · CC BY-NC', { label: 'pigeon: crop milk' })],
-      foot: [{ text: 'crop: storage' }, { text: 'glandular stomach + gizzard', at: 1 }, { text: 'same two sacs as a crocodile', at: 2 }, { text: 'crop milk (prolactin)', at: 3 }],
+      foot: [{ text: 'Crop: stores food in the esophagus' }, { text: 'Glandular stomach (proventriculus) then gizzard', at: 1 }, { text: 'The same two-part stomach as a crocodile', at: 2 }, { text: 'Pigeons feed chicks crop milk, driven by prolactin', at: 3 }],
       notes: [
         "Crop: esophageal storage pouch",
         "Proventriculus: glandular stomach",
@@ -441,7 +442,7 @@ Aves
         I('ph_Troglodytes.jpg', '_Troglodytes aedon_ · Greg Lasley · iNaturalist · CC BY-NC', { label: 'house wren: an oscine' }),
         I('ph_Steatornis.jpg', '_Steatornis caripensis_ · Aitor · iNaturalist · CC BY', { label: 'oilbird', at: 3 })
       ],
-      foot: [{ text: 'where the trachea splits' }, { text: 'two notes at once', at: 1 }, { text: 'songbirds: many syrinx muscles', m: 'hb', at: 2 }, { text: 'echolocation: oilbird · swiftlets', at: 3 }],
+      foot: [{ text: 'Syrinx: the voice box where the trachea splits' }, { text: 'One side per bronchus: two notes at once', at: 1 }, { text: 'Songbirds have many syrinx muscles', m: 'hb', at: 2 }, { text: 'Oilbirds and swiftlets echolocate with clicks', at: 3 }],
       notes: [
         "Syrinx: at the tracheal bifurcation; paired sound sources",
         "Oscines: many intrinsic syringeal muscles; suboscines: few",
@@ -456,7 +457,7 @@ Aves
         M('f57a647b00654e4cb12392174c804666', SF('Red-winged Blackbird – brain endocast & skull', 'WitmerLab at Ohio University'), { label: 'blackbird brain in its skull', short: 'Blackbird brain', aspect: 4 / 3 }),
         I('ph_Corvus-moneduloides.jpg', '_Corvus moneduloides_ · Donald Davesne · iNaturalist · CC BY', { label: 'New Caledonian crow', at: 3 })
       ],
-      foot: [{ text: 'pallium = our cortex' }, { text: 'a "prefrontal" region of its own', at: 1 }, { text: 'nuclei, not layers', at: 2 }, { text: 'more neurons per gram', at: 3 }],
+      foot: [{ text: 'The pallium does the job of our cortex' }, { text: 'Birds have a "prefrontal" region of their own (NCL)', at: 1 }, { text: 'Neurons packed in clusters (nuclei), not layers', at: 2 }, { text: 'More neurons per gram of brain than mammals', at: 3 }],
       notes: [
         "Avian pallium = mammalian cortex (homologous territory); nuclear organization, not layers",
         "Nidopallium caudolaterale: functional analog of prefrontal cortex",
@@ -474,7 +475,7 @@ Aves
         I('ph_Apteryx.jpg', '_Apteryx australis_ · Genevieve Early · iNaturalist · CC BY', { label: 'kiwi', at: 3 }),
         I('ph_Anas.jpg', '_Anas platyrhynchos_ · Kyle Tansley · iNaturalist · CC BY-NC', { label: 'precocial ducklings' })
       ],
-      foot: [{ text: 'left ovary only' }, { text: 'phallus: palaeognaths · ducks · a few others', at: 1 }, { text: 'chickens start one, then lose it', at: 2 }, { text: 'kiwi egg ~20% of mass', at: 3 }],
+      foot: [{ text: 'Only the left ovary works' }, { text: 'A phallus only in palaeognaths, ducks and a few others', at: 1 }, { text: 'Chicken embryos start a phallus, then lose it', at: 2 }, { text: 'A kiwi egg is ~20% of the mother\'s mass', at: 3 }],
       notes: [
         "Right ovary and oviduct regress; left only",
         "Phallus: absent in most birds (cloacal contact)",

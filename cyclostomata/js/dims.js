@@ -1,6 +1,6 @@
 /* Written by tools/assets.py: [width, height] of each picture in img/. */
 window.DIMS = {
-  "3d_76322ffdd14a419a8781f7062866ac2b.webp": [436, 376],
+  "3d_76322ffdd14a419a8781f7062866ac2b.webp": [388, 352],
   "Miyashita2020_Fig5_cyclostome-chondrocrania.jpg": [1431, 1297],
   "Pombal2019_Fig1_lamprey-cranial-nerves.jpg": [1352, 1100],
   "fig_Myxine-brain.jpg": [1800, 798],

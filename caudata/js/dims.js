@@ -5,7 +5,7 @@ window.DIMS = {
   "3d_31cd72d784ae4190b1b05f2cf0a72613.webp": [796, 562],
   "3d_879fc03673e84b00a788290ca835ae4e.webp": [610, 562],
   "3d_95e31f7b5cc14c8fbcc71cecd6e18ac8.webp": [632, 562],
-  "3d_c04e618ff93b4af18b0113f159503ed7.webp": [900, 900],
+  "3d_c04e618ff93b4af18b0113f159503ed7.webp": [700, 712],
   "3d_d1f2a430dd8c45ce8708d3debcbe0ba8.webp": [680, 486],
   "3d_f258d5a50e8d448ab1ccb6830ae28cf0.webp": [614, 562],
   "3d_f64efc8889934a479a1701fa4a8fb2c4.webp": [686, 562],
