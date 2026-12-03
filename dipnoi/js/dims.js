@@ -1,8 +1,8 @@
 /* Written by tools/assets.py: [width, height] of each picture in img/. */
 window.DIMS = {
-  "3d_33c1a4f43d634ef0a6a6e1183d3c51ca.webp": [760, 676],
-  "3d_3c0e32d2b3784c1080ce79d495f844d5.webp": [768, 376],
-  "3d_73b42496d3ad4d218e4fd49a21019135.webp": [600, 450],
+  "3d_33c1a4f43d634ef0a6a6e1183d3c51ca.webp": [666, 626],
+  "3d_3c0e32d2b3784c1080ce79d495f844d5.webp": [594, 376],
+  "3d_73b42496d3ad4d218e4fd49a21019135.webp": [534, 450],
   "Molnar2018_Fig12_fin-to-limb-muscle-sequence.jpg": [1315, 1548],
   "fig_Neoceratodus-brain.jpg": [1038, 1800],
   "fig_Protopterus-brain.jpg": [1800, 1168],

@@ -1,11 +1,11 @@
 /* Written by tools/assets.py: [width, height] of each picture in img/. */
 window.DIMS = {
-  "3d_1f24fe1c8722482c9ec5d9079bc2c42b.webp": [676, 676],
-  "3d_4648f3584da840b3bfd6b1c317891462.webp": [810, 676],
-  "3d_6d7ef423f34b4f18a5bf89865378a52b.webp": [886, 676],
-  "3d_722c63ce099a4632888bfdb23562befc.webp": [540, 446],
-  "3d_7de433e289a145febef0e3181ac5dfdd.webp": [812, 676],
-  "3d_a74fb3f4ea3c494db02617dab5fbd3ef.webp": [648, 676],
+  "3d_1f24fe1c8722482c9ec5d9079bc2c42b.webp": [640, 638],
+  "3d_4648f3584da840b3bfd6b1c317891462.webp": [578, 576],
+  "3d_6d7ef423f34b4f18a5bf89865378a52b.webp": [764, 676],
+  "3d_722c63ce099a4632888bfdb23562befc.webp": [516, 424],
+  "3d_7de433e289a145febef0e3181ac5dfdd.webp": [708, 676],
+  "3d_a74fb3f4ea3c494db02617dab5fbd3ef.webp": [632, 670],
   "eggs-developing.gif": [480, 360],
   "fig_Hydrolagus-fin-muscles.jpg": [1800, 1529],
   "fig_Hydrolagus-jaw-deep.jpg": [1800, 1700],

@@ -157,7 +157,8 @@ def union(pattern, w, h):
     cols = [sum(1 for v in m[x::w] if v > 127) for x in range(w)]
     tot = sum(rows)
     if not tot:
-        return [w // 2 - 1, h // 2 - 1, w // 2 + 1, h // 2 + 1]
+        c = (w // 2 - 1, h // 2 - 1, w // 2 + 1, h // 2 + 1)
+        return [*c, False, c]
 
     def span(c, trim=TRIM):
         cut, a, acc = trim * tot, 0, 0
@@ -172,7 +173,8 @@ def union(pattern, w, h):
     ey0, ey1 = span(rows, TRIM / 20)
     ex0, ex1 = span(cols, TRIM / 20)
     edge = ex0 <= 2 or ey0 <= 2 or ex1 >= w - 2 or ey1 >= h - 2
-    return [x0, y0, x1, y1, edge]
+    # framing uses the trimmed box; the final crop uses the lightly trimmed one, so thin ends stay in
+    return [x0, y0, x1, y1, edge, (ex0, ey0, ex1, ey1)]
 
 
 def capture(pw, uid, aspect, out):
@@ -199,7 +201,7 @@ def capture(pw, uid, aspect, out):
         last = None  # the camera move made from the last framing that fitted
         for _ in range(8):
             sweep(page, tmp, 's', 24)
-            x0, y0, x1, y1, clipped = union(os.path.join(tmp, 's%04d.png'), w, h)
+            x0, y0, x1, y1, clipped, _ = union(os.path.join(tmp, 's%04d.png'), w, h)
             ex = 2 * max(w / 2 - x0, x1 - w / 2) / w
             ey = 2 * max(h / 2 - y0, y1 - h / 2) / h
             if clipped and last is not None:
@@ -215,9 +217,17 @@ def capture(pw, uid, aspect, out):
             last = None if clipped else k
             page.evaluate('(k) => dolly(k)', k)
         n = FPS * SECS
-        sweep(page, tmp, 'f', n)
+        # the full turn passes poses the framing sweep skipped: if one of those runs out of
+        # frame, pull back and record again
+        for _ in range(4):
+            sweep(page, tmp, 'f', n)
+            *_, clipped, box = union(os.path.join(tmp, 'f%04d.png'), w, h)
+            if not clipped:
+                break
+            print('      full turn clipped: camera x1.12', flush=True)
+            page.evaluate('(k) => dolly(k)', 1.12)
         browser.close()
-        x0, y0, x1, y1, _ = union(os.path.join(tmp, 'f%04d.png'), w, h)
+        x0, y0, x1, y1 = box
         m = int(0.02 * w)
         x0, y0 = max(0, x0 - m) // 2 * 2, max(0, y0 - m) // 2 * 2
         x1, y1 = min(w, x1 + m), min(h, y1 + m)
