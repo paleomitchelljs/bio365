@@ -2,7 +2,7 @@
 """Draw the mechanism stills for the Squamata deck: one schematic per mechanism, in the
 states the slide steps through (a panel `swap`s from one to the next at each build).
 
-usage: python3 tools/draw_squamata.py      writes squamata/img/{fang,tongue,posture}-*.svg
+usage: python3 tools/draw_squamata.py      writes squamata/img/{fang,tongue,posture,elbow,walk}-*.svg
 
   fang-*     viper skull, side view, snout left: rest, open, erect, bite, fold.
              After Kardong 1974 and Cundall 2009 (bones and muscles schematic).
@@ -10,6 +10,9 @@ usage: python3 tools/draw_squamata.py      writes squamata/img/{fang,tongue,post
              retract. After Herrel et al. 2001 and de Groot & van Leeuwen 2004.
   posture-*  one hind limb seen from in front: sprawl, upright, big monitor.
              After Dick & Clemente 2016.
+  elbow-*    one forelimb, side view: rest, triceps shortening, biceps shortening.
+  walk-*     snake head from above: the palatine-pterygoid bars stepping over the prey,
+             one side at a time (protractor and retractor pterygoidei). After Cundall 2009.
 
 In every state only the muscles that are working are red and named in bold; the others
 are pale. Arrows show which way bones move.
@@ -358,6 +361,157 @@ def posture(k):
     return svg(W, H, s['title'], ''.join(o), 'schematic · one hind limb seen from in front · red = working')
 
 
+# ------------------------------------------------------------------ elbow
+# One left forelimb, side view, head to the left, girdle drawn in. The upper arm is level;
+# the forearm turns at the elbow. Triceps runs over the top of the elbow to the olecranon
+# (the knob of the ulna behind the joint); biceps runs under the arm from the coracoid to the
+# radius just past the joint. Shorten the triceps: the olecranon is pulled up and the forearm
+# swings up and out (extension). Shorten the biceps: the forearm swings down and in (flexion).
+ELBOW = {
+    'rest':   dict(a=62,  on=None, title='Elbow: one joint, a muscle on each side'),
+    'extend': dict(a=18,  on='tri', title='Triceps shortens: the elbow straightens'),
+    'flex':   dict(a=112, on='bi', title='Biceps shortens: the elbow bends'),
+}
+
+
+def elbow(k):
+    s = ELBOW[k]
+    W, H = 1240, 680
+    X = 130                                  # the arm is drawn from x=330 and shifted right; labels sit at the left
+    sh, el = (330 + X, 290), (690 + X, 290)
+    a = math.radians(s['a'])
+    d = (math.cos(a), math.sin(a))          # forearm direction
+    n = (d[1], -d[0])                        # its top (extensor) side
+    wrist = add(el, d, 250)
+    hand_end = add(wrist, d, 90)
+    olec = add(add(el, d, -46), n, 16)       # olecranon: past the joint, on the extensor side
+    bi_ins = add(add(el, d, 70), n, -14)     # biceps tendon on the radius, flexor side
+    tri, bi = s['on'] == 'tri', s['on'] == 'bi'
+    o = []
+    # girdle: scapula up and back from the shoulder, coracoid down and forward
+    o.append(poly([(300 + X, 270), (350 + X, 275), (300 + X, 110), (220 + X, 95), (230 + X, 130)], sw=2.5))
+    o.append(poly([(300 + X, 308), (352 + X, 302), (420 + X, 440), (300 + X, 460), (285 + X, 430)], sw=2.5))
+    o.append(tag(215 + X, 84, 'scapula', BONE_E, 22, 'start'))
+    o.append(tag(300 + X, 492, 'coracoid', BONE_E, 22, 'start'))
+    # bones
+    o.append(bar(sh, el, 30))
+    o.append(bar(add(el, d, -40), wrist, 22))
+    o.append(poly([add(wrist, n, 18), add(hand_end, n, 6), add(hand_end, n, -6), add(wrist, n, -18)], sw=2))
+    o.append(f'<circle cx="{olec[0]:.1f}" cy="{olec[1]:.1f}" r="17" fill="{BONE}" stroke="{BONE_E}" stroke-width="2.5"/>')
+    # muscles over the bones, translucent so the bones show through
+    tri_o, bi_o = (262 + X, 140), (345 + X, 410)
+    o.append('<g opacity="0.88">')
+    o.append(spindle(tri_o, olec, 34, tri))                       # long head, from the scapula
+    o.append(spindle((440 + X, 276), add(olec, n, -6), 24, tri))  # humeral head
+    o.append(spindle(bi_o, bi_ins, 30, bi))
+    o.append('</g>')
+    # joints
+    for j in (sh, el):
+        o.append(f'<circle cx="{j[0]}" cy="{j[1]}" r="11" fill="#2a8c4a" stroke="#fff" stroke-width="3"/>')
+    o.append(tag(sh[0] - 70, sh[1] + 8, 'shoulder', '#2a8c4a', 22, 'end', 700))
+    ex = (el[0] + 150, el[1] - 120) if s['a'] > 40 else (el[0] + 60, el[1] + 150)
+    o.append(f'<line x1="{el[0]}" y1="{el[1]}" x2="{ex[0] - 6}" y2="{ex[1] - 8}" stroke="#2a8c4a" stroke-width="1.5"/>')
+    o.append(tag(ex[0], ex[1], 'elbow joint', '#2a8c4a', 26, 'start', 700))
+    o.append(f'<line x1="{olec[0]:.0f}" y1="{olec[1] - 16:.0f}" x2="{olec[0] - 30:.0f}" y2="120" stroke="{MUTED}" stroke-width="1.5"/>')
+    o.append(tag(olec[0] - 30, 112, 'olecranon (ulna)', MUTED, 22))
+    o.append(tag((sh[0] + el[0]) / 2 + 40, sh[1] + 50, 'humerus', BONE_E, 22))
+    mid = add(add(el, d, 150), n, -40 if d[0] > 0.3 else 40)
+    o.append(tag(mid[0], mid[1] + 8, 'radius + ulna', BONE_E, 22, 'start'))
+    # muscle names at the left, origin → insertion in words, a leader to the belly
+    for (name, path, y, on, at) in (('triceps', 'scapula, humerus → olecranon', 170, tri, add(tri_o, (olec[0] - tri_o[0], olec[1] - tri_o[1]), 0.3)),
+                                    ('biceps', 'coracoid → radius', 560, bi, add(bi_o, (bi_ins[0] - bi_o[0], bi_ins[1] - bi_o[1]), 0.3))):
+        col = RED if on else MUTED
+        o.append(f'<line x1="{at[0]:.0f}" y1="{at[1]:.0f}" x2="324" y2="{y - 8}" stroke="{col}" stroke-width="1.5"/>')
+        o.append(f'<circle cx="{at[0]:.0f}" cy="{at[1]:.0f}" r="3.5" fill="{col}"/>')
+        o.append(tag(316, y, name, col, 28, 'end', 700 if on else 400))
+        o.append(tag(316, y + 30, path, col, 20, 'end'))
+    # which way the forearm swings
+    if s['on']:
+        sign = 1 if tri else -1
+        p = add(hand_end, n, 30 * sign)
+        o.append(arrow(p, add(p, n, 80 * sign), BLUE, 7, 'sw'))
+    return svg(W, H, s['title'], ''.join(o), 'schematic · left forelimb, side view, head to the left · red = shortening')
+
+
+# ------------------------------------------------------------------ pterygoid walk
+# Head from above, snout to the left, prey in the mouth. Each side has a palatine + pterygoid
+# bar with recurved teeth. Protractor pterygoidei (braincase, in front, to the back end of the
+# bar) slides the bar forward with its teeth lifted off the prey; retractor pterygoidei
+# (braincase, behind, to the front of the bar) pulls it back with the teeth hooked in, so the
+# head moves forward over the prey. Then the other side. The top of the drawing is the right side.
+WALK = {
+    'rest':  dict(bars=(0, 0),   up=(False, False), prey=0,   on=None, title='Swallowing: a toothed bar on each side of the palate'),
+    'r-fwd': dict(bars=(-80, 0), up=(True, False),  prey=0,   on=('R', 'pro'), title='Right protractor: right bar slides forward, teeth lifted'),
+    'r-back': dict(bars=(0, 0),  up=(False, False), prey=80,  on=('R', 'ret'), title='Right retractor: teeth hooked in, bar pulls the prey back'),
+    'l-fwd': dict(bars=(0, -80), up=(False, True),  prey=80,  on=('L', 'pro'), title='Left protractor: left bar slides forward, teeth lifted'),
+    'l-back': dict(bars=(0, 0),  up=(False, False), prey=160, on=('L', 'ret'), title='Left retractor: teeth hooked in, bar pulls the prey back'),
+}
+
+
+def walk(k):
+    s = WALK[k]
+    W, H = 1240, 640
+    mid_y, half = 330, 145
+    o = []
+    # head outline, snout left
+    o.append(poly([(130, mid_y), (300, 150), (860, 140), (900, 200), (900, 460), (860, 520), (300, 510)], fill=SKIN, stroke=SKIN_E, sw=3))
+    # prey: a long body with rings, entering at the snout; it moves right (back) as it is swallowed
+    px = 40 + s['prey']
+    # its far end sits outside the snout; the near end runs on down the throat (cut off at the back of the head)
+    o.append(f'<path d="M880,{mid_y - 75} L{px + 60},{mid_y - 75} A60,75 0 0 0 {px + 60},{mid_y + 75} L880,{mid_y + 75}" fill="#c9a77a" stroke="#7a5a32" stroke-width="2.5" opacity="0.9"/>')
+    o.append(tag(890, mid_y - 88, 'to the throat', '#7a5a32', 20, 'end'))
+    for i in range(1, 14):
+        x = px + 70 * i
+        if x < 870:
+            o.append(f'<line x1="{x}" y1="{mid_y - 70}" x2="{x}" y2="{mid_y + 70}" stroke="#7a5a32" stroke-width="2" opacity="0.6"/>')
+    o.append(tag(px + 20, mid_y + 8, 'prey', '#5a3e1e', 26, 'start', 700))
+    # braincase: on top of the prey (it is dorsal to the mouth)
+    o.append(f'<rect x="470" y="{mid_y - 22}" width="380" height="44" rx="20" fill="{BONE}" stroke="{BONE_E}" stroke-width="2.5"/>')
+    o.append(tag(660, mid_y + 8, 'braincase', BONE_E, 22))
+    sides = (('R', -1, 0), ('L', 1, 1))
+    for side, sg, idx in sides:
+        dx, up = s['bars'][idx], s['up'][idx]
+        y = mid_y + sg * (half + (22 if up else 0))
+        x0, x1 = 330 + dx, 690 + dx
+        on = s['on'] and s['on'][0] == side
+        pro, ret = on and s['on'][1] == 'pro', on and s['on'][1] == 'ret'
+        # muscles under the bar: protractor from the braincase in front to the back of the bar;
+        # retractor from the braincase behind to the front of the bar
+        yb = mid_y + sg * 22
+        o.append('<g opacity="0.9">')
+        o.append(spindle((560, yb), (x1 - 10, y - sg * 6), 26, pro))
+        o.append(spindle((640, yb), (x0 + 60, y - sg * 6), 26, ret))
+        o.append('</g>')
+        o.append(bar((x0, y), (x1, y), 16))
+        # recurved teeth, pointing in toward the prey and back
+        for i in range(8):
+            tx = x0 + 30 + i * 42
+            ty = y - sg * 8
+            reach = 14 if up else 44
+            o.append(f'<path d="M{tx},{ty} L{tx + 4},{ty - sg * reach} L{tx + 16},{ty - sg * reach * 0.8} Z" fill="#fff" stroke="{BONE_E}" stroke-width="1.5"/>')
+        o.append(tag(x0 - 10, y + 8, ('right' if side == 'R' else 'left'), BONE_E, 22, 'end', 700))
+        if up:
+            o.append(tag(x0 + 40, y + sg * 40, 'teeth lifted off', MUTED, 20, 'start'))
+        if pro or ret:
+            a0 = (x1 + 60, y + sg * 36)
+            o.append(arrow((a0[0] + (50 if pro else -50), a0[1]), (a0[0] + (-50 if pro else 50), a0[1]), BLUE, 6, 'bw'))
+        if ret:
+            o.append(arrow((px + 120, mid_y + 45), (px + 230, mid_y + 45), '#5a3e1e', 7, 'pw'))
+    # labels in a column at the right
+    lab_side = 'R' if not s['on'] else s['on'][0]
+    sg = -1 if lab_side == 'R' else 1
+    y = mid_y + sg * half
+    on = bool(s['on'])
+    pro, ret = on and s['on'][1] == 'pro', on and s['on'][1] == 'ret'
+    xb0 = 330 + s['bars'][0 if lab_side == 'R' else 1]
+    pa = add((560, mid_y + sg * 22), (xb0 + 350 - 560, y - mid_y - sg * 22), 0.5)
+    ra = add((640, mid_y + sg * 22), (xb0 + 60 - 640, y - mid_y - sg * 22), 0.5)
+    o.append(label(pa, (930, 250 if sg < 0 else 430), 'protractor pterygoidei', pro))
+    o.append(label(ra, (930, 300 if sg < 0 else 480), 'retractor pterygoidei', ret))
+    o.append(label((xb0 + 200, y), (930, 180 if sg < 0 else 560), 'palatine + pterygoid', False))
+    return svg(W, H, s['title'], ''.join(o), 'schematic · head from above, snout to the left · red = shortening')
+
+
 def main():
     for k in FANG:
         write(f'fang-{k}.svg', fang(k))
@@ -365,6 +519,10 @@ def main():
         write(f'tongue-{k}.svg', tongue(k))
     for k in POSTURE:
         write(f'posture-{k}.svg', posture(k))
+    for k in ELBOW:
+        write(f'elbow-{k}.svg', elbow(k))
+    for k in WALK:
+        write(f'walk-{k}.svg', walk(k))
 
 
 def write(name, text):

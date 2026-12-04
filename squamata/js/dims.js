@@ -10,10 +10,8 @@ window.DIMS = {
   "3d_b91eed53c39a4b348049d87f5665ee18.webp": [900, 900],
   "3d_bf934236fe9e4670bae99c80b35f0eda.webp": [502, 496],
   "3d_c6602993155a45858c310ef57b2bda80.webp": [610, 562],
-  "D06_snake_pterygoid_walk.gif": [760, 240],
   "DickClemente2016_Fig2_varanid-hindlimb-muscles.jpg": [1362, 1150],
   "Dutel2021_Fig1_tegu-vs-monitor-skull.jpg": [1321, 602],
-  "F2_lizard_forelimb.gif": [680, 484],
   "FahnLai2020_Fig2_tegu-vs-opossum-shoulder.jpg": [1519, 852],
   "Gecko_appendicular_Fig1.jpg": [1051, 1221],
   "GriffithWagner2017_Fig2_viviparity-origins.jpg": [1472, 540],
@@ -28,6 +26,9 @@ window.DIMS = {
   "Navarro2023_Fig1_Liolaemus-brachial-plexus.jpg": [1090, 800],
   "York1998_Fig1_Bitis-supranasal-sac.jpg": [1284, 993],
   "dm_Dibamus-skull.webp": [650, 326],
+  "elbow-extend.svg": [1240, 680],
+  "elbow-flex.svg": [1240, 680],
+  "elbow-rest.svg": [1240, 680],
   "fang-bite.svg": [1420, 760],
   "fang-erect.svg": [1420, 760],
   "fang-fold.svg": [1420, 760],
@@ -65,5 +66,10 @@ window.DIMS = {
   "tongue-launch.svg": [1500, 600],
   "tongue-load.svg": [1500, 600],
   "tongue-rest.svg": [1500, 600],
-  "tongue-retract.svg": [1500, 600]
+  "tongue-retract.svg": [1500, 600],
+  "walk-l-back.svg": [1240, 640],
+  "walk-l-fwd.svg": [1240, 640],
+  "walk-r-back.svg": [1240, 640],
+  "walk-r-fwd.svg": [1240, 640],
+  "walk-rest.svg": [1240, 640]
 };
