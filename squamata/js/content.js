@@ -241,10 +241,11 @@ Squamata
         I('ph_Anolis.jpg', '_Anolis carolinensis_ · Elaine White · iNaturalist · CC BY-NC', { label: '_Anolis_: dewlap', at: 1 }),
         M('9a711c7e59d14f08a7ac60bea4894084', '"Veiled Chameleon Skull Anatomy" · Blackburn Lab · Sketchfab', { label: 'chameleon skull', short: 'Chameleon skull', at: 2, aspect: 16 / 10 })
       ],
-      foot: [{ text: 'Catch prey with the tongue, not the jaws' }, { text: 'Dewlap: a flap of skin held out by the hyoid', at: 1 }, { text: 'Agamids, chameleons: teeth fused to the top of the jaw (acrodont)', at: 2 }],
+      foot: [{ text: 'Thick, fleshy tongue, tip barely notched' }, { text: 'Dewlap: a flap of skin held out by the hyoid', at: 1 }, { text: 'Agamids, chameleons: teeth fused to the top of the jaw (acrodont)', at: 2 }],
       notes: [
         "Iguanidae (>500 sp.), Agamidae (~300 sp.), Chamaeleonidae (~200 sp.)",
-        "Prey caught with the tongue (lingual prehension); other squamates seize prey with the jaws",
+        "Tongue: thick, fleshy, not forked; little used for chemosensing compared with other squamates",
+        "Prey capture: tongue in chameleons and some agamids and iguanids; jaws in many others (_Anolis_, _Draco_)",
         "Dewlap and frill: skin folds supported by the hyoid apparatus",
         "_Phrynosoma_ (horned lizards) and _Moloch_ (thorny devil): convergent desert ant specialists",
         "_Anolis_ ecomorphs: replicated on each Greater Antillean island",
