@@ -73,18 +73,19 @@ Squamata
       ]
     }),
 
-    K.plate('hook', 'Pod Mrčaru', {
+    K.plate('lizsal', 'Salamander or lizard?', {
       min: 2,
-      head: { name: 'Pod Mrčaru', facts: '_Podarcis siculus_' },
-      panels: [I('ph_Podarcis.jpg', '_Podarcis siculus_ · Jakob Fahr · iNaturalist · CC BY-NC', { label: 'Italian wall lizard' })],
-      foot: [{ text: '1971: 5 pairs moved onto the island' }, { text: '~36 years later, they eat plants', at: 1 }, { text: 'Bigger heads, harder bites', at: 2 }, { text: 'A new valve in the gut (cecal valve) to ferment the plants', at: 3 }],
+      head: { name: 'Salamander or lizard?' },
+      panels: [I('q11_lizsal.jpg', '')],
       notes: [
-        "_Podarcis siculus_, Pod Mrčaru (Adriatic): 5 pairs introduced in 1971 (Herrel et al. 2008, _PNAS_)",
-        "~36 years later: diet shifted to plants",
+        "Lizards: keratinized scales, claws, external ear opening, five fingers",
+        "Salamanders: bare glandular skin, no claws, no ear opening, four fingers",
+        "Photos (unconfirmed IDs)",
         [
-          "Larger heads, higher bite force",
-          "Cecal valves: new gut structure for fermentation, unknown elsewhere in the genus"
-        ]
+          "Salamanders: A, C (_Aneides aeneus_), D (_Taricha rivularis_), F (red eft, _Notophthalmus_), G, I (plethodontid)",
+          "Lizards: B (cordylid), E and H (agamas), J (iguanian)"
+        ],
+        "Photo sources not recorded (credits on panels: Gary Nafis; Pierson Hill)"
       ]
     }),
 
@@ -100,36 +101,25 @@ Squamata
     K.plate('synapo', 'Squamate synapomorphies', {
       min: 3,
       head: { name: 'Squamata', facts: 'synapomorphies' },
-      panels: [M('0edb130cfd234b0f9ac60a7380341e70', SF('Skull of Varanus beccarii (Black tree monitor)', 'GigaScience'), { label: 'monitor skull: no lower bar', short: 'Monitor skull', aspect: 16 / 10 })],
+      panels: [
+        M('0edb130cfd234b0f9ac60a7380341e70', SF('Skull of Varanus beccarii (Black tree monitor)', 'GigaScience'), { label: 'monitor skull: no lower bar', short: 'Monitor skull', aspect: 16 / 10 }),
+        I('fig_vomeronasal.jpg', 'Fred the Oyster · Wikimedia Commons · CC BY-SA 4.0', { label: 'vomeronasal (Jacobson\'s) organ', at: 3 }),
+        I('ph_Zootoca-hemipenes.jpg', '_Zootoca vivipara_ · Charles J. Sharp · Wikimedia Commons · CC BY-SA 4.0', { label: 'common lizard, hemipenes everted', at: 4 })
+      ],
       foot: [
-        { text: 'Hemipenes: a pair of penises' }, { text: 'No lower temporal bar', at: 1 }, { text: 'Quadrate swings (streptostyly)', at: 1 },
-        { text: 'Single occipital condyle', at: 2 }, { text: 'Skin shed in one piece or big flakes', at: 3 }, { text: 'Vomeronasal organ: smells what the tongue brings in', at: 3 }
+        { text: 'No lower temporal bar' }, { text: 'Quadrate swings (streptostyly)' },
+        { text: 'Single occipital condyle', at: 1 }, { text: 'Skin shed in one piece or big flakes', at: 2 },
+        { text: 'Vomeronasal organ', at: 3 }, { text: 'Hemipenes: a pair of penises', at: 4 }
       ],
       notes: [
-        "Hemipenes: paired, everted from the tail base",
         "Lower temporal bar lost → streptostyly: quadrate pivots at its dorsal end",
         "Single occipital condyle (all amniotes except mammals; lissamphibians two)",
         "Skin shed as a unit or in large flakes; β-keratin scales, no follicle (Chang et al. 2009)",
-        "Vomeronasal (Jacobson's) organ opening on the palate",
-        "3D model: _Varanus beccarii_ skull (GigaScience)"
-      ]
-    }),
-
-    K.plate('lizsal', 'Salamander or lizard?', {
-      min: 2,
-      head: { name: 'Salamander or lizard?' },
-      panels: [I('q11_lizsal.jpg', '')],
-      foot: [{ text: 'scales, or bare wet skin?', at: 1 }, { text: 'claws?', at: 2 }, { text: 'ear hole?', at: 3 }, { text: 'four fingers or five?', at: 3 }],
-      side: true,
-      notes: [
-        "Lizards: keratinized scales, claws, external ear opening, five fingers",
-        "Salamanders: bare glandular skin, no claws, no ear opening, four fingers",
-        "Photos (unconfirmed IDs)",
-        [
-          "Salamanders: A, C (_Aneides aeneus_), D (_Taricha rivularis_), F (red eft, _Notophthalmus_), G, I (plethodontid)",
-          "Lizards: B (cordylid), E and H (agamas), J (iguanian)"
-        ],
-        "Photo sources not recorded (credits on panels: Gary Nafis; Pierson Hill)"
+        "Vomeronasal (Jacobson's) organ opening on the palate; the tongue carries chemicals to it",
+        "Hemipenes: paired, everted from the tail base",
+        "3D model: _Varanus beccarii_ skull (GigaScience)",
+        "Diagram: snake head, vomeronasal organ and its nerve (Fred the Oyster, Wikimedia Commons, CC BY-SA 4.0)",
+        "Photo: _Zootoca vivipara_ male, hemipenes everted; Otmoor, Oxfordshire (Charles J. Sharp, Wikimedia Commons, CC BY-SA 4.0)"
       ]
     }),
 
@@ -142,18 +132,8 @@ Squamata
         [
           "Single origin of venom: hypothesis; many iguanian \"venom\" genes are ordinary salivary or body proteins (Hargreaves et al. 2014)"
         ],
+        "Molecular trees: Dibamidae sister to all other squamates; Iguania nested in Toxicofera (morphological trees put Iguania sister to all others and group the limbless burrowers, a convergence)",
         "Venom established in: front-fanged snakes (vipers, elapids), helodermatids; probably varanids (anticoagulant secretions)"
-      ]
-    }),
-
-    K.grid('morph-mol', 'Morphology vs. molecules', {
-      min: 3, reveal: 'col',
-      head: ['', 'morphology', 'molecules'],
-      rows: [['Iguania', 'sister to all other squamates', 'inside Toxicofera'], ['snakes', 'with burrowing lizards', 'with anguimorphs']],
-      notes: [
-        "Morphological trees: limbless burrowers (dibamids, amphisbaenians, snakes) grouped together; Iguania sister to all other squamates",
-        "Molecular trees: Dibamidae sister to the rest; Iguania nested in Toxicofera",
-        "Cause: convergence from limb loss and burrowing"
       ]
     }),
 
@@ -162,12 +142,16 @@ Squamata
     K.plate('dibamid', 'Dibamidae', {
       min: 1, mini: sq('Dibamidae'),
       head: { name: 'Dibamidae', facts: 'blind lizards' },
-      panels: [I('ph_Dibamus.jpg', '_Dibamus novaeguineae_ · Colin Trainor · iNaturalist · CC BY-NC')],
+      panels: [
+        I('ph_Dibamus.jpg', '_Dibamus novaeguineae_ · Colin Trainor · iNaturalist · CC BY-NC'),
+        I('dm_Dibamus-skull.webp', '_Dibamus novaeguineae_ skull, CT · The Deep Scaly Project · DigiMorph (UTCT)', { label: 'skull', up: 2 })
+      ],
       foot: [{ text: 'Limbless burrowers, smooth shiny scales' }, { text: 'Males keep little flaps of hind limb' }, { text: 'Very fused skull, tiny eyes' }],
       notes: [
         "Dibamidae: sister to all other squamates",
-        "~20 species, 2 genera; SE Asia, Mexico",
-        "Limbless burrowers; males with hind-limb flaps; fused skull"
+        "~20 species, 2 genera (_Dibamus_ SE Asia; _Anelytropsis_ Mexico)",
+        "Limbless burrowers; males with hind-limb flaps; fused skull; eyes under the skin",
+        "Skull: CT of _Dibamus novaeguineae_ (CAS specimen, Negros, Philippines), The Deep Scaly Project 2017, DigiMorph; animation from the DigiMorph roll movie"
       ]
     }),
 
@@ -180,7 +164,7 @@ Squamata
         I('Gecko_appendicular_Fig1.jpg', '_Gekko gecko_ vs. _Eublepharis_ limb muscles', { at: 3 }),
         I('ph_Lialis.jpg', '_Lialis burtonis_ · dhfischer · iNaturalist · CC BY', { label: 'pygopodid: _Lialis_', at: 4 })
       ],
-      foot: [{ text: 'Toe pads covered in tiny hairs (setae)' }, { text: "No eyelids: they can't blink, so they lick the eye clean", at: 1 }, { text: 'Tail breaks off at fracture planes', at: 2 }, { text: 'Pygopodids: geckos with no legs', at: 4 }],
+      foot: [{ text: 'Toe pads covered in tiny hairs (setae)' }, { text: 'No eyelids: a clear scale (spectacle) over the eye', at: 1 }, { text: 'Tail breaks off at fracture planes', at: 2 }, { text: 'Pygopodids: geckos with no legs', at: 4 }],
       notes: [
         "~1,500+ species",
         "Toe pads: lamellae with setae (β-keratin) branching into hundreds of spatulae; van der Waals adhesion",
@@ -197,10 +181,11 @@ Squamata
       min: 2, mini: sq('Scincoidea'),
       head: { name: 'Scincoidea', facts: 'skinks · cordylids' },
       panels: [I('ph_Tiliqua.jpg', '_Tiliqua scincoides_ · herphendrie · iNaturalist · CC BY-NC', { label: 'blue-tongued skink' })],
-      foot: [{ text: 'Osteoderms: a little bony plate in each scale' }, { text: 'Lose their limbs over and over (25+ times)', at: 1 }, { text: '_Mabuya_: a placenta', at: 2 }],
+      foot: [{ text: 'Osteoderms: a little bony plate under each scale' }, { text: 'Skinks: smooth, shiny, overlapping scales', at: 1 }, { text: 'Skinks: limbs reduced or lost 25+ times', at: 2 }],
       notes: [
-        "Scincoidea: skinks + relatives; >2,000 species",
-        "Osteoderms under the scales",
+        "Scincoidea: skinks + relatives (cordylids, xantusiids); >2,000 species",
+        "Osteoderms under the scales; compound (several small bones per scale) in skinks",
+        "Skinks: smooth cycloid scales, cylindrical bodies",
         "Limb reduction: ≥25 independent reductions within Scincidae; _Lerista_ ~10 (Skinner et al. 2008)",
         [
           "440: \"100+ times within skinks\": overstated"
@@ -236,9 +221,12 @@ Squamata
         M('bf934236fe9e4670bae99c80b35f0eda', SF('Skull of Salvator rufescens (red tegu)', 'GigaScience'), { label: 'tegu skull', short: 'Tegu skull', aspect: 16 / 10 }),
         I('ph_Aspidoscelis.jpg', '_Aspidoscelis tigris_ · Jack Wickel · iNaturalist · CC BY-NC', { label: 'whiptail', at: 1 })
       ],
-      foot: [{ text: 'Tegus warm their own bodies in breeding season (seasonal endothermy)' }, { text: 'Whiptails: all-female species (parthenogenesis)', at: 1 }, { text: '_Dracaena_: big crushing teeth for snails', at: 2 }],
+      foot: [{ text: 'Big square belly scales in straight rows' }, { text: 'Teiids: long, deeply forked tongue', at: 1 }, { text: 'Lacertids: a collar of big scales across the throat', at: 2 }],
       notes: [
         "Lacertoidea: ~700 species + amphisbaenians; lacertids, teiids (tegus, whiptails), gymnophthalmids",
+        "Ventral scales large, rectangular, in transverse rows (teiids, lacertids)",
+        "Teiids: long, deeply bifurcated tongue; active foragers",
+        "Lacertids: gular collar of enlarged scales",
         "_Salvator merianae_ (tegu): seasonal endothermy, up to ~10 °C above ambient at night in the breeding season (Tattersall et al. 2016, _Sci. Adv._)",
         "_Aspidoscelis_ (whiptails): all-female hybrid species; obligate parthenogenesis",
         "_Dracaena_ (caiman lizard): molariform crushing teeth; snail eater"
@@ -254,9 +242,10 @@ Squamata
         I('ph_Anolis.jpg', '_Anolis carolinensis_ · Elaine White · iNaturalist · CC BY-NC', { label: '_Anolis_: dewlap', at: 1 }),
         M('9a711c7e59d14f08a7ac60bea4894084', '"Veiled Chameleon Skull Anatomy" · Blackburn Lab · Sketchfab', { label: 'chameleon skull', short: 'Chameleon skull', at: 2, aspect: 16 / 10 })
       ],
-      foot: [{ text: 'Dewlap: a flap of skin held out by the hyoid', at: 1 }, { text: '_Anolis_: the same body types evolve on island after island (ecomorphs)', at: 1 }, { text: 'Agamids: teeth fused to the top of the jaw (acrodont)', at: 3 }],
+      foot: [{ text: 'Thick fleshy tongue grabs the prey' }, { text: 'Dewlap: a flap of skin held out by the hyoid', at: 1 }, { text: 'Agamids, chameleons: teeth fused to the top of the jaw (acrodont)', at: 2 }],
       notes: [
         "Iguanidae (>500 sp.), Agamidae (~300 sp.), Chamaeleonidae (~200 sp.)",
+        "Prey caught with the tongue (lingual prehension); other squamates seize prey with the jaws",
         "Dewlap and frill: skin folds supported by the hyoid apparatus",
         "_Phrynosoma_ (horned lizards) and _Moloch_ (thorny devil): convergent desert ant specialists",
         "_Anolis_ ecomorphs: replicated on each Greater Antillean island",
@@ -271,20 +260,23 @@ Squamata
         I('ph_Varanus-komodoensis.jpg', '_Varanus komodoensis_ · Luke Foster · iNaturalist · CC BY-NC', { label: 'Komodo dragon' }),
         M('c6602993155a45858c310ef57b2bda80', SF('Varanus Komodoensis UF28219', 'Blackburn Lab'), { label: 'skull', short: 'Komodo dragon skull', aspect: 16 / 10 })
       ],
-      foot: [{ text: 'Long forked tongue' }, { text: 'Tongue carries smells to the vomeronasal organ' }, { text: 'Each tip of the fork samples one side: which way the trail goes', at: 1 }],
+      foot: [{ text: 'Long forked tongue, pulls back into a sheath' }, { text: 'Osteoderms: glass lizards, Gila monster', at: 1 }, { text: 'Gila monster: venom glands in the lower jaw', at: 2 }],
       notes: [
         "Anguimorpha: monitors (Varanidae), Gila monster and beaded lizards (Helodermatidae), glass lizards and alligator lizards (Anguidae)",
-        "Long forked tongue delivers chemicals to the vomeronasal organ",
+        "Long forked tongue, retracts into a basal sheath; delivers chemicals to the vomeronasal organ",
         "Each tine samples one side: trail direction (Schwenk 1994)",
         [
           "440: \"orders of magnitude more sensitive than mammals\": unsupported"
         ],
+        "Osteoderms: anguids, helodermatids; small or absent in most varanids",
+        "Helodermatids: venom glands in the lower jaw, grooved teeth",
         "Glass lizards: limbless; tail autotomy"
       ]
     }),
 
     /* ------------------------------------------------------------ skull */
     K.part('p-skull', 'Skull and jaw muscles'),
+
 
     K.plate('postorbital', 'Postorbital bar', {
       min: 4,
@@ -293,7 +285,7 @@ Squamata
         I('Dutel2021_Fig1_tegu-vs-monitor-skull.jpg', 'Dutel et al. 2021', { label: 'tegu: bony bar · monitor: ligament' }),
         I('Dutel2021_Fig3_postorbital-bar-strain.jpg', 'Dutel et al. 2021', { at: 2 })
       ],
-      foot: [{ text: 'Same bite force', at: 1 }, { text: 'The pterygoid takes the most strain', at: 2 }, { text: 'Monitor: the frontals brace the snout instead of a bar', at: 3 }],
+      foot: [{ text: 'Same bite force for the same head size', at: 1 }, { text: 'Most strained bone in both: the pterygoid', at: 2 }, { text: 'Tegu with the bar cut: 50% more strain on the skull roof', at: 3 }, { text: 'Monitor: frontals curl down under the brain and stiffen the snout', at: 3 }],
       notes: [
         "Dutel et al. 2021: tegu (postorbital bar) vs. Nile monitor (ligament instead)",
         "Same bite force at the same head size; similar strain regime",
@@ -307,14 +299,21 @@ Squamata
       min: 3,
       head: { name: 'Lizard vs. snake jaw muscles' },
       panels: [I('Johnston2014_Fig2_lizard-vs-python-adductors.jpg', '_Ctenosaura_ vs. _Python_ · Johnston 2014')],
-      foot: [{ text: 'Same jaw closers (adductors), rearranged', m: 'a1' }, { text: 'Lose a bone, lose the muscle that sat on it', m: 'a1', at: 1 }, { text: 'Adductors close the jaw', m: 'a1', at: 2 }, { text: 'Depressor mandibulae opens it', m: 'a2', at: 2 }],
+      foot: [
+        { text: 'Layers: lizard outside to inside · python front to back', m: 'a1' },
+        { text: 'Levator anguli oris: lizard small · python big, from the skull roof', m: 'a1', at: 1 },
+        { text: 'Externus profundus: lizard has it · python lost it', m: 'a1', at: 2 },
+        { text: 'Fibres: lizard short, on tendon sheets · python long, for a wide gape', m: 'a1', at: 3 }
+      ],
       side: true,
       notes: [
-        "Johnston 2014: squamate jaw adductor homologies",
+        "Johnston 2014: squamate jaw adductor homologies (folded-sheet model)",
         "All jaw closers: arch-1 adductor block (CN V3)",
-        "Snake rostral superficial muscle over the venom gland = lizard levator anguli oris",
-        "Loss of the adductor mandibulae externus profundus (MAMEP) tracks loss of the postorbital bone",
-        "Depressor mandibulae: arch 2, CN VII"
+        "Lizards: adductors layered lateral to medial; snakes (especially macrostomatans): rostral to caudal",
+        "Levator anguli oris: small, on the rictal plate in lizards; enlarged in snakes, origin on postorbital + parietal; the rostral superficial muscle over the venom gland",
+        "Adductor mandibulae externus profundus (MAMEP): lost in snakes; loss tracks loss of the upper temporal (postorbital) fenestra",
+        "Snakes: longer-fibred, less aponeurotic adductors; more gape, less bite force",
+        "Depressor mandibulae (opens the jaw): arch 2, CN VII"
       ]
     }),
 
@@ -359,11 +358,9 @@ Squamata
       head: { name: 'Projectile tongue' },
       panels: [
         I('ph_Chamaeleo.jpg', '_Chamaeleo calyptratus_ · Bobby Bok · iNaturalist · CC BY-NC', { label: 'veiled chameleon' }),
-        I('D07_chameleon_tongue.gif', ''),
-        I('Herrel2001_Fig1_chameleon-hyolingual.jpg', 'Herrel et al. 2001', { at: 1 })
+        I('tongue-rest.svg', '', { swap: [{ src: 'tongue-load.svg', at: 2 }, { src: 'tongue-launch.svg', at: 3 }, { src: 'tongue-retract.svg', at: 4 }] }),
       ],
-      foot: [{ text: 'Tongue sits on a spike of the hyoid (entoglossal process)', at: 1 }, { text: 'Accelerator muscle squeezes the tongue off the spike', m: 'hb', at: 2 }, { text: 'Collagen sheath loaded like a spring', at: 2 }, { text: 'Hyoglossus pulls it back in', m: 'hb', at: 3 }],
-      legend: SHORTEN,
+      foot: [{ text: 'Tongue sits on a spike of the hyoid (entoglossal process)', at: 1 }, { text: 'Accelerator muscle squeezes the tongue onto the tapered tip', m: 'hb', at: 2 }, { text: 'Collagen sheaths stretched, then spring back', at: 3 }, { text: 'Hyoglossus pulls it back in', m: 'hb', at: 4 }],
       notes: [
         "Herrel et al. 2001",
         "Tongue slides over the entoglossal process of the hyoid",
@@ -383,17 +380,20 @@ Squamata
       min: 1.5,
       head: { name: 'Tongue muscles' },
       panels: [
+        I('Herrel2001_Fig1_chameleon-hyolingual.jpg', 'Herrel et al. 2001'),
         I('Herrel2001_Fig2_chameleon-tongue-muscles.jpg', 'Herrel et al. 2001'),
         M('b91eed53c39a4b348049d87f5665ee18', '"Tongue muscles of adult female veiled chameleon" · The Leavey Lab · Sketchfab', { label: 'the same muscles in 3D', short: 'Chameleon tongue muscles', aspect: 1 })
       ],
       side: true, foot: [{ text: 'Accelerator: shoots the tongue out', m: 'hb' }, { text: 'Hyoglossus: pulls it back', m: 'hb' }],
       notes: [
-        "Herrel et al. 2001: accelerator and hyoglossus in section"
+        "Herrel et al. 2001, Fig. 1: hyolingual skeleton (entoglossal process, ceratohyal, ceratobranchial) and tongue muscles",
+        "Herrel et al. 2001, Fig. 2: accelerator and hyoglossus in section"
       ]
     }),
 
     /* ------------------------------------------------------------ limbs */
     K.part('p-limbs', 'Limbs'),
+
 
     K.plate('cham-limbs', 'Chameleon feet', {
       min: 3,
@@ -402,11 +402,12 @@ Squamata
         I('Molnar2017_Fig1_chameleon-forelimb-skeleton.jpg', 'Molnar et al. 2017'),
         I('Molnar2017_Fig3_chameleon-hindlimb-skeleton.jpg', 'Molnar et al. 2017', { at: 1 })
       ],
-      foot: [{ text: 'Fingers fused: two on one side, three on the other', at: 1 }, { text: 'Muscles: nearly the same list as other lizards', m: 'limb', at: 2 }, { text: 'Lost one small hand muscle', m: 'limb', at: 3 }],
+      foot: [{ text: 'Hand: fingers 1–3 vs. 4–5 · Foot: toes 1–2 vs. 3–5', at: 1 }, { text: 'Superficial short flexors: now adductors that close the grip', m: 'limb', at: 2 }, { text: 'Lost: the intermetacarpalis and intermetatarsalis across the cleft', m: 'limb', at: 3 }],
       notes: [
         "Molnar et al. 2017",
         "Digits fused into two opposed bundles (zygodactyly)",
-        "Muscle list nearly unchanged; one intermetacarpalis lost across the cleft (3 instead of 4)",
+        "Hand: medial bundle digits I–III, lateral IV–V; foot: medial I–II, lateral III–V",
+        "Muscle list nearly unchanged; the one change in number: no intermetacarpalis or intermetatarsalis across the cleft (3 per autopod instead of 4)",
         "Superficial short flexors re-oriented as bundle adductors (\"adductor digiti tertii/quarti\", named 1870)",
         "Skeleton remodelled; musculature conserved"
       ]
@@ -416,16 +417,21 @@ Squamata
       min: 3,
       head: { name: 'Sprawling posture in monitors' },
       panels: [
-        I('DickClemente2016_Fig2_varanid-hindlimb-muscles.jpg', 'Dick & Clemente 2016'),
-        I('D09_sprawl_to_erect.gif', '', { at: 2 })
+        I('posture-sprawl.svg', '', { swap: [{ src: 'posture-upright.svg', at: 1 }, { src: 'posture-monitor.svg', at: 2 }] }),
+        I('DickClemente2016_Fig2_varanid-hindlimb-muscles.jpg', 'Dick & Clemente 2016', { at: 3 })
       ],
-      foot: [{ text: 'Body mass ranges ~5,000×, and all of them stay sprawled' }, { text: 'Big monitors carry extra leg muscle instead of standing upright', m: 'limb', at: 1 }],
+      foot: [
+        { text: 'Sprawling: the ground force passes far from the hip' },
+        { text: 'Upright: it passes close to the hip', at: 1 },
+        { text: 'Monitors (~5,000× range in mass): all sprawl', at: 2 },
+        { text: 'Big monitors: bigger adductors, knee flexors, ankle extensors', m: 'limb', at: 3 }
+      ],
       notes: [
         "Dick & Clemente 2016: varanids",
         "~5,000-fold mass range; no shift to upright posture (unlike mammals and birds)",
         "Positive allometry in femoral adductors, knee flexors, ankle plantarflexors: mass, pennation, PCSA",
         "Climbing species more sprawled than ground species",
-        "Diagram: ground-reaction-force moment arm, sprawling vs. erect"
+        "Diagram: front view of one hind limb; ground-reaction-force moment arm about the hip, sprawling vs. upright (schematic)"
       ]
     }),
 
@@ -479,6 +485,7 @@ Squamata
     /* ------------------------------------------------------------ snakes */
     K.part('p-snakes', 'Snakes'),
 
+
     K.tree('snake-tree', 'Serpentes', {
       min: 1.5, src: SNAKES, subs: true,
       steps: [{}, { hi: ['Viperidae'] }, { hi: ['Elapidae', 'Colubridae'] }],
@@ -486,6 +493,19 @@ Squamata
         "Scolecophidia (blind snakes): sister to all other snakes",
         "Alethinophidia: boas and pythons; Viperidae; Elapidae + Colubridae",
         "Molecular trees: Elapidae sister to Colubridae; vipers outside both"
+      ]
+    }),
+
+    K.plate('trunk', 'Snake trunk', {
+      min: 2.5, mini: sn('Serpentes'),
+      head: { name: 'Trunk' },
+      panels: [M('6342f92f01da4848ab3a5e227a74942a', SF('Striped Snake CT scan', 'ffish.asia / floraZia.com', 'CC BY-NC-SA 4.0'), { label: '_Elaphe quadrivirgata_', short: 'Snake skeleton', aspect: 16 / 9 })],
+      foot: [{ text: '200–400+ vertebrae' }, { text: 'Extra joints between vertebrae (zygosphenes)', at: 1 }, { text: 'The whole trunk is built like a thorax (_Hox_ genes)', at: 2 }, { text: '*Left* lung reduced', at: 3 }],
+      notes: [
+        "200–400+ precloacal vertebrae",
+        "Zygosphene–zygantrum: extra articulation; resists torsion",
+        "_Hox_ expression extended: trunk patterned as thorax (Cohn & Tickle 1999)",
+        "Left lung reduced or absent",
       ]
     }),
 
@@ -504,17 +524,53 @@ Squamata
       ]
     }),
 
-    K.plate('trunk', 'Snake trunk', {
-      min: 2.5, mini: sn('Serpentes'),
-      head: { name: 'Trunk' },
-      panels: [M('6342f92f01da4848ab3a5e227a74942a', SF('Striped Snake CT scan', 'ffish.asia / floraZia.com', 'CC BY-NC-SA 4.0'), { label: '_Elaphe quadrivirgata_', short: 'Snake skeleton', aspect: 16 / 9 })],
-      foot: [{ text: '200–400+ vertebrae' }, { text: 'Extra joints between vertebrae (zygosphenes)', at: 1 }, { text: 'The whole trunk is built like a thorax (_Hox_ genes)', at: 2 }, { text: '*Left* lung reduced', at: 3 }, { text: 'Boas and pythons: spurs left from the hind limbs', at: 4 }],
+    K.plate('scoleco', 'Blind snakes', {
+      min: 1.5, mini: sn('Scolecophidia'),
+      head: { name: 'Scolecophidia', facts: 'blind snakes' },
+      panels: [I('ph_Indotyphlops.jpg', '_Indotyphlops braminus_ · Mudassar Basri · iNaturalist · CC BY-NC', { label: 'Brahminy blind snake' })],
+      foot: [{ text: 'Eyes under the head scales' }, { text: 'Belly scales no bigger than back scales', at: 1 }, { text: 'Teeth on only one jaw (upper or lower)', at: 2 }, { text: 'Leftover pelvis', at: 3 }],
       notes: [
-        "200–400+ precloacal vertebrae",
-        "Zygosphene–zygantrum: extra articulation; resists torsion",
-        "_Hox_ expression extended: trunk patterned as thorax (Cohn & Tickle 1999)",
-        "Left lung reduced or absent",
-        "Boas and pythons: pelvic vestige and femur; cloacal spurs, used by males in courtship",
+        "Scolecophidia: ~400+ species; burrowing; sister to all other snakes",
+        "Eyes reduced, under the head scales",
+        "Uniform smooth scales all round; no widened ventrals",
+        "Typhlopids: teeth on the maxilla only (transverse maxilla); leptotyphlopids: teeth on the dentary only",
+        "Vestigial pelvic girdle (leptotyphlopids: with a femur remnant)",
+        "Fluoresce under UV",
+        "Eastern screech owls carry live blind snakes to nests; snakes eat nest parasites (Gehlbach & Baldridge 1987; single study)"
+      ]
+    }),
+
+    K.plate('booid', 'Boas and pythons', {
+      min: 1.5, mini: sn('boas & pythons'),
+      head: { name: 'Boas and pythons', facts: 'constrictors' },
+      panels: [
+        I('ph_Morelia.jpg', '_Morelia viridis_ · cnzdenek · iNaturalist · CC BY-NC', { label: 'green tree python' }),
+        M('10e2cf546ee143a0b640efe07ef53690', SF('Skull of Python regius (ball python)', 'GigaScience'), { label: 'ball python skull', short: 'Ball python skull', at: 1, aspect: 16 / 10 })
+      ],
+      foot: [{ text: 'Spurs: what is left of the hind limbs' }, { text: 'Heat pits in the lip scales', at: 1 }, { text: 'Many teeth, no fangs', at: 1 }, { text: 'Two lungs (the left smaller)', at: 2 }],
+      notes: [
+        "Boas (Boidae) and pythons (Pythonidae): not each other's closest relatives in every tree; grouped here",
+        "Pelvic vestige and femur; cloacal spurs, used by males in courtship",
+        "Labial pits in many boas and pythons (CN V)",
+        "Aglyphous: no fangs; recurved teeth; kill by constriction",
+        "Left lung present but reduced (most other alethinophidians: left lung vestigial or absent)",
+        "3D model: _Python regius_ skull (GigaScience)"
+      ]
+    }),
+
+    K.plate('viperid', 'Viperidae', {
+      min: 1.5, mini: sn('Viperidae'),
+      head: { name: 'Viperidae', facts: 'vipers' },
+      panels: [
+        I('ph_Crotalus.jpg', '_Crotalus atrox_ · el_gallo · iNaturalist · CC BY-NC', { label: 'western diamondback' }),
+        M('44184573b60c483fbae54b6e4db56d10', '"Mexican Small Headed Rattlesnake Skull Anatomy" · Blackburn Lab · Sketchfab', { label: 'rattlesnake skull, bones colored', short: 'Rattlesnake skull', at: 1, aspect: 16 / 10 })
+      ],
+      foot: [{ text: 'Wide head: big venom glands behind the eye' }, { text: 'Long hollow fangs on a short maxilla that rotates', at: 1 }, { text: 'Pit vipers: a heat pit between eye and nostril', at: 2 }],
+      notes: [
+        "Viperidae: ~370 species; vipers (Viperinae) and pit vipers (Crotalinae)",
+        "Solenoglyph: hollow fangs on a short, rotating maxilla",
+        "Venom glands: modified oral glands; compressor glandulae squeezes them",
+        "Crotalinae: loreal pit"
       ]
     }),
 
@@ -556,47 +612,86 @@ Squamata
 
     K.plate('fangs', 'Fangs', {
       min: 3, mini: sn('Viperidae'),
-      head: { name: 'Fangs' },
-      panels: [
-        I('ph_Crotalus.jpg', '_Crotalus atrox_ · el_gallo · iNaturalist · CC BY-NC', { label: 'western diamondback' }),
-        I('D05_viper_fang_erection.gif', ''),
-        M('44184573b60c483fbae54b6e4db56d10', '"Mexican Small Headed Rattlesnake Skull Anatomy" · Blackburn Lab · Sketchfab', { label: 'rattlesnake skull, bones colored', short: 'Rattlesnake skull', at: 1, aspect: 16 / 10 })
+      head: { name: 'Raising the fang' },
+      panels: [I('fang-rest.svg', '', { swap: [{ src: 'fang-open.svg', at: 1 }, { src: 'fang-erect.svg', at: 2 }, { src: 'fang-bite.svg', at: 3 }, { src: 'fang-fold.svg', at: 4 }] })],
+      foot: [
+        { text: 'Depressor mandibulae opens the jaw', m: 'a2', at: 1 },
+        { text: 'Protractor pterygoidei: pterygoid forward, fang up', m: 'a1', at: 2 },
+        { text: 'Adductors close; compressor squeezes the gland', m: 'a1', at: 3 },
+        { text: 'Pterygoideus: pterygoid back, fang down', m: 'a1', at: 4 }
       ],
-      foot: [{ text: 'Maxilla rotates to swing the fang forward' }, { text: 'Hollow, hinged fangs (solenoglyph)', at: 1 }],
       notes: [
-        "Solenoglyph (vipers): hollow fangs on a short maxilla that rotates the fang forward",
-        "Venom glands: modified oral glands",
-        "Front-fanged snakes: jaw adductors compress the venom gland"
+        "Viper maxilla rotates on the prefrontal; linked through the ectopterygoid to the pterygoid",
+        "Protractor pterygoidei (with the levator pterygoidei) slides the pterygoid forward: ectopterygoid pushes the back of the maxilla; fang erects",
+        "Depressor mandibulae: from the back of the skull to the retroarticular process, behind the jaw joint; arch 2, CN VII",
+        "Adductor externus closes the jaw; compressor glandulae (from the superficial adductor) squeezes the venom gland",
+        "Pterygoideus: ectopterygoid to the back of the lower jaw; pulls the pterygoid back, folding the fang",
+        "Diagram: schematic (after Kardong 1974; Cundall 2009)"
       ]
     }),
 
-    K.grid('fang-t', 'Fang types', {
-      min: 2, reveal: 'row',
-      head: ['', 'fang', 'who'],
-      rows: [
-        ['opisthoglyphous', 'rear, grooved', 'many "colubrids"'],
-        ['proteroglyphous', 'front, fixed, hollow', 'elapids'],
-        ['solenoglyphous', 'front, hinged', 'vipers'],
-        ['none', '', 'boas · pythons']
+    K.plate('elapid', 'Elapidae', {
+      min: 1.5, mini: sn('Elapidae'),
+      head: { name: 'Elapidae', facts: 'cobras · coral snakes · sea snakes' },
+      rows: 1,
+      panels: [
+        I('ph_Naja.jpg', '_Naja naja_ · Aakash Raut · iNaturalist · CC BY-NC', { label: 'Indian cobra' }),
+        I('ph_Micrurus.jpg', '_Micrurus fulvius_ · Eric Soehren · iNaturalist · CC BY-NC', { label: 'eastern coral snake', at: 1 })
+      ],
+      foot: [{ text: 'Short fixed fangs at the front of the mouth' }, { text: 'Cobras: long neck ribs spread the hood', at: 1 }, { text: 'Sea snakes: paddle tail, nostrils that close', at: 2 }],
+      notes: [
+        "Elapidae: ~400 species; cobras, mambas, coral snakes, sea snakes",
+        "Proteroglyph: short hollow fangs fixed at the front of the maxilla",
+        "Hood: elongated anterior ribs spread by the neck muscles",
+        "Sea snakes (Hydrophiinae): laterally flattened paddle tail, valved nostrils"
+      ]
+    }),
+
+    K.plate('colubrid', 'Colubridae', {
+      min: 1.5, mini: sn('Colubridae'),
+      head: { name: 'Colubridae', facts: 'racers · garter snakes · rat snakes' },
+      panels: [I('ph_Coluber.jpg', '_Coluber constrictor mormon_ · Jonathan Eisen · iNaturalist · CC BY', { label: 'racer' })],
+      foot: [{ text: 'No trace of hind limbs or pelvis' }, { text: 'One lung: the left is gone', at: 1 }, { text: 'Some: grooved fangs at the back of the mouth', at: 2 }],
+      notes: [
+        "Colubridae: ~1,900 species, the largest snake family",
+        "No pelvic or hind-limb vestiges",
+        "Left lung vestigial or absent",
+        "Many aglyphous; some opisthoglyphous: grooved rear maxillary teeth fed by Duvernoy's gland",
+        "Garter snakes (_Thamnophis_): some populations resist newt tetrodotoxin"
+      ]
+    }),
+
+    K.plate('fang-t', 'Fang types', {
+      min: 2,
+      head: { name: 'Fang types' },
+      rows: [2, 2],
+      panels: [
+        I('fig_snake-fangs.jpg', '', { crop: [0.52, 0.45, 1, 0.77], label: 'no fangs: boas, pythons, many colubrids' }),
+        I('fig_snake-fangs.jpg', '', { crop: [0.58, 0.04, 0.95, 0.33], label: 'grooved rear fangs: some colubrids (_Boiga_)', at: 1 }),
+        I('fig_snake-fangs.jpg', '', { crop: [0, 0.48, 0.42, 0.77], label: 'short fixed front fangs: elapids (cobra)', at: 2 }),
+        I('fig_snake-fangs.jpg', 'Gilmore & Cochran 1930 · public domain', { crop: [0, 0, 0.48, 0.36], label: 'long folding front fangs: vipers (rattlesnake)', at: 3 })
       ],
       notes: [
         "Aglyph: no fangs (boas, pythons, many colubrids)",
-        "Opisthoglyph: grooved rear fangs (some colubrids)",
+        "Opisthoglyph: grooved rear fangs (some colubrids, e.g. _Boiga_)",
         "Proteroglyph: fixed hollow front fangs (elapids)",
         "Solenoglyph: hinged hollow front fangs (vipers)",
-        "Boas and pythons: no fangs; non-venomous constrictors"
+        "Figure: Gilmore & Cochran 1930, _Cold-Blooded Vertebrates_ Part III, Fig. 87 (public domain, Wikimedia Commons)"
       ]
     }),
 
-    K.plate('scoleco', 'Blind snakes', {
-      min: 1, mini: sn('Scolecophidia'),
-      head: { name: 'Scolecophidia', facts: 'blind snakes' },
-      panels: [I('ph_Indotyphlops.jpg', '_Indotyphlops braminus_ · Mudassar Basri · iNaturalist · CC BY-NC', { label: 'Brahminy blind snake' })],
-      foot: [{ text: 'Glow under black light' }, { text: 'Owls carry them to the nest, where they eat the parasites', at: 1 }],
+    K.plate('hook', 'Pod Mrčaru', {
+      min: 2,
+      head: { name: 'Pod Mrčaru', facts: '_Podarcis siculus_' },
+      panels: [I('ph_Podarcis.jpg', '_Podarcis siculus_ · Jakob Fahr · iNaturalist · CC BY-NC', { label: 'Italian wall lizard' })],
+      foot: [{ text: '1971: 5 pairs moved onto the island' }, { text: '~36 years later, they eat plants', at: 1 }, { text: 'Bigger heads, harder bites', at: 2 }, { text: 'A new valve in the gut (cecal valve) to ferment the plants', at: 3 }],
       notes: [
-        "Scolecophidia: ~400+ species; burrowing; reduced eyes",
-        "Fluoresce under UV",
-        "Eastern screech owls carry live blind snakes to nests; snakes eat nest parasites (Gehlbach & Baldridge 1987; single study)"
+        "_Podarcis siculus_, Pod Mrčaru (Adriatic): 5 pairs introduced in 1971 (Herrel et al. 2008, _PNAS_)",
+        "~36 years later: diet shifted to plants",
+        [
+          "Larger heads, higher bite force",
+          "Cecal valves: new gut structure for fermentation, unknown elsewhere in the genus"
+        ]
       ]
     }),
 

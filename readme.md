@@ -100,7 +100,8 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
   their type as large as the slide allows. `rows: 1` forces one row;
   `rows: [2, 2]` forces that split (two rows of two).
   A panel with `swap: [{src, at}]` changes picture at those builds (the turtle breathing
-  stills, drawn by `python3 tools/draw_turtle_breathing.py`).
+  stills, drawn by `python3 tools/draw_turtle_breathing.py`; the Squamata fang, chameleon-tongue and
+  posture stills, drawn by `python3 tools/draw_squamata.py`).
 
 ## Check before class
 
@@ -114,7 +115,8 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
 - **3D models in class are animations** (WebP), so they work offline. Only the 3D models slide at
   the end needs the network. Animations of models without a CC licence (Blackburn Lab, Florida Museum, and
   others whose caption names no licence) are screen captures of the public embed, credited
-  in the caption; check that is acceptable before posting publicly.
+  in the caption; check that is acceptable before posting publicly. The _Dibamus_ skull (`squamata/img/dm_Dibamus-skull.webp`) is the same kind of capture: DigiMorph's
+  roll movie, tinted and keyed onto the slide colour (how, in `tools/photos.tsv`).
 - **The model animations are recorded 900 px wide** and cropped to the model (about 600 px a side
   for a skull); slides enlarge them at most 2×, and any other picture at most 1.6×.
 - **Trees are fully resolved.** Where students need not know the order inside a clade
