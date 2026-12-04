@@ -539,7 +539,7 @@ Squamata
       min: 1.5, mini: sn('Scolecophidia'),
       head: { name: 'Scolecophidia', facts: 'blind snakes' },
       panels: [I('ph_Indotyphlops.jpg', '_Indotyphlops braminus_ · Mudassar Basri · iNaturalist · CC BY-NC', { label: 'Brahminy blind snake' })],
-      foot: [{ text: 'Vestigial eyes beneath the head scales' }, { text: 'Ventral scales no wider than dorsal scales', at: 1 }, { text: 'Teeth on maxilla only or dentary only', at: 2 }, { text: 'Vestigial pelvic girdle', at: 3 }],
+      foot: [{ text: 'Vestigial eyes beneath the head scales' }, { text: 'Ventral scales roughly the same size as dorsal scales', at: 1 }, { text: 'Teeth on maxilla only or dentary only', at: 2 }, { text: 'Vestigial pelvic girdle', at: 3 }],
       notes: [
         "Scolecophidia: ~400+ species; burrowing; sister to all other snakes",
         "Eyes reduced, under the head scales",
@@ -585,13 +585,14 @@ Squamata
       ]
     }),
 
-    K.grid('pits', 'Three heat sensors', {
-      min: 3, reveal: 'row',
-      head: ['', 'who', 'where'],
-      rows: [
-        ['labial pits', 'boas, pythons', 'between labial scales'],
-        ['loreal pit', 'pit vipers', 'eye to nostril'],
-        ['supranasal sac', '_Bitis_', 'supranasal–nasal scales']
+    K.plate('pits', 'Three heat sensors', {
+      min: 3,
+      head: { name: 'Three heat sensors', facts: 'infrared organs' },
+      rows: 1,
+      panels: [
+        I('ph_Python-labial-pits.jpg', '_Python molorus_ · Jayendra Chiplunkar · Wikimedia Commons · CC BY-SA 3.0', { label: 'labial pits: boas, pythons' }),
+        I('ph_pitviper-loreal-pit.jpg', 'Vertebrados · Wikimedia Commons · CC BY-SA 4.0', { crop: [0.06, 0.04, 0.72, 0.68], label: 'loreal pit (yellow arrow): pit vipers', at: 1 }),
+        I('ph_Bitis-arietans-head.jpg', '_Bitis arietans_ · Bernard Dupont · Wikimedia Commons · CC BY-SA 2.0', { crop: [0.45, 0.1, 1, 0.75], label: 'supranasal sac, behind the nostril: _Bitis_', at: 2 })
       ],
       notes: [
         "Three infrared organs, independently evolved (York, Silver & Smith 1998)",
@@ -600,7 +601,8 @@ Squamata
           "Labial pits (boas, pythons)",
           "Supranasal sac (_Bitis_)"
         ],
-        "All innervated by CN V"
+        "All innervated by CN V",
+        "Pit-viper photo: yellow arrow = loreal pit, blue arrow = nostril"
       ]
     }),
 
