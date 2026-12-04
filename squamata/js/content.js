@@ -285,7 +285,7 @@ Squamata
         I('Dutel2021_Fig1_tegu-vs-monitor-skull.jpg', 'Dutel et al. 2021', { crop: [0, 0, 0.34, 1], label: 'tegu: bony bar · monitor: ligament' }),
         I('Dutel2021_Fig1_tegu-vs-monitor-skull.jpg', 'Dutel et al. 2021', { crop: [0.69, 0, 1, 1], label: 'cross-section between the eyes', at: 3 })
       ],
-      foot: [{ text: 'Same bite force for the same head size', at: 1 }, { text: 'Most strained bone in both: the pterygoid', at: 2 }, { text: 'Tegu with the bar cut: over 50% more strain on the skull roof', at: 3 }, { text: 'Monitor: the frontals form a tube instead', at: 3 }],
+      foot: [{ text: 'Tegu and monitor: equal bite force at equal head size', at: 1 }, { text: 'Most strained bone in tegu and monitor: the pterygoid', at: 2 }, { text: 'Tegu with the bar cut: over 50% more strain on the skull roof', at: 3 }, { text: 'Monitor: the frontals form a tube between the eyes', at: 3 }],
       notes: [
         "Dutel et al. 2021: tegu (postorbital bar) vs. Nile monitor (ligament instead)",
         "Same bite force at the same head size; similar strain regime",
@@ -386,7 +386,7 @@ Squamata
       panels: [
         I('Herrel2001_Fig1_chameleon-hyolingual.jpg', 'Herrel et al. 2001'),
         I('Herrel2001_Fig2_chameleon-tongue-muscles.jpg', 'Herrel et al. 2001'),
-        M('b91eed53c39a4b348049d87f5665ee18', '"Tongue muscles of adult female veiled chameleon" · The Leavey Lab · Sketchfab', { label: 'the same muscles in 3D', short: 'Chameleon tongue muscles', aspect: 1 })
+        M('b91eed53c39a4b348049d87f5665ee18', '"Tongue muscles of adult female veiled chameleon" · The Leavey Lab · Sketchfab', { short: 'Chameleon tongue muscles', aspect: 1 })
       ],
       side: true, foot: [{ text: 'Accelerator: shoots the tongue out', m: 'hb' }, { text: 'Hyoglossus: pulls it back', m: 'hb' }],
       notes: [
@@ -463,7 +463,7 @@ Squamata
         I('FahnLai2020_Fig2_tegu-vs-opossum-shoulder.jpg', 'Fahn-Lai, Biewener & Pierce 2020'),
         I('F2_lizard_forelimb.gif', '_Varanus prasinus_ · UF Herp 71411 · oVert · MorphoSource 000600648', { at: 2 })
       ],
-      foot: [{ text: '13 of 18 shoulder muscles are the same muscles as in the opossum', m: 'limb', at: 1 }],
+      foot: [{ text: '13 of 18 shoulder muscles homologous with the opossum\'s', m: 'limb', at: 1 }],
       legend: SHORTEN,
       notes: [
         "Fahn-Lai, Biewener & Pierce 2020: tegu vs. opossum",
