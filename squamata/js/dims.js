@@ -13,7 +13,6 @@ window.DIMS = {
   "D06_snake_pterygoid_walk.gif": [760, 240],
   "DickClemente2016_Fig2_varanid-hindlimb-muscles.jpg": [1362, 1150],
   "Dutel2021_Fig1_tegu-vs-monitor-skull.jpg": [1321, 602],
-  "Dutel2021_Fig3_postorbital-bar-strain.jpg": [1443, 1585],
   "F2_lizard_forelimb.gif": [680, 484],
   "FahnLai2020_Fig2_tegu-vs-opossum-shoulder.jpg": [1519, 852],
   "Gecko_appendicular_Fig1.jpg": [1051, 1221],

@@ -241,7 +241,7 @@ Squamata
         I('ph_Anolis.jpg', '_Anolis carolinensis_ · Elaine White · iNaturalist · CC BY-NC', { label: '_Anolis_: dewlap', at: 1 }),
         M('9a711c7e59d14f08a7ac60bea4894084', '"Veiled Chameleon Skull Anatomy" · Blackburn Lab · Sketchfab', { label: 'chameleon skull', short: 'Chameleon skull', at: 2, aspect: 16 / 10 })
       ],
-      foot: [{ text: 'Thick, fleshy tongue, tip barely notched' }, { text: 'Dewlap: a flap of skin held out by the hyoid', at: 1 }, { text: 'Agamids, chameleons: teeth fused to the top of the jaw (acrodont)', at: 2 }],
+      foot: [{ text: 'Thick, fleshy tongue' }, { text: 'Dewlap: a flap of skin held out by the hyoid', at: 1 }, { text: 'Agamids, chameleons: teeth fused to the top of the jaw (acrodont)', at: 2 }],
       notes: [
         "Iguanidae (>500 sp.), Agamidae (~300 sp.), Chamaeleonidae (~200 sp.)",
         "Tongue: thick, fleshy, not forked; little used for chemosensing compared with other squamates",
@@ -282,10 +282,10 @@ Squamata
       min: 4,
       head: { name: 'Tegu vs. monitor' },
       panels: [
-        I('Dutel2021_Fig1_tegu-vs-monitor-skull.jpg', 'Dutel et al. 2021', { label: 'tegu: bony bar · monitor: ligament' }),
-        I('Dutel2021_Fig3_postorbital-bar-strain.jpg', 'Dutel et al. 2021', { at: 2 })
+        I('Dutel2021_Fig1_tegu-vs-monitor-skull.jpg', 'Dutel et al. 2021', { crop: [0, 0, 0.34, 1], label: 'tegu: bony bar · monitor: ligament' }),
+        I('Dutel2021_Fig1_tegu-vs-monitor-skull.jpg', 'Dutel et al. 2021', { crop: [0.69, 0, 1, 1], label: 'cross-section between the eyes', at: 3 })
       ],
-      foot: [{ text: 'Same bite force for the same head size', at: 1 }, { text: 'Most strained bone in both: the pterygoid', at: 2 }, { text: 'Tegu with the bar cut: over 50% more strain on the skull roof', at: 3 }, { text: 'Monitor: no bar; the frontals form a bony tube between the eyes instead', at: 3 }],
+      foot: [{ text: 'Same bite force for the same head size', at: 1 }, { text: 'Most strained bone in both: the pterygoid', at: 2 }, { text: 'Tegu with the bar cut: over 50% more strain on the skull roof', at: 3 }, { text: 'Monitor: the frontals form a tube instead', at: 3 }],
       notes: [
         "Dutel et al. 2021: tegu (postorbital bar) vs. Nile monitor (ligament instead)",
         "Same bite force at the same head size; similar strain regime",
@@ -293,7 +293,8 @@ Squamata
         "Tegu, bar removed: >50% higher strain in the frontal–parietal region",
         "Monitor: subolfactory processes of the frontals meet below the olfactory tracts, making a tube between the orbits; removing them in the model raises frontal strain sharply",
         "Monitor postorbital ligament: carries almost no load (stiffness changes made little difference)",
-        "Fusing the interfrontal suture (common in large adult monitors): frontal strain down ~50%"
+        "Fusing the interfrontal suture (common in large adult monitors): frontal strain down ~50%",
+        "Strain maps with the bar added and removed: Dutel et al. 2021 Fig. 3 (dropped from the slide for space)"
       ]
     }),
 
