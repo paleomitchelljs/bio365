@@ -13,26 +13,26 @@ window.TREE_DATA = `
 Chordata | chordates | | notochord; dorsal hollow nerve cord; pharyngeal slits; post-anal tail
   Cephalochordata | amphioxus | =lancelets | notochord runs to the tip of the snout; filter feeder | amphioxus
   ?Olfactores | tunicates + vertebrates
-    Urochordata | tunicates | =Tunicata, =sea squirts | free-swimming larva with a notochord; most adults attach to the bottom | tunicate
+    Urochordata | tunicates | =Tunicata, =sea squirts | cellulose tunic; most adults lose the notochord and attach to the bottom | tunicate
     Vertebrata | vertebrates | | neural crest; vertebrae; cranium
-      Cyclostomata | hagfish + lampreys | | no jaws; no paired fins
+      Cyclostomata | hagfish + lampreys | | keratin teeth on a tongue-like apparatus
         Myxini | hagfish | | slime glands; one semicircular canal; vertebrae reduced | hagfish
-        Petromyzontida | lampreys | | suction-cup mouth with keratin teeth; two semicircular canals; seven gill openings | sea lamprey, brook lamprey
+        Petromyzontida | lampreys | | suction-cup mouth; two semicircular canals | sea lamprey, brook lamprey
       Gnathostomata | jawed vertebrates | | jaws; paired fins; three semicircular canals
         Chondrichthyes | cartilaginous fish | | tessellated cartilage; placoid scales; claspers
           Holocephali | chimaeras | | upper jaw fused to the braincase; tooth plates; one gill opening per side | ratfish, elephant shark
-          Elasmobranchii | sharks + rays | | 5–7 gill slits per side; upper jaw free of the braincase
-            Selachii | sharks | | gill slits on the side of the head; swim with the tail
+          Elasmobranchii | sharks + rays | | gill slits open separately (chimaeras: one covered opening)
+            Selachii | sharks | | rostrum in front of the nasal capsule; side gill slits (ancestral)
               Squalomorphi | dogfish sharks | Squaliformes, Hexanchiformes, Squatiniformes, Pristiophoriformes | no anal fin in most | spiny dogfish, cookie cutter shark, frilled shark, angel shark, saw shark
-              Galeomorphi | most sharks | Heterodontiformes, Orectolobiformes, Lamniformes, Carcharhiniformes | anal fin present | horn shark, whale shark, wobbegong, great white shark, basking shark, goblin shark, tiger shark, hammerhead
+              Galeomorphi | most sharks | Heterodontiformes, Orectolobiformes, Lamniformes, Carcharhiniformes | anal fin kept (ancestral) | horn shark, whale shark, wobbegong, great white shark, basking shark, goblin shark, tiger shark, hammerhead
             Batoidea | rays | Rajidae, Pristidae | gill slits on the underside; pectoral fins fused to the head; crushing teeth | skate, torpedo, sawfish, guitarfish, stingray, manta
         Osteichthyes | bony fish | | bony endoskeleton; lungs or swim bladder
           Actinopterygii | ray-finned fish | | fins supported by thin bony rays
-            Polypteriformes | bichirs | | ganoid scales; row of dorsal finlets; lungs | bichir, reedfish
+            Polypteriformes | bichirs | | row of dorsal finlets; ancestral: lungs, ganoid scales | bichir, reedfish
             ~?Actinopteri | all other ray-fins | | the order of these four branches is not settled
-              Chondrostei | sturgeons + paddlefish | =Acipenseriformes | mostly cartilage skeleton; upper tail lobe longer | sturgeon, paddlefish
-              gars | gars | =Lepisosteidae | ganoid scales; long snout with needle teeth | longnose gar, alligator gar
-              bowfin | bowfin | =Amia | long dorsal fin; bony gular plate under the jaw | bowfin
+              Chondrostei | sturgeons + paddlefish | =Acipenseriformes | mostly cartilage skeleton; long snout with electroreceptors | sturgeon, paddlefish
+              gars | gars | =Lepisosteidae | long snout with needle teeth; ball-and-socket vertebrae | longnose gar, alligator gar
+              bowfin | bowfin | =Amia | long dorsal fin | bowfin
               Teleostei | teleosts | | protrusible upper jaw in most; symmetrical tail fin
                 Osteoglossomorpha | bony-tongues | | teeth on the tongue | arawana, arapaima, African knifefish, mormyrid
                 ?Elopocephala | all other teleosts
@@ -44,7 +44,7 @@ Chordata | chordates | | notochord; dorsal hollow nerve cord; pharyngeal slits; 
                     Euteleostei | salmon, perch and kin
                       Lepidogalaxias | salamanderfish | | bends its neck; estivates | salamanderfish
                       +Protacanthopterygii + Acanthomorpha | all other euteleosts
-                        Protacanthopterygii | salmon + pike | | no fin spines; adipose fin in many | salmon, trout, pike, smelt
+                        Protacanthopterygii | salmon + pike | | no fin spines (ancestral); adipose fin in many | salmon, trout, pike, smelt
                         Acanthomorpha | spiny-rayed fish | | fin spines; pelvic fins moved forward | yellow perch, walleye, largemouth bass, sunfish, seahorse, opah, cichlid, flounder, tuna, flying fish, swamp eel, anglerfish, wrasse, pufferfish
           Sarcopterygii | lobe-finned fish + tetrapods | | fleshy lobed fins: one bone joins the girdle
             Actinistia | coelacanths | =Latimeria | three-lobed tail; rostral organ | coelacanth
@@ -53,15 +53,15 @@ Chordata | chordates | | notochord; dorsal hollow nerve cord; pharyngeal slits; 
               Tetrapoda | four-limbed vertebrates | | limbs with digits; stapes; sacrum
                 Lissamphibia | amphibians | | gas exchange through the skin; pedicellate teeth
                   Gymnophiona | caecilians | =Apoda | limbless; tentacle; interhyoideus closes the jaw
-                    Rhinatrematidae | tailed caecilians | | true tail | tailed caecilian
+                    Rhinatrematidae | tailed caecilians | | true tail (ancestral) | tailed caecilian
                     ?Stegokrotaphia | all other caecilians
-                      Ichthyophiidae | Asian caecilians | | short tail; eggs on land, aquatic larva | Asian caecilian
+                      Ichthyophiidae | Asian caecilians | | short tail (ancestral); eggs on land, aquatic larva | Asian caecilian
                       Teresomata | tailless caecilians | | no tail
                         Scolecomorphidae | buried-eye caecilians | | no stapes; the eye moves out with the tentacle | buried-eye caecilian
                         Caeciliidae | common caecilians | | eye under skin | common caecilian
                   Batrachia | frogs + salamanders
-                    Caudata | salamanders | =Urodela | four limbs and a tail; no jugal
-                      Cryptobranchoidea | giant + Asian salamanders | Cryptobranchidae, Hynobiidae | external fertilization | hellbender, Chinese giant salamander
+                    Caudata | salamanders | =Urodela | no jugal; four limbs and a tail (ancestral)
+                      Cryptobranchoidea | giant + Asian salamanders | Cryptobranchidae, Hynobiidae | external fertilization (ancestral) | hellbender, Chinese giant salamander
                       Diadectosalamandroidei | sirens + most salamanders
                         Sirenidae | sirens | | no hind limbs; external gills | siren
                         Salamandroidea | most salamanders | Salamandridae, Ambystomatidae, Proteidae, Amphiumidae, Plethodontidae | internal fertilization with a spermatophore | mudpuppy, olm, axolotl, tiger salamander, amphiuma, red-backed salamander, eastern newt
@@ -80,15 +80,15 @@ Chordata | chordates | | notochord; dorsal hollow nerve cord; pharyngeal slits; 
                               Neobatrachia | most frogs | Ranidae, Bufonidae, Hylidae | about 95% of frog species | bullfrog, leopard frog, wood frog, American toad, gray tree frog, spring peeper, poison dart frog, horned frog, glass frog, flying frog
                 Amniota | amniotes | | amniotic egg; metanephric kidney
                   Mammalia | mammals | =Synapsida (living members) | hair; milk; dentary–squamosal jaw joint; three ear ossicles; diaphragm
-                    Monotremata | monotremes | | lay eggs; cloaca; interclavicle and epicoracoid bones; epipubic bones | platypus, echidna
+                    Monotremata | monotremes | | electroreceptors in the snout; adults toothless; ankle spur in males; ancestral: eggs, cloaca, interclavicle, epipubic bones | platypus, echidna
                     Theria | live-bearing mammals | | live birth; nipples
-                      Metatheria | marsupials | =Marsupialia | inflected angular process; palatal vacuities; epipubic bones | opossum, kangaroo, koala, wombat, Tasmanian devil, numbat, marsupial mole
-                      Eutheria | placentals | =Placentalia | long-lived placenta; no epipubic bones
+                      Metatheria | marsupials | =Marsupialia | inflected angular process; palatal vacuities; only the third premolar is replaced | opossum, kangaroo, koala, wombat, Tasmanian devil, numbat, marsupial mole
+                      Eutheria | placentals | =Placentalia | long-lived placenta; epipubic bones lost
                         Atlantogenata | xenarthrans + afrotherians | Xenarthra, Afrotheria | Xenarthra: extra vertebral joints, no tooth enamel; Afrotheria: elephants, manatees, aardvark, golden moles | armadillo, sloth, anteater, elephant, manatee, hyrax, aardvark, golden mole
                         Boreoeutheria | most placentals | Laurasiatheria, Euarchontoglires, Chiroptera, Cetartiodactyla, Carnivora, Perissodactyla, Pholidota, Eulipotyphla, Archonta, Glires | Laurasiatheria: moles, bats, whales, hoofed mammals, pangolins, carnivorans; Euarchontoglires: primates, rodents, rabbits | human, monkey, tree shrew, colugo, mouse, squirrel, beaver, rabbit, pika, shrew, mole, hedgehog, fruit bat, vampire bat, camel, cow, deer, hippo, whale, horse, rhino, tapir, pangolin, dog, cat, bear, seal
                   Diapsida | reptiles, birds included | =Sauria | two temporal openings (closed in turtles)
                     Lepidosauria | tuatara + squamates | | transverse cloacal slit; skin shed whole
-                      Sphenodon | tuatara | | acrodont teeth; complete lower temporal bar | tuatara
+                      Sphenodon | tuatara | | lower teeth bite between two upper rows; complete lower temporal bar | tuatara
                       Squamata | lizards + snakes | | paired hemipenes; movable quadrate
                         Dibamidae | blind lizards | | limbless; eyes under scales | blind lizard
                         ?Bifurcata | all other squamates
@@ -104,12 +104,12 @@ Chordata | chordates | | notochord; dorsal hollow nerve cord; pharyngeal slits; 
                                   Serpentes | snakes | | limbless; no mandibular symphysis
                                     Scolecophidia | blind snakes | | tiny eyes under scales; burrow | blind snake
                                     Alethinophidia | all other snakes
-                                      boas & pythons | boas + pythons | =Booidea | vestigial hind-limb spurs; many heat-sensing pits in some | boa, python
+                                      boas & pythons | boas + pythons | =Booidea | rows of heat-sensing pits in many; vestigial hind-limb spurs (ancestral) | boa, python
                                       ?Caenophidia | advanced snakes
                                         Viperidae | vipers | | long, hinged front fangs | rattlesnake, copperhead
                                         +Elapidae + Colubridae | cobras + racers
                                           Elapidae | cobras, coral snakes | | short, fixed front fangs | cobra, coral snake
-                                          Colubridae | racers, garter snakes | | no front fangs | racer, garter snake, kingsnake
+                                          Colubridae | racers, garter snakes | | no front fangs; rear fangs in some | racer, garter snake, kingsnake
                     Archelosauria | turtles + archosaurs | | turtles as sister to Lepidosauria is also accepted
                       Testudines | turtles | | shell; girdles inside the ribs; no teeth
                         Pleurodira | side-necked turtles | | neck folds sideways; pelvis fused to the shell | matamata
@@ -121,11 +121,11 @@ Chordata | chordates | | notochord; dorsal hollow nerve cord; pharyngeal slits; 
                       Archosauria | crocodylians + birds | =Crurotarsi + Ornithodira | thecodont (socketed) teeth; antorbital fenestra in the common ancestor; four-chambered heart
                         Crocodylia | crocodylians | Alligatoridae, Longirostres | osteoderms; bony secondary palate; foramen of Panizza | alligator, caiman, crocodile, gharial
                         Aves | birds | | feathers; toothless beak; furcula; carpometacarpus; pygostyle
-                          Palaeognathae | ratites + tinamous | | palaeognathous palate; no keel in ratites | ostrich, emu, kiwi, tinamou, rhea
+                          Palaeognathae | ratites + tinamous | | palaeognathous palate; keel lost in ratites | ostrich, emu, kiwi, tinamou, rhea
                           Neognathae | all other birds | | neognathous palate
                             Galloanserae | landfowl + waterfowl
                               Galliformes | landfowl | | strong scratching feet | chicken, peacock, turkey
-                              Anseriformes | waterfowl | | lamellate bill; males have a phallus | duck, goose, swan
+                              Anseriformes | waterfowl | | lamellate bill; webbed feet | duck, goose, swan
                             Neoaves | most birds | Passeriformes, Telluraves | about 95% of bird species | crow, robin, tyrant flycatcher, parrot, kookaburra, belted kingfisher, pelican, loon, penguin, hummingbird, pigeon, owl, hawk
 `;
 /* Branch colours: each named clade colours everything in it, until a clade inside it has its own. */

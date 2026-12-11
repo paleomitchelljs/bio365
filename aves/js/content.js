@@ -234,10 +234,10 @@ Aves
         I('Suzuki2014_Fig4_tinamou-sternum-keel.jpg', 'Tinamou · Suzuki et al. 2014'),
         I('Suzuki2014_Fig1_tinamou-scapula-coracoid.jpg', 'Tinamou · Suzuki et al. 2014', { at: 1 })
       ],
-      foot: [{ text: 'Coracoid: a strut from the shoulder to the sternum', at: 1 }, { text: 'Furcula (wishbone): the two clavicles fused, flexing like a spring', at: 1 }, { text: 'Pectoralis pulls the wing down', m: 'limb', at: 2 }, { text: 'Supracoracoideus lifts the wing, its tendon running over a pulley', m: 'limb', at: 2 }, { text: 'A ligament holds the shoulder together', at: 3 }],
+      foot: [{ text: 'Triosseal canal: a gap between the coracoid, scapula and furcula', at: 1 }, { text: 'Furcula (wishbone): the two clavicles fused, flexing like a spring', at: 1 }, { text: 'Supracoracoideus lifts the wing: its tendon runs through the triosseal canal', m: 'limb', at: 2 }, { text: 'Pectoralis and supracoracoideus both attach to the keel', m: 'limb', at: 2 }, { text: 'A ligament holds the shoulder together', at: 3 }],
       notes: [
         "Suzuki et al. 2014",
-        "Coracoid: strut from sternum to shoulder (mammals: coracoid process of the scapula)",
+        "Coracoid bone: shared with other reptiles (and monotremes); therian mammals: coracoid process of the scapula",
         "Furcula: fused clavicles; elastic spring",
         "Pectoralis: on the keel; downstroke",
         "Supracoracoideus: deep to the pectoralis on the keel; tendon through the triosseal canal (coracoid + scapula + furcula) to the dorsal humerus; upstroke",
@@ -494,11 +494,11 @@ Aves
       min: 4,
       rows: [
         { c: ['archosaur', 'toothless beak', 'furcula', 'carpometacarpus', 'pygostyle'], a: 'Aves' },
-        { c: ['no keel', 'palaeognathous palate', 'but flies'], a: 'tinamou', more: true },
-        { c: ['lymphatic phallus', 'lamellate bill'], a: 'Anseriformes', more: true },
+        { c: ['palaeognathous palate', 'keel', 'flies'], a: 'tinamou', more: true },
+        { c: ['lamellate bill', 'webbed feet'], a: 'Anseriformes', more: true },
         { c: ['hyoid horns around the skull'], a: 'woodpecker or hummingbird', more: true },
         { c: ['zygodactyl', 'intrinsic tongue muscles', 'hooked bill'], a: 'parrot', more: true },
-        { c: ['right aortic arch', 'nucleated RBCs', 'uric acid', 'air sacs'], a: 'bird, not mammal' }
+        { c: ['right aortic arch', 'air sacs', 'syrinx'], a: 'bird, not mammal' }
       ]
     }),
 

@@ -291,7 +291,7 @@ Gnathostomata
         M('5d6bb0834d934fcdb7c61f84640e6b44', SF('Echidna (Tachyglossus Aculeatus)', 'The University of Edinburgh Open.Ed'), { label: 'echidna skeleton', short: 'Echidna skeleton', aspect: 4 / 3 }),
         I('Gambaryan2015_Fig1_Zaglossus-shoulder-girdle-CT.jpg', '_Zaglossus_ · Gambaryan et al. 2015', { at: 1 })
       ],
-      foot: [{ text: 'Keeps the reptile-like shoulder girdle bones (coracoid, interclavicle)', at: 1 }, { text: 'Pectoralis in one piece', m: 'limb', at: 2 }, { text: 'A sprawling digger', at: 3 }],
+      foot: [{ text: 'Ancestral shoulder girdle: interclavicle, coracoid and epicoracoid bones', at: 1 }, { text: 'Pectoralis in one piece', m: 'limb', at: 2 }, { text: 'A sprawling digger', at: 3 }],
       notes: [
         "Gambaryan et al. 2015; Regnault & Pierce 2018",
         "5 monotreme species: platypus, short-beaked echidna, 3 long-beaked echidnas (_Zaglossus_)",
@@ -336,7 +336,7 @@ Gnathostomata
       panels: [I('ph_Ornithorhynchus.jpg', '_Ornithorhynchus anatinus_ · Alex Slavenko · iNaturalist · CC BY-NC', { label: 'platypus' })],
       foot: [
         { text: 'Bill senses electric fields: 40,000 receptors on the trigeminal (V)' }, { text: 'Males have a venom spur on the ankle', at: 1 },
-        { text: 'Cloaca, lays eggs, milk from patches of skin with no nipples', at: 2 }, { text: 'Epipubic bones', at: 2 },
+        { text: 'Ancestral traits: eggs, cloaca, epipubic bones; milk from skin patches, no nipples', at: 2 },
         { text: 'Body temperature runs cool: ~32 °C', at: 3 }, { text: '10 sex chromosomes', at: 3 }
       ],
       notes: [
@@ -377,7 +377,7 @@ Gnathostomata
         I('ReillyWhite2003_Fig1_epipubic-cross-couplet.jpg', 'Reilly & White 2003'),
         I('D11_epipubic_cross_couplet.gif', '', { at: 1 })
       ],
-      foot: [{ text: 'Males and females both have them' }, { text: 'Muscles on them brace the trunk diagonally when walking', m: 'hypax', at: 1 }, { text: "They don't hold up the pouch", at: 2 }],
+      foot: [{ text: 'Ancestral for mammals: kept by monotremes and marsupials, lost in placentals' }, { text: 'Muscles on them brace the trunk diagonally when walking', m: 'hypax', at: 1 }, { text: "They don't hold up the pouch", at: 2 }],
       notes: [
         "Reilly & White 2003",
         "Epipubic bones: both sexes of marsupials and monotremes",
@@ -626,8 +626,8 @@ Gnathostomata
       min: 4, px: 23,
       rows: [
         { c: ['single dentary', '3 ossicles', '2 occipital condyles', 'diaphragm', 'no RBC nuclei'], a: 'Mammalia' },
-        { c: ['interclavicle + coracoid + epicoracoid', 'cloaca', 'egg'], a: 'Monotremata', more: true },
-        { c: ['epipubic bones', 'inflected angular process', '2 vaginae', 'scrotum in front'], a: 'Metatheria', more: true },
+        { c: ['electroreceptive snout', 'ankle spur', 'lays eggs'], a: 'Monotremata', more: true },
+        { c: ['inflected angular process', 'palatal vacuities', 'scrotum in front'], a: 'Metatheria', more: true },
         { c: ['xenarthrous vertebrae', 'no enamel'], a: 'Xenarthra', more: true },
         { c: ['huge malleus', 'blind', 'sand-swimmer', 'Africa'], a: 'golden mole', more: true },
         { c: ['double-pulley astragalus'], a: 'Cetartiodactyla', more: true },

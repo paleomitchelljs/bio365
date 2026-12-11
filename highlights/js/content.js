@@ -94,13 +94,14 @@ Vertebrata
       foot: [
         { text: 'Carpometacarpus: fused carpals and metacarpals' },
         { text: 'Furcula: fused clavicles', at: 1 },
-        { text: 'Keel (sternal carina): origin of the flight muscles', at: 1 },
-        { text: 'Coracoid: strut from shoulder to sternum', at: 1 }
+        { text: 'Supracoracoideus lifts the wing: its tendon runs through the triosseal canal', m: 'limb', at: 1 }
       ],
       notes: [
         'Colors in the gull wing: humerus blue, radius green, ulna cyan, carpometacarpus orange, digits red',
         'Pectoralis: origin on the keel; downstroke',
-        'Supracoracoideus: origin on the keel, deep to the pectoralis; tendon through the triosseal canal; upstroke',
+        'Supracoracoideus: origin on the keel, deep to the pectoralis; tendon through the triosseal canal (coracoid + scapula + furcula) to the top of the humerus; upstroke',
+        'Lizards, crocodylians: supracoracoideus without the pulley, protracts and adducts the humerus; mammals: homologous to supraspinatus + infraspinatus',
+        'Shared with other amniotes: coracoid bone, pectoralis as main adductor',
         'Ratites: no keel; tinamous: keeled'
       ]
     }),
@@ -109,10 +110,11 @@ Vertebrata
       min: 2.5,
       head: { name: 'Bird hip and leg' },
       panels: [
-        I('fig_bird-leg.jpg', 'Darekk2 · Wikimedia Commons · CC BY-SA 3.0')
+        I('fig_bird-leg.jpg', 'Darekk2 · Wikimedia Commons · CC BY-SA 3.0'),
+        I('an_ostrich-leg.webp', 'Hutchinson et al. 2015 · PeerJ · CC BY 4.0', { label: 'ostrich leg muscles', at: 2 })
       ],
       foot: [
-        { text: 'Synsacrum: vertebrae fused to the pelvis' },
+        { text: 'Synsacrum: lumbar, sacral and caudal vertebrae fused into one bone' },
         { text: 'Pygostyle: fused last caudal vertebrae', at: 1 },
         { text: 'Tibiotarsus: tibia + proximal tarsals', at: 2 },
         { text: 'Tarsometatarsus: distal tarsals + metatarsals', at: 2 }
@@ -130,13 +132,14 @@ Vertebrata
       panels: [I('D08_bird_air_sacs.gif', '')],
       foot: [
         { text: 'Rigid lungs; air sacs are the bellows' },
-        { text: 'Air flows one way through the parabronchi', at: 1 },
-        { text: 'Air sacs enter bones through pneumatic foramina', at: 2 }
+        { text: 'Two breaths to move air all the way through', at: 1 },
+        { text: 'Air sacs extend into the bones', at: 2 }
       ],
       notes: [
         'One breath takes two respiratory cycles',
         'Crosscurrent exchange: blood capillaries perpendicular to parabronchial airflow',
-        'One-way airflow also in crocodylians and monitor lizards',
+        'One-way airflow: ancestral for archosaurs (crocodylians); also in monitor lizards',
+        'Distinct to birds: air sacs + rigid parabronchial lung',
         'Four-chambered heart evolved independently in archosaurs and mammals; birds keep the right aortic arch, mammals the left'
       ]
     }),
@@ -152,7 +155,7 @@ Vertebrata
         I('ph_Corvus-moneduloides.jpg', 'Donald Davesne · iNaturalist · CC BY', { label: 'Neoaves: crow', at: 2 })
       ],
       foot: [
-        { text: 'Palaeognathae: flight lost several times' },
+        { text: 'Palaeognathae: keel lost in the flightless species (not tinamous)' },
         { text: 'Galliformes + Anseriformes = Galloanserae', at: 1 },
         { text: 'Neoaves: most birds', at: 2 }
       ],
@@ -175,8 +178,8 @@ Vertebrata
       foot: [
         { text: 'Dentary: the only lower jaw bone' },
         { text: 'Jaw joint: dentary–squamosal', at: 1 },
-        { text: 'Three ossicles: malleus, incus, stapes', at: 1 },
-        { text: 'Heterodont teeth, replaced once', at: 2 }
+        { text: 'Articular and quadrate become ear bones: malleus and incus', at: 1 },
+        { text: 'Teeth replaced once (diphyodont); molars occlude', at: 2 }
       ],
       legend: SHORTEN,
       notes: [
@@ -191,13 +194,15 @@ Vertebrata
     K.plate('trunk', 'Mammal trunk', {
       min: 2,
       head: { name: 'Mammal trunk' },
-      panels: [I('D10_spine_flexion.gif', '')],
+      panels: [
+        I('an_dog-gallop.webp', 'Muybridge 1887', { label: 'dorsoventral flexion of the spine' }),
+        I('an_diaphragm.webp', 'John Pierce · Wikimedia Commons · CC0', { label: 'diaphragm' })
+      ],
       foot: [
         { text: 'Muscular diaphragm', m: 'hypax' },
         { text: 'No lumbar ribs: dorsoventral flexion of the spine', at: 1 },
         { text: '7 cervical vertebrae', at: 2 }
       ],
-      legend: SHORTEN,
       notes: [
         'Diaphragm: hypaxial muscle from cervical somites; phrenic nerve, C3–C5',
         'Whale flukes beat dorsoventrally',
@@ -216,14 +221,15 @@ Vertebrata
         I('Griffiths1989_Fig15.5_echidna-pectoral-girdle.jpg', 'Griffiths 1989', { label: 'echidna pectoral girdle', at: 1 })
       ],
       foot: [
-        { text: 'Cloaca; lays eggs; no nipples' },
-        { text: 'Interclavicle, coracoid and epicoracoid bones', at: 1 },
-        { text: 'Epipubic bones', at: 2 }
+        { text: 'Electroreceptors in the snout (trigeminal nerve, V)' },
+        { text: 'Adults toothless; males have an ankle spur' },
+        { text: 'Ancestral traits that Theria lost: eggs, cloaca, interclavicle', at: 1 }
       ],
       notes: [
         '5 species: platypus, short-beaked echidna, 3 long-beaked echidnas',
         'Platypus bill: ~40,000 electroreceptors, CN V',
-        'Males: venom spur on the ankle (platypus)',
+        'Ankle spur: venomous in platypus, not in echidnas',
+        'Ancestral for mammals: eggs, cloaca, interclavicle, epicoracoid, epipubic bones',
         'Therians lost the interclavicle and epicoracoid; the coracoid is reduced to a process on the scapula'
       ]
     }),
@@ -233,18 +239,17 @@ Vertebrata
       head: { name: 'Metatheria' },
       panels: [
         M('07cbea79fd4c4b1d84b068ae6b44a3cb', SF('Opossum Skull', 'RISD Nature Lab'), { label: 'opossum', short: 'Opossum skull', aspect: 4 / 3 }),
-        M('d465b1e92af54dc6a81028935585e202', SF('Kangaroo Cranium', 'Nick Wiggins', 'CC BY-NC-SA 4.0'), { label: 'kangaroo', short: 'Kangaroo skull', aspect: 4 / 3 }),
-        I('ReillyWhite2003_Fig1_epipubic-cross-couplet.jpg', 'Reilly & White 2003', { label: 'epipubic bones', at: 2 })
+        M('d465b1e92af54dc6a81028935585e202', SF('Kangaroo Cranium', 'Nick Wiggins', 'CC BY-NC-SA 4.0'), { label: 'kangaroo', short: 'Kangaroo skull', aspect: 4 / 3 })
       ],
       foot: [
         { text: 'Inflected angular process of the dentary' },
         { text: 'Palatal vacuities (holes in the palate)', at: 1 },
-        { text: 'Epipubic bones in both sexes', at: 2 }
+        { text: 'Only the third premolar is replaced', at: 2 }
       ],
       notes: [
         '_Didelphis_: 50 teeth',
         'Diprotodontia (kangaroos, koalas, wombats): two procumbent lower incisors; digits II + III syndactylous',
-        'Epipubic bones: marsupials and monotremes; absent in placentals',
+        'Epipubic bones: ancestral for mammals; kept by marsupials and monotremes, lost in placentals',
         'Short gestation; neonate attaches to a teat; two uteri, two lateral vaginae'
       ]
     }),
@@ -295,6 +300,7 @@ Vertebrata
       head: { name: 'Convergence: powered flight' },
       panels: [
         I('fig_wings-Romanes.jpg', 'Romanes 1892'),
+        I('an_pigeon.webp', 'Karthik Easvur · Wikimedia Commons · CC BY-SA 3.0', { label: 'pigeon', at: 2 }),
         I('ph_bat-skeleton.jpg', 'Ryan Somma · Wikimedia Commons · CC BY-SA 2.0', { label: 'pallid bat', at: 1, crop: [0, 0, 1, 0.78] })
       ],
       foot: [
@@ -375,8 +381,8 @@ Vertebrata
       min: 4,
       rows: [
         { c: ['furcula', 'carpometacarpus', 'pygostyle', 'no teeth'], a: 'Aves' },
-        { c: ['dentary only', 'three ossicles', 'two occipital condyles'], a: 'Mammalia' },
-        { c: ['interclavicle', 'epicoracoid', 'cloaca'], a: 'Monotremata' },
+        { c: ['dentary–squamosal joint', 'malleus + incus', 'diaphragm'], a: 'Mammalia' },
+        { c: ['electroreceptive snout', 'ankle spur', 'lays eggs'], a: 'Monotremata' },
         { c: ['inflected angular process', 'palatal vacuities'], a: 'Metatheria' },
         { c: ['xenarthrous vertebrae', 'no enamel'], a: 'Xenarthra' },
         { c: ['ever-growing incisors', 'diastema'], a: 'Glires' }
