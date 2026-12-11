@@ -18,7 +18,7 @@ the lectures and links to the phylogeny practice site (jonsmitchell.com/phylo).
 | [`squamata/`](squamata/) | 3. Lizards and snakes |
 | [`aves/`](aves/) | 4. Birds |
 | [`mammalia/`](mammalia/) | 5. Mammals |
-| [`highlights/`](highlights/) | Birds and Mammals in 20 slides: characteristics, convergent features, major groups |
+| [`highlights/`](highlights/) | Birds and Mammals in 24 slides: characteristics, convergent features, major groups |
 | [`tree/`](tree/) | The whole course on one zoomable tree, every node named (a reference for jonsmitchell.com/phylo) |
 
 ## What is on a slide, and what is not

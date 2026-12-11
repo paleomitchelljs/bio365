@@ -1,11 +1,10 @@
-/* Birds and Mammals: 20 highlight slides from the Aves and Mammalia decks.
+/* Birds and Mammals: 24 highlight slides from the Aves and Mammalia decks.
  * Order: major groups on one tree; bird characteristics; mammal characteristics and groups;
  * convergent features; review. On screen: clade names, anatomy. Everything else is in notes (S). */
 (function () {
   'use strict';
   const K = window.Kit, I = K.img, M = K.sf;
   const SF = (name, by, lic) => `"${name}" by ${by} · Sketchfab · ${lic || 'CC BY 4.0'}`;
-  const SHORTEN = '*red* = shortening';
 
   const AMNIOTA = `
 Amniota
@@ -60,6 +59,19 @@ Vertebrata
               Aves
                 ostrich
                 duck`;
+
+  /* Shown on their slides as labelled stills (img/fig_bones-*.jpg); registered here so the
+   * live versions are on the 3D models slide. */
+  M('61b31af11b294aada275dd4a2eddad52', SF('Giant Ant Eater Skull', 'RISD Nature Lab'), { label: 'giant anteater', short: 'Giant anteater skull', aspect: 16 / 9 });
+  M('a7104dd98a464dd5bb4fde8499978f72', '"Short-Beaked Echidna (Skull)" · Western Australian Museum · Sketchfab', { label: 'echidna', short: 'Echidna skull', aspect: 4 / 3 });
+  M('d5d9798867a94e078343e0ac1924ded4', '"Star nosed mole forelimb" · Blackburn Lab · Sketchfab', { label: 'star-nosed mole', short: 'Star-nosed mole forelimb', aspect: 16 / 9 });
+  M('37aaab1dba1f465fa604855d614dce30', '"Itjaritjari skeleton" · Ozboneviz · Sketchfab', { label: 'marsupial mole', short: 'Marsupial mole skeleton', aspect: 4 / 3 });
+  M('d9c7d9c7083a469d80f99064551e72ed', '"Wombat Skeleton" · Evans EvoMorph Lab · Sketchfab', { label: 'wombat', short: 'Wombat skeleton', aspect: 4 / 3 });
+  M('1d679f0772ce44d48af1ddda23e5e75f', '"Humpback whale pectoral fin" · Blackburn Lab · Sketchfab', { label: 'humpback whale', short: 'Humpback whale flipper', aspect: 16 / 9 });
+  M('74f68df160ef4a0b858b11141943f36c', '"American manatee" · Natural History Museum, University of Pisa · Sketchfab', { label: 'manatee', short: 'Manatee skeleton', aspect: 16 / 9 });
+  M('5624a29e5b9844d8a05be630b4cc9e96', SF('Seal & seal lion skeletons', 'Emm'), { label: 'seal and sea lion', short: 'Seal and sea lion skeletons', aspect: 4 / 3 });
+  M('62352f57731c48b29320643fba3e5dda', SF('Emperor penguin', 'Idaho Virtualization Laboratory', 'CC BY-NC-ND 4.0'), { label: 'emperor penguin', short: 'Emperor penguin skeleton', aspect: 4 / 3 });
+  M('2edecaaa1c7f4b27aed5647e351f1fa7', SF('African White-bellied Pangolin Skeleton', 'Holliday Lab', 'CC BY-NC 4.0'), { label: 'pangolin', short: 'Pangolin skeleton', aspect: 4 / 3 });
 
   const segments = [
     K.cover('Birds and Mammals', {
@@ -126,21 +138,50 @@ Vertebrata
       ]
     }),
 
-    K.plate('lungs', 'Bird lungs and air sacs', {
+    K.plate('lungs', 'Mammal and bird lungs', {
       min: 3,
-      head: { name: 'Bird lungs and air sacs' },
-      panels: [I('D08_bird_air_sacs.gif', '')],
+      head: { name: 'Mammal and bird lungs' },
+      rows: [2],
+      panels: [
+        I('L38_lungs-Lutz.gif', '', { label: 'Mammal: alveoli, air in and out', crop: [0.378, 0.018, 0.987, 0.31], up: 3 }),
+        I('L38_lungs-Lutz.gif', 'Eleanor Lutz 2014', { label: 'Bird: parabronchi, air one way', crop: [0.27, 0.34, 0.987, 0.642], up: 3 })
+      ],
       foot: [
         { text: 'Rigid lungs; air sacs are the bellows' },
         { text: 'Two breaths to move air all the way through', at: 1 },
         { text: 'Air sacs extend into the bones', at: 2 }
       ],
       notes: [
+        'Yellow: oxygen-rich; red: carbon dioxide',
+        'Inhale: fresh air to the posterior air sacs, lung air to the anterior air sacs; exhale: posterior sacs empty through the lung, anterior sacs empty out the trachea',
         'One breath takes two respiratory cycles',
         'Crosscurrent exchange: blood capillaries perpendicular to parabronchial airflow',
         'One-way airflow: ancestral for archosaurs (crocodylians); also in monitor lizards',
-        'Distinct to birds: air sacs + rigid parabronchial lung',
-        'Four-chambered heart evolved independently in archosaurs and mammals; birds keep the right aortic arch, mammals the left'
+        'Distinct to birds: air sacs + rigid parabronchial lung'
+      ]
+    }),
+
+    K.plate('heart', 'Mammal and bird hearts', {
+      min: 3,
+      head: { name: 'Mammal and bird hearts' },
+      panels: [
+        I('heart-mammal.svg', '', { label: 'Mammal: left aortic arch' }),
+        I('heart-bird.svg', '', { label: 'Bird: right aortic arch' })
+      ],
+      foot: [
+        { text: 'Body → right atrium → right ventricle → lungs' },
+        { text: 'Lungs → left atrium → left ventricle → aorta → body', at: 1 },
+        { text: 'Complete ventricular septum evolved twice', at: 2 }
+      ],
+      legend: 'Blue: low oxygen; *red*: high oxygen',
+      notes: [
+        'Heart drawn from the front: the animal\'s right is on the left of the picture',
+        'RA, LA: atria; RV, LV: ventricles',
+        'Left ventricle wall thicker: pumps to the whole body at high pressure; right ventricle pumps to the lungs at low pressure',
+        'Systemic arch: both sides in amphibians, lizards, snakes, turtles and crocodylians; right only in birds; left only in mammals',
+        'Ventricular septum: complete in archosaurs (crocodylians + birds) and in mammals; turtles and lepidosaurs have an incomplete one',
+        'Crocodylians: left aorta leaves the right ventricle; foramen of Panizza connects the two aortae',
+        'Red blood cells: nucleated in birds, no nuclei in mammals'
       ]
     }),
 
@@ -172,7 +213,7 @@ Vertebrata
       min: 3.5,
       head: { name: 'Mammal jaw, ear and teeth' },
       panels: [
-        I('J7_bobcat_jaw.gif', '_Lynx rufus_ · OUVC 9576 · Witmer Lab · MorphoSource 000067572 + 000067597'),
+        I('cat-jaw.svg', ''),
         I('sf_mammal-teeth.jpg', '"Mammals displaying various types of teeth" · UQ School of the Environment · Sketchfab', { at: 2 })
       ],
       foot: [
@@ -181,8 +222,9 @@ Vertebrata
         { text: 'Articular and quadrate become ear bones: malleus and incus', at: 1 },
         { text: 'Teeth replaced once (diphyodont); molars occlude', at: 2 }
       ],
-      legend: SHORTEN,
       notes: [
+        'Adductor muscles (V3): temporalis, masseter; digastric opens the jaw (V3 + VII)',
+        'Masseter: zygomatic arch to the lateral face of the dentary; unique to mammals and some other cynodonts',
         'Articular = malleus; quadrate = incus; columella = stapes',
         '_Morganucodon_: articular–quadrate and dentary–squamosal joints both present',
         'Heterodont: incisors, canines, premolars, molars',
@@ -306,11 +348,14 @@ Vertebrata
       foot: [
         { text: 'Pterosaurs: digit IV supports a membrane' },
         { text: 'Bats: digits II–V support a membrane', at: 1 },
-        { text: 'Birds: feathers on a fused hand', at: 2 }
+        { text: 'Birds: feathers on a fused hand', at: 2 },
+        { text: 'Keeled sternum: birds and bats', at: 2 }
       ],
       notes: [
         'Powered flight: three origins in vertebrates',
         'The forelimb bones are homologous; the wing is convergent',
+        'Keel: origin of the pectoralis; small in bats',
+        'Bats: ulna reduced and fused to the radius; birds: ulna thicker than the radius, carries the secondary feathers',
         'Birds: extending the elbow extends the wrist (radius slides along the ulna); bats: no such coupling'
       ]
     }),
@@ -336,6 +381,28 @@ Vertebrata
       ]
     }),
 
+    K.plate('ants-bones', 'Ant-eating: bones', {
+      min: 2.5,
+      head: { name: 'Ant-eating: bones' },
+      rows: [1, 2],
+      panels: [
+        I('fig_bones-anteater.jpg', SF('Giant Ant Eater Skull', 'RISD Nature Lab'), { label: 'giant anteater' }),
+        I('fig_bones-echidna.jpg', '"Short-Beaked Echidna (Skull)" · Western Australian Museum · Sketchfab', { label: 'echidna' }),
+        I('fig_bones-pangolin.jpg', SF('African White-bellied Pangolin Skeleton', 'Holliday Lab', 'CC BY-NC 4.0'), { label: 'pangolin', at: 1 })
+      ],
+      foot: [
+        { text: 'Long, tubular rostrum; no teeth' },
+        { text: 'Thin dentary, coronoid process tiny', at: 1 },
+        { text: 'Large curved claws for opening nests', m: 'limb', at: 1 }
+      ],
+      notes: [
+        'Low coronoid process: small temporalis, weak bite',
+        'Anteaters and pangolins: zygomatic arch incomplete; echidnas: thin but complete',
+        'Anteaters: largest claw on manual digit III; pangolins: digits II–IV',
+        'Aardvark: keeps peg-like, rootless cheek teeth (tubulidentate)'
+      ]
+    }),
+
     K.plate('dig', 'Convergence: digging', {
       min: 2.5,
       head: { name: 'Convergence: digging' },
@@ -350,6 +417,30 @@ Vertebrata
         'Star-nosed mole: 22 touch-sensitive rays',
         'Marsupial moles (_Notoryctes_): vestigial eyes; Australia',
         'Also: mole-rats (Glires); caecilians and amphisbaenians dig with the head'
+      ]
+    }),
+
+    K.plate('dig-bones', 'Digging: bones', {
+      min: 3,
+      head: { name: 'Digging: bones' },
+      panels: [
+        I('fig_bones-mole.jpg', '"Star nosed mole forelimb" · Blackburn Lab · Sketchfab', { label: 'star-nosed mole' }),
+        I('fig_bones-marsupial-mole.jpg', '"Itjaritjari skeleton" · Ozboneviz · Sketchfab', { label: 'marsupial mole' }),
+        I('fig_bones-wombat.jpg', '"Wombat Skeleton" · Evans EvoMorph Lab · Sketchfab', { label: 'wombat', at: 1 })
+      ],
+      foot: [
+        { text: 'Long olecranon process of the ulna: more leverage for the triceps', m: 'limb' },
+        { text: 'Short, wide humerus with large muscle attachments' },
+        { text: 'Wide unguals (last phalanges)', at: 1 },
+        { text: 'Long scapula', at: 1 }
+      ],
+      notes: [
+        'Colors in the mole forelimb: humerus blue, radius green, ulna light blue, carpals red, digits pink',
+        'Olecranon: triceps insertion; a longer olecranon is a longer in-lever for extending the elbow',
+        'Humerus: deltopectoral crest (pectoralis, deltoid), teres tubercle (teres major), medial epicondyle (digit flexors)',
+        'Moles (Talpidae): extra sesamoid "thumb", the os falciforme; keeled manubrium',
+        'Marsupial mole: enlarged claws on manual digits III and IV; fused cervical vertebrae',
+        'Runners: short olecranon, long distal limb'
       ]
     }),
 
@@ -373,6 +464,31 @@ Vertebrata
         'Sirenians: dense (pachyostotic) bones as ballast',
         'Sea lions swim with the fore flippers; true seals with the hind flippers',
         'Outside birds and mammals: sea turtles, ichthyosaurs'
+      ]
+    }),
+
+    K.plate('sea-bones', 'Return to the sea: bones', {
+      min: 3,
+      head: { name: 'Return to the sea: bones' },
+      rows: [2, 2],
+      panels: [
+        I('fig_bones-humpback.jpg', '"Humpback whale pectoral fin" · Blackburn Lab · Sketchfab', { label: 'humpback whale' }),
+        I('fig_bones-manatee.jpg', '"American manatee" · Natural History Museum, University of Pisa · Sketchfab', { label: 'manatee' }),
+        I('fig_bones-seal.jpg', SF('Seal & seal lion skeletons', 'Emm'), { label: 'seal and sea lion', at: 1 }),
+        I('fig_bones-penguin.jpg', SF('Emperor penguin', 'Idaho Virtualization Laboratory', 'CC BY-NC-ND 4.0'), { label: 'emperor penguin', at: 1 })
+      ],
+      foot: [
+        { text: 'Humerus, radius and ulna: short and flat' },
+        { text: 'Cetaceans: extra phalanges; elbow fixed' },
+        { text: 'Manatees: thick, dense ribs; no hind limbs' },
+        { text: 'Penguins: flat wing bones, solid (not air-filled)', at: 1 }
+      ],
+      notes: [
+        'Hyperphalangy: more than three phalanges per digit; in cetaceans, digits II and III longest',
+        'Cetaceans and sirenians: pelvis vestigial, no sacrum attached to it; neck short',
+        'Pachyostosis + osteosclerosis: sirenian ribs; ballast',
+        'Pinnipeds: humerus and femur short, inside the body outline; digit I of the hand and digits I + V of the foot longest',
+        'Penguins: keel and supracoracoideus large; wing powered on both strokes'
       ]
     }),
 
