@@ -18,6 +18,8 @@ the lectures and links to the phylogeny practice site (jonsmitchell.com/phylo).
 | [`squamata/`](squamata/) | 3. Lizards and snakes |
 | [`aves/`](aves/) | 4. Birds |
 | [`mammalia/`](mammalia/) | 5. Mammals |
+| [`highlights/`](highlights/) | Birds and Mammals in 20 slides: characteristics, convergent features, major groups |
+| [`tree/`](tree/) | The whole course on one zoomable tree, every node named (a reference for jonsmitchell.com/phylo) |
 
 ## What is on a slide, and what is not
 
@@ -130,10 +132,18 @@ lecture transcripts and the 440 PowerPoints. Nothing from other courses' style g
   `mammal_female_reproductiveTract.pdf`), Uno et al. 2025, and the _Amphisbaena_ mesh
   whose ID is doubtful.
 
+## The vertebrate tree
+
+`tree/js/data.js` holds the groups, their features and example animals; `tree/js/core.js` the parsing
+and layout; `tree/js/app.js` the page. It follows `coursetree.js` (living groups only; birds and mammals
+cut to four tips each), and `tests/tree.test.js` checks the two agree. Names in italics were not used in
+lecture. Tip photos: `python3 tools/tree_photos.py`.
+
 ## Tests
 
 ```
 node tests/decks.test.js
+node tests/tree.test.js
 ```
 
 Every picture named exists and is sized, every clade a tree lights or ticks is in that

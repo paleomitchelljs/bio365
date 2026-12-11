@@ -22,6 +22,7 @@
   h2 { margin: 0 0 16px; font-weight: 700; font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
   section + section { margin-top: 44px; padding-top: 32px; border-top: 2px solid var(--rule); }
   .practice { display: flex; align-items: center; gap: 22px; padding: 22px 26px; color: var(--ink); text-decoration: none; background: var(--card); border: 2px solid var(--rule); border-radius: 20px; transition: border-color 0.2s, transform 0.2s; }
+  .practice + .practice { margin-top: 18px; }
   .practice:hover { border-color: var(--accent-ink); transform: translateY(-2px); }
   .practice:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 3px; }
   .practice svg { flex: none; width: 64px; height: 64px; fill: none; stroke: var(--accent-ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -54,10 +55,16 @@
     <a class="tile" href="squamata/"><span class="pic"><img src="squamata/img/ph_Gekko.jpg" alt=""></span><span class="name">Squamata</span></a>
     <a class="tile" href="aves/"><span class="pic"><img src="aves/img/ph_Struthio.jpg" alt=""></span><span class="name">Aves</span></a>
     <a class="tile" href="mammalia/"><span class="pic"><img src="mammalia/img/ph_Didelphis.jpg" alt=""></span><span class="name">Mammalia</span></a>
+    <a class="tile" href="highlights/"><span class="pic"><img src="highlights/img/ph_Corvus-moneduloides.jpg" alt=""></span><span class="name">Birds and Mammals: highlights</span></a>
   </nav>
   </section>
   <section aria-labelledby="h-prac">
   <h2 id="h-prac">Practice</h2>
+  <a class="practice" href="tree/">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17"/><path d="M39.5 39.5 55 55M27 36v-7M27 29l-7-7v-4M27 29l7-7v-4"/></svg>
+    <span class="t">Vertebrate tree</span>
+    <span class="u">every group, every node →</span>
+  </a>
   <a class="practice" href="https://jonsmitchell.com/phylo">
     <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56V40M32 40 14 22M32 40l18-18M23 31l9-9M14 22V10M50 22V10M32 22V10"/><circle cx="32" cy="40" r="2.5"/><circle cx="23" cy="31" r="2.5"/></svg>
     <span class="t">Phylogeny practice</span>

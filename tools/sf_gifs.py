@@ -23,7 +23,7 @@ import json, math, os, re, shutil, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-DECKS = ['cyclostomata', 'chondrichthyes', 'actinopterygii', 'actinistia', 'dipnoi', 'caudata', 'diapsida', 'squamata', 'aves', 'mammalia']
+DECKS = ['cyclostomata', 'chondrichthyes', 'actinopterygii', 'actinistia', 'dipnoi', 'caudata', 'diapsida', 'squamata', 'aves', 'mammalia', 'highlights']
 CALL = re.compile(r"\b(?:SF|M|K\.sf)\('([0-9a-f]{32})'(.*)")
 W = 900            # frame width while recording, px; the file is then cropped to the model
 FILL = 0.94        # the camera is moved so the model, turning, reaches this share of the frame
