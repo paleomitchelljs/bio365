@@ -16,6 +16,8 @@ F = 'font-family="Helvetica, Arial, sans-serif"'
 def write(name, w, h, body):
     s = f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" {F}><rect width="{w}" height="{h}" fill="#fff"/>{body}</svg>'
     open(os.path.join(OUT, name), 'w', encoding='utf-8').write(s)
+    if name == 'cat-jaw.svg':  # the Mammalia deck shows it too
+        open(os.path.join(os.path.dirname(os.path.dirname(OUT)), 'mammalia', 'img', name), 'w', encoding='utf-8').write(s)
 
 
 def path(d, fill='none', stroke=INK, sw=4, extra=''):

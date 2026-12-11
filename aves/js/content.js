@@ -324,11 +324,12 @@ Aves
     K.plate('air', 'Air sacs', {
       min: 5,
       head: { name: 'A lung that doesn\'t move' },
-      panels: [I('D08_bird_air_sacs.gif', '')],
+      panels: [I('L38_lungs-Lutz.gif', 'Eleanor Lutz 2014', { crop: [0.27, 0.34, 0.987, 0.642], up: 3 })],
       foot: [{ text: 'Air sacs work as bellows; the lungs barely change size' }, { text: 'Air takes two breaths to pass all the way through', at: 1 }, { text: 'Blood flows across the airflow (crosscurrent exchange)', at: 2 }, { text: 'Air flows one way through the lungs: also in alligators and monitors', at: 3 }],
       side: true,
       notes: [
         "Rigid parabronchial lungs; air sacs act as bellows",
+        "Animation: yellow, oxygen-rich; red, carbon dioxide",
         "One breath takes two respiratory cycles",
         "Cross-current exchange: capillaries perpendicular to parabronchial airflow (not countercurrent)",
         [

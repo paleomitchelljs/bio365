@@ -139,16 +139,15 @@ Gnathostomata
       head: { name: 'Jaw joint and ear' },
       panels: [
         M('21c78923560f487db9eebe483bddbb14', SF('Thrinaxodon liorhinus', 'Adam Worthington'), { label: 'cynodont', short: '_Thrinaxodon_ skull', aspect: 4 / 3 }),
-        I('J7_bobcat_jaw.gif', '_Lynx rufus_ · OUVC 9576 · Witmer Lab · MorphoSource 000067572 + 000067597', { label: 'mammal', at: 1 })
+        I('cat-jaw.svg', '', { label: 'mammal: cat', at: 1 })
       ],
       foot: [{ text: 'New jaw joint: dentary to squamosal', at: 1 }, { text: 'The old jaw joint bones become ear bones: malleus and incus', at: 2 }, { text: 'The chorda tympani nerve still runs past them, showing the old route', at: 3 }, { text: '_Morganucodon_ has both joints at once', at: 3 }],
-      legend: SHORTEN,
       notes: [
         "Mammalian jaw joint: dentary–squamosal",
         "Former jaw joint → middle ear: articular = malleus; quadrate = incus",
         "Chorda tympani (VII) passes between malleus and incus",
         "_Morganucodon_: dentary–squamosal and articular–quadrate joints both present",
-        "Animation: temporalis, masseter, digastric"
+        "Animation: temporalis and masseter (V3) close the jaw; digastric (V3 + VII) opens it"
       ]
     }),
 
